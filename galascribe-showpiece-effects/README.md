@@ -29,6 +29,10 @@ The skills are written in our own words. They implement ideas and methods from t
 
 `showpiece-effects` is our own curation and has no single source.
 
+## Privacy
+
+This plugin is a set of instructions and reference files that Claude reads. It collects no personal data, sends nothing to any service, and stores nothing. It has no scripts, hooks or servers.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).

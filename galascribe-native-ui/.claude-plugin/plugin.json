@@ -1,6 +1,6 @@
 {
   "name": "galascribe-native-ui",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "One skill that makes a coding agent build apps and web apps that follow the conventions of iOS, iPadOS and macOS, in SwiftUI or HTML and CSS.",
   "author": {
     "name": "Galascribe"
@@ -14,5 +14,7 @@
     "ui"
   ],
   "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
-  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills"
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "privacyPolicyUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/blob/main/galascribe-native-ui/README.md#privacy",
+  "supportUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/issues"
 }

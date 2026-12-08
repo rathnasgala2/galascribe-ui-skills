@@ -39,6 +39,10 @@ The sources go far deeper than a skill can; if a skill helps you, buy the book.
 
 This project is not affiliated with or endorsed by the authors, their publishers, Apple, or the estate of Steve Jobs.
 
+## Privacy
+
+This plugin is a set of instructions and reference files that Claude reads. It collects no personal data, sends nothing to any service, and stores nothing. It has no scripts, hooks or servers.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).

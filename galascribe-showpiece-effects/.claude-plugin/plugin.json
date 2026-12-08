@@ -1,6 +1,6 @@
 {
   "name": "galascribe-showpiece-effects",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "One skill that picks and builds a fitting scroll, cursor, type or 3D effect for a marketing page, from a catalogue of 154 effects with browser-tested recipes, and refuses on product screens.",
   "author": {
     "name": "Galascribe"
@@ -14,5 +14,7 @@
     "motion"
   ],
   "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
-  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills"
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "privacyPolicyUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/blob/main/galascribe-showpiece-effects/README.md#privacy",
+  "supportUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/issues"
 }
