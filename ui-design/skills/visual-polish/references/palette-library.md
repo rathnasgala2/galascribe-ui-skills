@@ -1,11 +1,11 @@
 # Palette library
 
-A set of 40 checked palettes, our own, designed from colour reasoning. Pick one before you invent colours. Data: `references/palettes.json`. Picker: `scripts/pick_palette.py`. Index: `references/palette-index.md`.
+A set of 40 checked palettes, our own, designed from colour reasoning. Pick one before you invent colours. Index: `references/palette-index.md`. Data: `references/palettes.json`, read one entry at a time.
 
 ## When to use it
 
 - You start a page, site or product and there is no brand palette.
-- You are about to type the first hex value. Run the picker first.
+- You are about to type the first hex value. Read the palette index first.
 - A palette you invented looks generic, muddy or too blue.
 
 ## When not to use it
@@ -14,27 +14,17 @@ A set of 40 checked palettes, our own, designed from colour reasoning. Pick one 
 - A screen inside an app that already has tokens: use the tokens.
 - Logo or brand identity work.
 
-## 1. Run the picker
+## 1. Choose from the index
 
-The script is in the `scripts` folder next to `SKILL.md`, one folder up from this file. Run it with the full path, not the current directory. `SKILL.md` ("Running the palette picker") shows the fallback when Python is missing: read `references/palette-index.md`, pick an id, then read only that one object from `palettes.json`.
+Read `references/palette-index.md` whole. It has one line per palette: `id | mode | trades | tags | directions | bg ink accent | accentUse`.
 
-```
-SKILL_DIR="/absolute/path/to/this/skill"
-python3 "$SKILL_DIR/scripts/pick_palette.py" --list
-python3 "$SKILL_DIR/scripts/pick_palette.py" --trade bakery --mode light
-python3 "$SKILL_DIR/scripts/pick_palette.py" --tag earthy --tag quiet --count 2
-python3 "$SKILL_DIR/scripts/pick_palette.py" --direction heritage-green --mode dark
-python3 "$SKILL_DIR/scripts/pick_palette.py" --id harbour-morning --css
-```
+1. Filter by mode. Light is the default. Dark only when the trade or the content asks.
+2. Keep the lines whose trades hold the trade. If none does, take the closest trade.
+3. Narrow by tag and direction. Several tags or directions mean the line must hold all of them. If nothing is left, drop the tag and direction filters, then the mode, then the trade, and say which you dropped.
+4. Shortlist three that differ from each other in `bg` and `accent`. Prefer `accentUse` of `text`.
+5. Choose one. Ties: the one with fewer `fields`. To see other options, take the next shortlist from the lines left. Do not blend two palettes.
 
-- `--trade`, `--tag` and `--direction` narrow the choice. Repeat `--tag` or `--direction` to require more than one. `--mode` picks light or dark. `--count` sets how many to show (default 3).
-- The same query always gives the same answer. Pass `--seed 2` to rotate to different matches.
-- With no exact match the script drops the tag and direction filters, then the mode filter, then the trade, and says which. It never prints nothing.
-- `--css` prints role tokens, the border and link colours, and the fields.
-- `--check` validates the data. Run it after any edit to `palettes.json`. The design rules (colour tint, hue spread, contrast floors, tag and trade counts) are enforced by `scripts/check_palette_design.py`.
-- To change the library, edit `references/palettes.raw.json`, then run `scripts/build_palettes.py`, then `pick_palette.py --write-index`, then `scripts/check_palette_design.py`.
-
-Pick one palette from the three shown. Do not blend two palettes.
+Then read only that palette's entry. Search `references/palettes.json` for `"id": "THE-ID"` and read that one object (about 60 to 70 lines) to its closing brace. Never read the whole file. The `css` field is a list of lines: the ready role tokens, the border and link colours and the fields. Paste them into `:root`.
 
 ## 2. Read a palette
 
@@ -69,7 +59,7 @@ A palette has one or two tags. Counts in brackets.
 
 ## 3b. What each direction means
 
-A direction is a current colour idea. Each palette follows one or two. Filter with `--direction SLUG`. The check script tests every tag against the palette's real colours, so a palette is never tagged loosely.
+A direction is a current colour idea. Each palette follows one or two. Match the slug in the index. Every tag is tested against the palette's real colours, so a palette is never tagged loosely.
 
 | Slug | What it is | Suits | Palettes |
 |---|---|---|---|
@@ -87,12 +77,12 @@ A direction is a current colour idea. Each palette follows one or two. Filter wi
 | `designed-dark` | Tinted charcoal layers, never black, one bright highlight | streaming, dev tools | 11 |
 | `pastel-blend` | Two pale bands, such as green and pink, that sit together | hero sections, onboarding | 3 |
 
-Pair a direction with a mode and a trade: `--direction pastel-blend --trade saas`, or `--direction heritage-green --mode dark`. A direction says what the colours are doing. A tag says the mood. Use both when the first search is too wide.
+Pair a direction with a mode and a trade: pastel-blend for saas, or heritage-green in dark. A direction says what the colours are doing. A tag says the mood. Use both when the first search is too wide.
 
 ## 4. How to choose
 
-1. Trade first. Run `--trade`. Use the trade to cut the list, not to decide. Counts by mode: bakery is all light (6), clinic all light (6), law mostly light (7 of 11), saas mostly light (7 of 11), game mostly dark (4 of 7), ai mostly dark (5 of 8). Devtool, hotel and restaurant have both.
-2. Mood and direction next. Quiet and trustworthy: `quiet`, `sharp`. Warm and human: `warm`, `earthy`. Bold and playful: `bold`, `soft`. Premium and moody: `inky`. Clear and technical: `cool`. A named look, such as one loud accent or a pastel pair: `--direction`.
+1. Trade first. Match the trade in the index. Use the trade to cut the list, not to decide. Counts by mode: bakery is all light (6), clinic all light (6), law mostly light (7 of 11), saas mostly light (7 of 11), game mostly dark (4 of 7), ai mostly dark (5 of 8). Devtool, hotel and restaurant have both.
+2. Mood and direction next. Quiet and trustworthy: `quiet`, `sharp`. Warm and human: `warm`, `earthy`. Bold and playful: `bold`, `soft`. Premium and moody: `inky`. Clear and technical: `cool`. A named look, such as one loud accent or a pastel pair: match the direction.
 3. Content type. Long reading and forms need a light palette. Dashboards and tools can go either way. Showing work, games or video favours dark.
 4. Imagery. Many photos: `quiet`, `inky` or `earthy`, because the UI stays out of the way. No photos: `bold` or a palette with `fields`, because the colour must carry the page.
 5. Mode last. Ask for light by default. Ask for dark only when the content or the trade asks for it. Build the other mode later (section 6).
@@ -250,14 +240,13 @@ Recipe for a `large-and-ui` palette, with `orchid-pop` (bg #fdf9fb, surface #fbe
 2. Links: use the darker accent step that reaches 4.5:1. Step 600, #d70e7d, is 4.74 on `bg` but only 4.30 on `surface`. Step 700, #a40957, gives 7.30 on `bg` and 6.63 on `surface`, so links take step 700. Or use the ink, underlined.
 3. Thin borders and the focus ring: the accent itself passes 3:1 (3.62 on `bg`, 3.29 on `surface`). Use it, or step 600.
 4. Do not build the pale steps (100 to 400) for a bright accent. They sit too close to `bg`. Take tints from `surface`.
-5. Run `--css`. It prints a `--link` mixed toward the ink until it reaches 4.5:1, and a focus colour that passes 3:1.
+5. Use the `css` lines of the entry. They hold a `--link` mixed toward the ink until it reaches 4.5:1, and a focus colour that passes 3:1.
 
 ## 8. Check before you ship
 
-- [ ] The palette came from the picker, or an existing brand palette was kept.
+- [ ] The palette came from the palette index, or an existing brand palette was kept.
 - [ ] Grey ramp is pinned to `bg`, `surface`, `muted` and `ink`, not a default grey.
 - [ ] Links and small text use a step that passes 4.5:1 on the surface they sit on.
 - [ ] Fields are used only as the note describes.
 - [ ] The accent is on one action per screen, as the note says.
 - [ ] The other mode, if shipped, was computed, not inverted.
-- [ ] `pick_palette.py --check` passes if the data changed (run `--write-index` first).

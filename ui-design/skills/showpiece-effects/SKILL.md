@@ -1,13 +1,13 @@
 ---
 name: showpiece-effects
-description: "Chooses and builds one fitting showpiece effect for a marketing or story page, and says no when an effect would hurt. Use when asked to make the landing page feel alive, add a wow moment, build a hero animation, add a scroll animation, a cursor effect, kinetic type, a shader or 3D piece, a page transition, or to dress up a portfolio, agency, launch, event, hospitality or brand site. Holds a curated catalogue of about 150 effects with cost, touch and reduced-motion notes, a finder script, selection tables, build recipes and guardrails. Not for product screens: dashboards, forms, settings, checkout, docs and daily-use tools."
+description: "Chooses and builds one fitting showpiece effect for a marketing or story page, and says no when an effect would hurt. Use when asked to make the landing page feel alive, add a wow moment, build a hero animation, add a scroll animation, a cursor effect, kinetic type, a shader or 3D piece, a page transition, or to dress up a portfolio, agency, launch, event, hospitality or brand site. Holds a curated catalogue of about 150 effects with cost, touch and reduced-motion notes, a one-line-per-effect index, selection tables, build recipes and guardrails. Not for product screens: dashboards, forms, settings, checkout, docs and daily-use tools."
 ---
 
 # Showpiece effects
 
 Pick one effect that carries the message of a page, build it so it degrades well, and refuse extra effects. The default answer to "add some animation" is one effect or none.
 
-The catalogue in `references/effects.json` holds curated effects. Each has a group, a cost tier, a technique, the page types it fits, a role, a touch behaviour, a reduced-motion fallback, risks and a weight. It is searched with `scripts/find_effect.py` (see "Using the finder" for how to run it), or read through `references/effects-index.md`. Never read the whole file into context.
+The catalogue in `references/effects.json` holds curated effects. Each has a group, a cost tier, a technique, the page types it fits, a role, a touch behaviour, a reduced-motion fallback, risks and a weight. You choose from `references/effects-index.md`, which has one line per effect (see "Finding effects"), and then read only the chosen entries. Never read the whole JSON file into context.
 
 ## First step: read the matching reference file
 
@@ -21,8 +21,8 @@ This file holds the defaults and the values for common tasks: budgets, threshold
 | `references/build-shader-3d-and-ambient.md` | WebGL distortion with full lifecycle, lazy Three.js scene, particle canvas, grain, gooey filter, grid floor, animated border |
 | `references/choosing.md` | Always, before choosing. Decision tables, counts, pairings and when to say no |
 | `references/guardrails.md` | Always, before saying done. Budgets, accessibility, reduced motion, touch, degrade path, tests |
-| `references/effects-index.md` | One line per effect. Read it whole when the script cannot run |
-| `references/effects.json` | Only through `scripts/find_effect.py`, or one entry by id (see "Using the finder") |
+| `references/effects-index.md` | One line per effect. Read it whole when you look for candidates |
+| `references/effects.json` | Only one entry at a time, by id (see "Finding effects"). Never whole |
 
 ## When to use / when not
 
@@ -66,38 +66,21 @@ Follow `references/choosing.md` in order; stop at the first step that says to st
 5. **Choose** one signature (or none) and up to two supporting. Check the pairs.
 6. **Record** before building: the sentence, ids with cost and weight, touch behaviour, reduced-motion state, risks and handling, what you cut. Zero effects is a valid result; say why.
 
-## Using the finder
+## Finding effects
 
-Output is short on purpose. The scripts are in the `scripts` folder next to this SKILL.md. Run them with the full path: the skill's base directory (shown when the skill loads, or the folder this file is in) plus `scripts/NAME.py`. Do not rely on the current directory.
+Read `references/effects-index.md` whole (about 160 lines). It is grouped by the nine groups. Each line reads `id | cost | role | weight | fits | touch-safe | summary`. This is the one way to find candidates. Do not open `references/effects.json` to browse.
 
-```
-SKILL_DIR="/absolute/path/to/this/skill"
-python3 "$SKILL_DIR/scripts/find_effect.py" --list
-python3 "$SKILL_DIR/scripts/find_effect.py" --fit portfolio --role signature --max-cost js --touch-safe
-python3 "$SKILL_DIR/scripts/find_effect.py" --group typography --max-weight 2 --count 8
-python3 "$SKILL_DIR/scripts/find_effect.py" --query "scroll text reveal" --exclude-risk readability
-python3 "$SKILL_DIR/scripts/find_effect.py" --id before-after-slider
-python3 "$SKILL_DIR/scripts/find_effect.py" --check
-```
+Filter the index in this order:
+1. **Fit.** Keep lines whose `fits` holds the page type: portfolio, agency, product-launch, saas-marketing, ecommerce, editorial, event, game, hospitality, brand-campaign. A line outside the page type needs a stated reason.
+2. **Cost.** Keep lines at or under the budget tier. Order: css, js, canvas, webgl. Take the lowest tier that makes the message sentence true.
+3. **Weight.** Keep lines at or under the weight ceiling from the budget table in `references/choosing.md` (weight runs 1 to 5). Weight adds up across the page.
+4. **Touch.** When phones or tablets matter, keep `touch-safe` yes. A no line is dropped on touch, so it cannot carry the message there.
+5. **Role.** The signature must be a `signature` line. `supporting` lines never carry a page. `micro-feedback` and `navigation` groups are accents, never the signature.
+6. **Risk.** Read the risk in the entry. Skip entries whose risk you cannot handle (motion-sickness, scroll-hijack, performance, readability, focus-loss, battery, seizure).
 
-If the script cannot be found or Python is not available, read `references/effects-index.md` (one line per effect), pick an id, then search `references/effects.json` for `"id": "THE-ID"` and read only the lines of that one object (20 to 45 lines). Never read the whole JSON.
+Then pick the best three by the message sentence, using the summary. Prefer the lower cost, the lower weight and the touch-safe line when two fit equally. Break ties by taking the line that sits earlier in the group, then say why you chose it.
 
-| Option | Meaning |
-| --- | --- |
-| `--fit NAME` | portfolio, agency, product-launch, saas-marketing, ecommerce, editorial, event, game, hospitality, brand-campaign |
-| `--group NAME` | scroll, cursor-hover, typography, media-gallery, transition, shader-3d, ambient-background, navigation, micro-feedback |
-| `--cost` / `--max-cost` | css, js, canvas, webgl. Ordered css < js < canvas < webgl |
-| `--role` | signature or supporting |
-| `--max-weight N` | 1 to 5; load and runtime cost |
-| `--exclude-risk NAME` | repeatable; motion-sickness, scroll-hijack, performance, readability, focus-loss, battery, seizure |
-| `--touch-safe` | removes entries whose touch value starts with `drop` |
-| `--query WORDS` | ranked keyword match on name, variants, summary, technique and group, in that order; matches word forms (rotate, rotating) and common synonyms (spin, mouse, photo); entries matching every word come first, otherwise it says it is showing partial matches |
-| `--count N` | results to show; default 5 |
-| `--id ID` | the full entry |
-| `--list` | counts by group, fit, cost and role |
-| `--check` | validates the catalogue; exit code 1 on failure |
-
-Results for the same query come back in the same order. Equal matches are spread by a stable hash, not by the file order, so the first group in the file does not always win.
+Read the full entry of each of the two or three finalists, and only those. Search `references/effects.json` for `"id": "THE-ID"` and read that one object, about 25 to 40 lines, to its closing brace. Never read the whole file.
 
 ## Groups at a glance
 
@@ -314,7 +297,7 @@ Counts (hard limit): one signature at most, two supporting at most. A supporting
 
 | Situation | Rule |
 | --- | --- |
-| Phones over half the traffic, or unmeasured | Touch value starts with `works`; use `--touch-safe`; cursor effects become nothing, not a clone |
+| Phones over half the traffic, or unmeasured | Touch value starts with `works`; keep only touch-safe yes lines; cursor effects become nothing, not a clone |
 | Desktop-heavy, design-literate (portfolio, agency) | A cursor signature is acceptable; still write the touch state |
 | Older devices or slow networks | Max tier css; no canvas or WebGL |
 | Motion-sensitive audience | Opacity and colour changes; avoid `motion-sickness` and `seizure`; visible stop on loops |
@@ -383,7 +366,7 @@ Review an existing page against the selection limits, the values table and the t
 
 ## Worked example: portfolio hero
 
-Request: "Make my portfolio home page feel alive." Mostly laptops. Sentence: "This effect shows that my work is built with care for detail." Search: `--fit portfolio --role signature --max-cost js --touch-safe --count 6`. Choice: signature `scroll-scale-hero` (weight 2), supporting `text-mask-reveal` on the headline (1) and `magnetic-button` on the contact link (1, dropped on touch). Total weight 4. Cut: pinned horizontal track (competes, scroll-hijack risk) and a custom cursor. Reduced motion: image at full size, headline in place. Built from `build-scroll.md` S1, `build-cursor-and-type.md` T1, T2, C2. Report: ids, weight, tests run, "not tested on a real low-end phone".
+Request: "Make my portfolio home page feel alive." Mostly laptops. Sentence: "This effect shows that my work is built with care for detail." Index filter: fit portfolio, role signature, cost js or lower, touch-safe yes; six candidates read. Choice: signature `scroll-scale-hero` (weight 2), supporting `text-mask-reveal` on the headline (1) and `magnetic-button` on the contact link (1, dropped on touch). Total weight 4. Cut: pinned horizontal track (competes, scroll-hijack risk) and a custom cursor. Reduced motion: image at full size, headline in place. Built from `build-scroll.md` S1, `build-cursor-and-type.md` T1, T2, C2. Report: ids, weight, tests run, "not tested on a real low-end phone".
 
 ## Worked example: a refusal
 

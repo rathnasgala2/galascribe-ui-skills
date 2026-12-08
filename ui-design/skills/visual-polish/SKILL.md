@@ -1,6 +1,6 @@
 ---
 name: visual-polish
-description: "Use whenever you build, restyle or review the look of a web screen, page or component, including a plain 'build this screen' request where the result should look designed. Includes a library of 40 checked colour palettes with a picker. Builds and fixes the visual layer of web UI: hierarchy, spacing and sizing scales, text inside layouts, colour palettes and contrast, shadows and depth, images and icons, empty states and finishing touches. Use when a screen must look designed, when a page looks flat, crowded, grey, cluttered or amateur, when asked to polish or clean up a UI without a designer, to pick a palette, spacing scale, shadow set or type scale, to style buttons by rank, to put text over a photo, to design an empty state, or to review a styling change before it ships."
+description: "Use whenever you build, restyle or review the look of a web screen, page or component, including a plain 'build this screen' request where the result should look designed. Includes a library of 40 checked colour palettes with an index. Builds and fixes the visual layer of web UI: hierarchy, spacing and sizing scales, text inside layouts, colour palettes and contrast, shadows and depth, images and icons, empty states and finishing touches. Use when a screen must look designed, when a page looks flat, crowded, grey, cluttered or amateur, when asked to polish or clean up a UI without a designer, to pick a palette, spacing scale, shadow set or type scale, to style buttons by rank, to put text over a photo, to design an empty state, or to review a styling change before it ships."
 ---
 
 # Visual polish
@@ -20,8 +20,7 @@ This file holds the defaults and the values for common tasks: the scales, the hi
 - `references/depth.md`: read when adding shadows, elevation, hover and press depth, flat-style depth, or overlapping layers.
 - `references/components-and-states.md`: read when styling control states (hover, focus, active, disabled), form fields and compact forms, icon alignment, cards built from data, or marketing section backgrounds.
 - `references/images-and-finishing.md`: read when handling photos, text over images, icons, screenshots, user uploads, empty states, borders, backgrounds or component rethinks.
-- `scripts/pick_palette.py`: run to choose one of 40 checked palettes (`--list`, `--trade`, `--tag`, `--direction`, `--mode`, `--id`, `--css`, `--check`, `--write-index`). Data in `references/palettes.json`. `references/palette-index.md` has one line per palette: read it whole when the script cannot run. Run it as "Running the palette picker" says.
-- `scripts/build_palettes.py`: regenerates `references/palettes.json` from `references/palettes.raw.json`; run only when the library changes. `scripts/check_palette_design.py` checks the design rules (contrast, tint, hue spread, counts) and that the built files are in sync.
+- `references/palette-index.md`: read whole when you pick a palette. One line per palette: id, mode, trades, tags, directions, colours, accentUse. `references/palettes.json` is never read whole: read one entry by id, as "Applying a library palette" says.
 
 ## When to use / when not
 
@@ -195,13 +194,30 @@ Dark mode: build a dark ramp, do not invert. Page grey-900, card grey-800, raise
 
 ## Applying a library palette
 
-Pick from the library before inventing colours. Run the picker (see "Running the palette picker"): `--trade NAME --mode light`, add `--tag`, `--direction`, `--count`, `--seed 2` to rotate, `--id NAME --css` for the real role tokens; same query gives the same answer. Choose one of three shown. Never blend two. Ask for light by default, dark only when the trade or content asks. Ties: take the one with fewer `fields`. Never default to the generic blue.
+Pick from the library before inventing colours. Read `references/palette-index.md` whole. It has one line per palette: `id | mode | trades | tags | directions | bg ink accent | accentUse`.
+
+How to choose:
+1. Filter by mode (light by default, dark only when the trade or content asks) and by trade. If no line has the trade, use the closest trade.
+2. Narrow by tag and direction when the brief gives a mood. If nothing is left, drop the tag first, then the direction.
+3. Shortlist three that differ from each other in `bg` and `accent`.
+4. Choose one. Prefer `accentUse` of `text`. Ties: take the one with fewer `fields`. Never blend two. Never default to the generic blue.
+
+Then read that palette's entry from `references/palettes.json`. Search the file for `"id": "THE-ID"` and read that one object, about 60 to 70 lines, to the closing brace. Never read the whole file. Its `css` field is a list of lines holding the ready role tokens, border and link colours and fields. Paste them into `:root`, then expand them with the steps below. A sample of what `css` holds:
+
+```css
+:root {
+  --bg: #f5f9fc;  --surface: #e4eff9;  --text-primary: #223342;  --border: #d7dde2;
+  --primary: #1667af;  --primary-ink: #f5f9fc;  --link: #1667af;  --focus: #1667af;
+}
+```
 
 Palette keys: `bg` page; `surface` one step off the page (cards, inputs); `ink` text; `muted` secondary text (4.5:1 on bg); `accent` the one colour that acts; `accentInk` text on an accent fill (4.5:1); `fields` full-width section bands, each with its own text colour; `note` how the colours share the page, follow it.
+
 Tags: `quiet` (14) restrained paper, one muted accent, for software, law, clinics, finance. `warm` (10) cream, sand, ivory or peach paper, brown-black ink. `cool` (8) white or grey-blue paper, teal to violet accent. `bold` (8) vivid accent as a fill, strong colour band, big type. `earthy` (7) lichen, moss, parchment, clay. `inky` (14) all dark palettes, tinted near-black page, cards one step lighter. `soft` (10) pale tinted paper, gentle accent, never two tints side by side. `sharp` (9) crisp contrast, deep or hot accent, spare layout.
+
 Trades: bakery and clinic are all light; law and saas mostly light; game and ai mostly dark; devtool, hotel and restaurant have both. Long reading and forms: light.
 
-Directions (filter with `--direction SLUG`; a palette has one or two):
+Directions (match the slug in the index; a palette has one or two):
 
 | Slug | What it is | Suits |
 |---|---|---|
@@ -232,7 +248,7 @@ Expand the six colours into tokens, in this order:
 | `text` (36 palettes) | 4.5:1 or more | May colour links, small text, icons |
 | `large-and-ui` (4) | 3 to 4.5; under 3 is never in the library, a custom accent that pale is for fills only | Fills, headings 24px and up, icons, borders, focus ring. Links use a darker step that reaches 4.5:1 |
 
-Recipe for `large-and-ui`: button fill is the accent with `accentInk` label. Links are the ink underlined, or the darker accent step that reaches 4.5:1. Thin borders and focus ring use the first step reaching 3:1, or the ink. Skip the light steps 100 to 400; take tints from `surface`. `--css` prints a passing link and focus colour.
+Recipe for `large-and-ui`: button fill is the accent with `accentInk` label. Links are the ink underlined, or the darker accent step that reaches 4.5:1. Thin borders and focus ring use the first step reaching 3:1, or the ink. Skip the light steps 100 to 400; take tints from `surface`. The `css` field already holds a passing link and focus colour.
 
 Fields: a field is a section band and its text colour. Use only as the `note` says; a palette with one field means one inverted band or the footer. No tints between fields, no page-`surface` cards on a field (use the field's ink and a hairline). No fields: separate sections with space and `surface`. Keep the accent button on a field only if the accent holds 3:1 there; else use the field ink as the fill. Accent on one action per screen.
 
@@ -320,17 +336,14 @@ Every control has five looks before it ships, plus selected where it applies.
   <button class="btn btn-primary">Add task</button></main>
 ```
 ```css
-.page { max-width:40rem; margin-inline:auto; padding:var(--s-8) var(--s-4); }
-h1 { font-size:1.875rem; line-height:1.15; letter-spacing:-.02em; color:var(--text-primary); }
+.page { max-width:40rem; margin-inline:auto; padding:var(--s-8) var(--s-4); }  h1 { font-size:1.875rem; line-height:1.15; letter-spacing:-.02em; color:var(--text-primary); }
 .list { margin:var(--s-6) 0; padding:0; list-style:none; background:var(--surface); border-radius:var(--r-lg); box-shadow:var(--shadow-sm); }
-.row { display:flex; align-items:baseline; gap:var(--s-3); min-height:44px; padding:var(--s-3) var(--s-4); }
-.row + .row { box-shadow:0 -1px 0 var(--border); }
-.badge { background:var(--primary-tint); color:var(--text-primary); border-radius:var(--r-full); padding:var(--s-1) var(--s-3); font-size:.75rem; font-weight:600; }
+.row { display:flex; align-items:baseline; gap:var(--s-3); min-height:44px; padding:var(--s-3) var(--s-4); }  .row + .row { box-shadow:0 -1px 0 var(--border); }  .badge { background:var(--primary-tint); color:var(--text-primary); border-radius:var(--r-full); padding:var(--s-1) var(--s-3); font-size:.75rem; font-weight:600; }
 ```
 ## Procedure: building new UI
 
 1. Write the user task as one sentence. Build that panel alone in plain HTML with real sample data. Rank each element primary, secondary, tertiary; mark the single primary action.
-2. Pick the palette (`python3 "$SKILL_DIR/scripts/pick_palette.py" --trade NAME --mode light`, `--css` for tokens) unless a brand palette exists. Define tokens in `:root` before styling: spacing, type, weights, line heights, radii, border widths, shadows, grey, primary and status shades.
+2. Pick the palette (read `references/palette-index.md`, choose, then paste the `css` lines of its entry in `references/palettes.json`) unless a brand palette exists. Define tokens in `:root` before styling: spacing, type, weights, line heights, radii, border widths, shadows, grey, primary and status shades.
 3. Lay out at 360px first, `max-width` on forms and prose. Style in greyscale (size, weight, grey lightness), squint. Spacing from the scale; between groups at least 2x within; check headings and labels for ambiguity.
 4. Type from the scale: line length, line height, baseline alignment, tabular numbers.
 5. Colour: primary on the main button and active state, accents for meaning only. Test every text pair. Second cue wherever colour carries meaning.
@@ -374,9 +387,7 @@ h1 { font-size:1.875rem; line-height:1.15; letter-spacing:-.02em; color:var(--te
 | A destructive button is on every row | Make it a tertiary red text link, confirm in a dialog |
 
 ## Fallback token cheat sheet
-
 Use this only when no library palette fits and no brand palette exists. A workable default, to adjust per product:
-
 ```css
 :root {
   --text-primary: hsl(222 35% 10%);   --text-secondary: hsl(220 11% 36%);  --text-tertiary: hsl(220 9% 46%);
@@ -387,14 +398,3 @@ Use this only when no library palette fits and no brand palette exists. A workab
 }
 ```
 Text on white: primary about 18:1, secondary about 7:1, tertiary about 4.8:1 (computed). Recheck after editing any value. Example greys 50 to 900: `hsl(220 27% 98%)`, `220 24% 95%`, `220 20% 89%`, `220 16% 80%`, `220 11% 62%`, `220 9% 46%`, `220 11% 36%`, `220 15% 26%`, `220 22% 17%`, `222 35% 10%`.
-
-## Running the palette picker
-
-The scripts are in the `scripts` folder next to this SKILL.md. Run them with the full path: the skill's base directory (shown when the skill loads, or the folder this file is in) plus `scripts/NAME.py`. Do not rely on the current directory.
-
-```
-SKILL_DIR="/absolute/path/to/this/skill"
-python3 "$SKILL_DIR/scripts/pick_palette.py" --trade bakery --mode light
-```
-
-If the script cannot be found or Python is not available, read `references/palette-index.md` (one line per palette), pick an id, then search `references/palettes.json` for `"id": "THE-ID"` and read only the lines of that one object (30 to 60 lines). Never read the whole JSON.

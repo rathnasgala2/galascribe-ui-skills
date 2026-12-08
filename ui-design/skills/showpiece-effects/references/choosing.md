@@ -2,14 +2,7 @@
 
 Use this file to go from a page and a message to one effect, or to no effect. Run it in order. Stop at the first step that says to stop.
 
-Look up candidates with the finder. It never prints the whole catalogue. The script is in the `scripts` folder next to `SKILL.md`, one folder up from this file. Run it with the full path, not the current directory. `SKILL.md` ("Using the finder") shows the setup and the fallback when Python is missing.
-
-```
-SKILL_DIR="/absolute/path/to/this/skill"
-python3 "$SKILL_DIR/scripts/find_effect.py" --fit saas-marketing --max-cost js --touch-safe --count 5
-python3 "$SKILL_DIR/scripts/find_effect.py" --query "text reveal" --role signature
-python3 "$SKILL_DIR/scripts/find_effect.py" --id scrollytelling-pin-swap
-```
+Look up candidates in `effects-index.md`, one folder level next to this file. Read it whole, then filter it as `SKILL.md` ("Finding effects") says: fit, cost, weight, touch-safe, role, risk. Read full entries only for the finalists: search `effects.json` for `"id": "THE-ID"` and read that one object. Never read the whole JSON.
 
 ## Step 1. Is this page the right place
 
@@ -50,7 +43,7 @@ If the sentence is "...looks modern", "...is creative" or "...has animation", cu
 
 ## Step 4. Choose by page type
 
-Candidates are starting points. Check each one with `--id` before use.
+Candidates are starting points. Check each one by reading its entry in `effects.json` before use.
 
 | Page type | Signature candidates | Supporting candidates |
 | --- | --- | --- |
@@ -71,7 +64,7 @@ Find the real split first. If you cannot measure it, assume the audience is most
 
 | Situation | Rule |
 | --- | --- |
-| Phones are more than half the traffic | Pick effects whose touch value starts with `works`. Run `--touch-safe`. Cursor effects become nothing, not a clone. |
+| Phones are more than half the traffic | Pick effects whose touch value starts with `works`. Keep only touch-safe yes lines in the index. Cursor effects become nothing, not a clone. |
 | Desktop-heavy, design-literate audience (portfolio, agency) | A signature with a cursor effect is acceptable. Still write the touch state. |
 | Older devices or slow networks likely | Maximum cost tier is `css`. No canvas or WebGL. Still images are fine. |
 | Audience includes people sensitive to motion | Prefer opacity and colour changes. Avoid risks `motion-sickness` and `seizure`. Provide a visible control to stop motion on anything that loops. |
@@ -91,14 +84,7 @@ Use the lowest cost tier that makes the sentence in step 2 true. The tiers are `
 
 Time budget matters too. A custom WebGL scene is days of work to make safe. A CSS scroll-driven effect takes hours. If the schedule is short, drop a tier.
 
-Example finder calls for each budget:
-
-```
-SKILL_DIR="/absolute/path/to/this/skill"
-python3 "$SKILL_DIR/scripts/find_effect.py" --max-cost css --max-weight 2 --fit saas-marketing
-python3 "$SKILL_DIR/scripts/find_effect.py" --max-cost js --role signature --touch-safe --fit portfolio
-python3 "$SKILL_DIR/scripts/find_effect.py" --max-cost webgl --role signature --exclude-risk motion-sickness --fit brand-campaign
-```
+Reading the index for each budget: tight means keep only `css` lines of weight 2 or less. Standard means `css` and `js` lines. Generous adds `canvas`. A webgl line needs a still-image fallback and the owner's yes.
 
 ## Step 7. How many effects
 

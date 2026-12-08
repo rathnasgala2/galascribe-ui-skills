@@ -40,7 +40,28 @@
     14.92
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* slate-ember (Slate and ember), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f8fafc;",
+   "  --surface: #ebeff6;",
+   "  --text-primary: #253348;",
+   "  --text-secondary: #566477;",
+   "  --text-tertiary: #566477;",
+   "  --border: #dadee3;",
+   "  --border-strong: #89919d;",
+   "  --primary: #c73f16;",
+   "  --primary-ink: #f8fafc;",
+   "  --primary-hover: #af3d1e;",
+   "  --primary-pressed: #9a3c24;",
+   "  --primary-tint: #f2e4e0;",
+   "  --link: #c73f16;",
+   "  --focus: #c73f16;",
+   "  --field-1-bg: #1b2432;  --field-1-ink: #f8fafc;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "linen-indigo",
@@ -83,7 +104,28 @@
     10.36
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* linen-indigo (Linen and indigo), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f9f6f0;",
+   "  --surface: #f2eada;",
+   "  --text-primary: #382f1d;",
+   "  --text-secondary: #695f4c;",
+   "  --text-tertiary: #695f4c;",
+   "  --border: #dedad2;",
+   "  --border-strong: #938d81;",
+   "  --primary: #4e3bc6;",
+   "  --primary-ink: #f9f6f0;",
+   "  --primary-hover: #4b39ad;",
+   "  --primary-pressed: #483897;",
+   "  --primary-tint: #e4e0eb;",
+   "  --link: #4e3bc6;",
+   "  --focus: #4e3bc6;",
+   "  --field-1-bg: #e5e2f3;  --field-1-ink: #382f1d;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "oat-clay",
@@ -126,7 +168,28 @@
     10.67
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* oat-clay (Oat and clay), light. accentUse: text */",
+   ":root {",
+   "  --bg: #eee9e2;",
+   "  --surface: #e6ded1;",
+   "  --text-primary: #302719;",
+   "  --text-secondary: #635848;",
+   "  --text-tertiary: #635848;",
+   "  --border: #d3cec6;",
+   "  --border-strong: #8a8378;",
+   "  --primary: #92572a;",
+   "  --primary-ink: #f8f5f2;",
+   "  --primary-hover: #835027;",
+   "  --primary-pressed: #774a25;",
+   "  --primary-tint: #e3d7cc;",
+   "  --link: #92572a;",
+   "  --focus: #92572a;",
+   "  --field-1-bg: #e8d9cf;  --field-1-ink: #302719;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "fog-teal",
@@ -162,7 +225,27 @@
    "accent_bg": 5.03,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* fog-teal (Fog and teal), light. accentUse: text */",
+   ":root {",
+   "  --bg: #e3ebed;",
+   "  --surface: #d3e2e5;",
+   "  --text-primary: #182b2f;",
+   "  --text-secondary: #475d62;",
+   "  --text-tertiary: #475d62;",
+   "  --border: #c7d0d2;",
+   "  --border-strong: #788689;",
+   "  --primary: #0b6a8c;",
+   "  --primary-ink: #e3ebed;",
+   "  --primary-hover: #0d617e;",
+   "  --primary-pressed: #0f5872;",
+   "  --primary-tint: #c9dce1;",
+   "  --link: #0b6a8c;",
+   "  --focus: #0b6a8c;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "milk-mustard",
@@ -211,7 +294,29 @@
     4.55
    ]
   },
-  "accentUse": "large-and-ui"
+  "accentUse": "large-and-ui",
+  "css": [
+   "/* milk-mustard (Milk and mustard), light. accentUse: large-and-ui */",
+   ":root {",
+   "  --bg: #f9fafd;",
+   "  --surface: #ebeff9;",
+   "  --text-primary: #28324e;",
+   "  --text-secondary: #59627b;",
+   "  --text-tertiary: #59627b;",
+   "  --border: #dcdee4;",
+   "  --border-strong: #8b91a0;",
+   "  --primary: #948a04;",
+   "  --primary-ink: #0c0f18;",
+   "  --primary-hover: #847d0f;",
+   "  --primary-pressed: #767119;",
+   "  --primary-tint: #ededdf;",
+   "  --link: #797416;",
+   "  --focus: #948a04;",
+   "  --field-1-bg: #11349c;  --field-1-ink: #f9fafd;",
+   "  --field-2-bg: #f47183;  --field-2-ink: #28324e;",
+   "}",
+   "/* --link: accent mixed 25% toward ink to reach 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "sage-paper",
@@ -254,7 +359,28 @@
     11.27
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* sage-paper (Sage paper), light. accentUse: text */",
+   ":root {",
+   "  --bg: #e6efea;",
+   "  --surface: #d5e6dd;",
+   "  --text-primary: #182f23;",
+   "  --text-secondary: #466153;",
+   "  --text-tertiary: #466153;",
+   "  --border: #c9d4ce;",
+   "  --border-strong: #798a81;",
+   "  --primary: #1b7350;",
+   "  --primary-ink: #f2f8f5;",
+   "  --primary-hover: #1b6949;",
+   "  --primary-pressed: #1a6043;",
+   "  --primary-tint: #cee0d8;",
+   "  --link: #1b7350;",
+   "  --focus: #1b7350;",
+   "  --field-1-bg: #d9e8e0;  --field-1-ink: #182f23;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "rose-quartz",
@@ -297,7 +423,28 @@
     11.29
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* rose-quartz (Rose quartz), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f7e3e7;",
+   "  --surface: #f5d6db;",
+   "  --text-primary: #3b1e23;",
+   "  --text-secondary: #6f5055;",
+   "  --text-tertiary: #6f5055;",
+   "  --border: #ddc7cc;",
+   "  --border-strong: #947b80;",
+   "  --primary: #b72b68;",
+   "  --primary-ink: #f8f2f3;",
+   "  --primary-hover: #a4295e;",
+   "  --primary-pressed: #942755;",
+   "  --primary-tint: #efcdd8;",
+   "  --link: #b72b68;",
+   "  --focus: #b72b68;",
+   "  --field-1-bg: #f2d9df;  --field-1-ink: #3b1e23;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "lilac-haze",
@@ -344,7 +491,29 @@
     11.72
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* lilac-haze (Lilac haze), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f9f5fc;",
+   "  --surface: #f0e8f8;",
+   "  --text-primary: #3b284e;",
+   "  --text-secondary: #6b5a7c;",
+   "  --text-tertiary: #6b5a7c;",
+   "  --border: #ded8e4;",
+   "  --border-strong: #9589a0;",
+   "  --primary: #8647c5;",
+   "  --primary-ink: #f9f5fc;",
+   "  --primary-hover: #7b42b3;",
+   "  --primary-pressed: #713ea4;",
+   "  --primary-tint: #ebe0f5;",
+   "  --link: #8647c5;",
+   "  --focus: #8647c5;",
+   "  --field-1-bg: #ebdef7;  --field-1-ink: #3b284e;",
+   "  --field-2-bg: #f7f4c9;  --field-2-ink: #3b284e;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "harbour-morning",
@@ -388,7 +557,28 @@
     13.88
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* harbour-morning (Harbour morning), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f5f9fc;",
+   "  --surface: #e4eff9;",
+   "  --text-primary: #223342;",
+   "  --text-secondary: #536473;",
+   "  --text-tertiary: #536473;",
+   "  --border: #d7dde2;",
+   "  --border-strong: #86909a;",
+   "  --primary: #1667af;",
+   "  --primary-ink: #f5f9fc;",
+   "  --primary-hover: #185f9f;",
+   "  --primary-pressed: #195890;",
+   "  --primary-tint: #dae7f3;",
+   "  --link: #1667af;",
+   "  --focus: #1667af;",
+   "  --field-1-bg: #182a39;  --field-1-ink: #f5f9fc;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "celery-oat",
@@ -431,7 +621,28 @@
     11.0
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* celery-oat (Celery and oat), light. accentUse: text */",
+   ":root {",
+   "  --bg: #ebe7e0;",
+   "  --surface: #e3dccf;",
+   "  --text-primary: #2d2517;",
+   "  --text-secondary: #605746;",
+   "  --text-tertiary: #605746;",
+   "  --border: #d0ccc4;",
+   "  --border-strong: #878176;",
+   "  --primary: #426f23;",
+   "  --primary-ink: #f8f6f2;",
+   "  --primary-hover: #3f6421;",
+   "  --primary-pressed: #3c5a20;",
+   "  --primary-tint: #d7d9c9;",
+   "  --link: #426f23;",
+   "  --focus: #426f23;",
+   "  --field-1-bg: #cae4b4;  --field-1-ink: #2d2517;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "sand-turquoise",
@@ -473,7 +684,28 @@
     4.68
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* sand-turquoise (Sand and turquoise), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f8eee4;",
+   "  --surface: #f5e2d0;",
+   "  --text-primary: #37291c;",
+   "  --text-secondary: #695b4c;",
+   "  --text-tertiary: #695b4c;",
+   "  --border: #ddd2c8;",
+   "  --border-strong: #92867b;",
+   "  --primary: #07777f;",
+   "  --primary-ink: #f8f5f2;",
+   "  --primary-hover: #0e6b70;",
+   "  --primary-pressed: #146163;",
+   "  --primary-tint: #dbe0d8;",
+   "  --link: #07777f;",
+   "  --focus: #07777f;",
+   "  --field-1-bg: #1a7393;  --field-1-ink: #f8eee4;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "bone-crimson",
@@ -508,7 +740,27 @@
    "accent_bg": 6.03,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* bone-crimson (Bone and crimson), light. accentUse: text */",
+   ":root {",
+   "  --bg: #edebe5;",
+   "  --surface: #e5e0d7;",
+   "  --text-primary: #302819;",
+   "  --text-secondary: #625947;",
+   "  --text-tertiary: #625947;",
+   "  --border: #d3d0c8;",
+   "  --border-strong: #8a8479;",
+   "  --primary: #aa1e23;",
+   "  --primary-ink: #edebe5;",
+   "  --primary-hover: #982022;",
+   "  --primary-pressed: #882120;",
+   "  --primary-tint: #e5d2ce;",
+   "  --link: #aa1e23;",
+   "  --focus: #aa1e23;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "fennel-rice",
@@ -552,7 +804,28 @@
     10.31
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* fennel-rice (Fennel and rice), light. accentUse: text */",
+   ":root {",
+   "  --bg: #fafdfa;",
+   "  --surface: #e6f5e6;",
+   "  --text-primary: #1e3a1e;",
+   "  --text-secondary: #4e6b4e;",
+   "  --text-tertiary: #4e6b4e;",
+   "  --border: #dbe2db;",
+   "  --border-strong: #869686;",
+   "  --primary: #236f28;",
+   "  --primary-ink: #fafdfa;",
+   "  --primary-hover: #226726;",
+   "  --primary-pressed: #226025;",
+   "  --primary-tint: #e0ece1;",
+   "  --link: #236f28;",
+   "  --focus: #236f28;",
+   "  --field-1-bg: #deede1;  --field-1-ink: #1e3a1e;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "mint-blush",
@@ -600,7 +873,29 @@
     10.11
    ]
   },
-  "accentUse": "large-and-ui"
+  "accentUse": "large-and-ui",
+  "css": [
+   "/* mint-blush (Mint and blush), light. accentUse: large-and-ui */",
+   ":root {",
+   "  --bg: #fafdfc;",
+   "  --surface: #e5f5f0;",
+   "  --text-primary: #1d3930;",
+   "  --text-secondary: #4d6a61;",
+   "  --text-tertiary: #4d6a61;",
+   "  --border: #dbe2df;",
+   "  --border-strong: #869690;",
+   "  --primary: #0c938f;",
+   "  --primary-ink: #0c1814;",
+   "  --primary-hover: #0f8681;",
+   "  --primary-pressed: #117a74;",
+   "  --primary-tint: #ddf0ef;",
+   "  --link: #0f817c;",
+   "  --focus: #0c938f;",
+   "  --field-1-bg: #daf1e6;  --field-1-ink: #1d3930;",
+   "  --field-2-bg: #fae1e7;  --field-2-ink: #1d3930;",
+   "}",
+   "/* --link: accent mixed 20% toward ink to reach 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "pine-parchment",
@@ -643,7 +938,28 @@
     8.19
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* pine-parchment (Pine and parchment), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f3f5e5;",
+   "  --surface: #e7ecc9;",
+   "  --text-primary: #2d3119;",
+   "  --text-secondary: #5e6247;",
+   "  --text-tertiary: #5e6247;",
+   "  --border: #d7dac8;",
+   "  --border-strong: #8a8e79;",
+   "  --primary: #17642f;",
+   "  --primary-ink: #f3f5e5;",
+   "  --primary-hover: #1a5c2c;",
+   "  --primary-pressed: #1d5629;",
+   "  --primary-tint: #d9e4cf;",
+   "  --link: #17642f;",
+   "  --focus: #17642f;",
+   "  --field-1-bg: #dac8a9;  --field-1-ink: #2d3119;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "lemongrass-wire",
@@ -679,7 +995,27 @@
    "accent_bg": 3.32,
    "fields": []
   },
-  "accentUse": "large-and-ui"
+  "accentUse": "large-and-ui",
+  "css": [
+   "/* lemongrass-wire (Lemongrass wire), light. accentUse: large-and-ui */",
+   ":root {",
+   "  --bg: #fbfcf8;",
+   "  --surface: #eef3df;",
+   "  --text-primary: #2f361c;",
+   "  --text-secondary: #60674a;",
+   "  --text-tertiary: #60674a;",
+   "  --border: #dee0d9;",
+   "  --border-strong: #8f9484;",
+   "  --primary: #4b9d1c;",
+   "  --primary-ink: #15180c;",
+   "  --primary-hover: #478e1c;",
+   "  --primary-pressed: #43801c;",
+   "  --primary-tint: #e6f1de;",
+   "  --link: #44831c;",
+   "  --focus: #4b9d1c;",
+   "}",
+   "/* --link: accent mixed 25% toward ink to reach 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "glacier-cobalt",
@@ -722,7 +1058,28 @@
     9.45
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* glacier-cobalt (Glacier and cobalt), light. accentUse: text */",
+   ":root {",
+   "  --bg: #dee5eb;",
+   "  --surface: #d0dbe4;",
+   "  --text-primary: #18252f;",
+   "  --text-secondary: #485864;",
+   "  --text-tertiary: #485864;",
+   "  --border: #c2cad1;",
+   "  --border-strong: #768088;",
+   "  --primary: #0f42ba;",
+   "  --primary-ink: #dee5eb;",
+   "  --primary-hover: #103ea5;",
+   "  --primary-pressed: #123a93;",
+   "  --primary-tint: #c5d1e5;",
+   "  --link: #0f42ba;",
+   "  --focus: #0f42ba;",
+   "  --field-1-bg: #20326f;  --field-1-ink: #dee5eb;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "plum-ledger",
@@ -757,7 +1114,27 @@
    "accent_bg": 6.55,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* plum-ledger (Plum ledger), light. accentUse: text */",
+   ":root {",
+   "  --bg: #eae1e8;",
+   "  --surface: #e3d5e1;",
+   "  --text-primary: #341b31;",
+   "  --text-secondary: #694c65;",
+   "  --text-tertiary: #694c65;",
+   "  --border: #d1c5ce;",
+   "  --border-strong: #8a7987;",
+   "  --primary: #832677;",
+   "  --primary-ink: #eae1e8;",
+   "  --primary-hover: #77246c;",
+   "  --primary-pressed: #6d2363;",
+   "  --primary-tint: #decbda;",
+   "  --link: #832677;",
+   "  --focus: #832677;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "orchid-pop",
@@ -804,7 +1181,29 @@
     7.94
    ]
   },
-  "accentUse": "large-and-ui"
+  "accentUse": "large-and-ui",
+  "css": [
+   "/* orchid-pop (Orchid pop), light. accentUse: large-and-ui */",
+   ":root {",
+   "  --bg: #fdf9fb;",
+   "  --surface: #fbebf3;",
+   "  --text-primary: #4c2739;",
+   "  --text-secondary: #7b596a;",
+   "  --text-tertiary: #7b596a;",
+   "  --border: #e4dce0;",
+   "  --border-strong: #a08b95;",
+   "  --primary: #ee2fa2;",
+   "  --primary-ink: #180c12;",
+   "  --primary-hover: #d62e92;",
+   "  --primary-pressed: #c12d85;",
+   "  --primary-tint: #fbe1f0;",
+   "  --link: #ce2d8d;",
+   "  --focus: #ee2fa2;",
+   "  --field-1-bg: #fad82e;  --field-1-ink: #4c2739;",
+   "  --field-2-bg: #1540c1;  --field-2-ink: #fdf9fb;",
+   "}",
+   "/* --link: accent mixed 20% toward ink to reach 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "chalk-brass",
@@ -846,7 +1245,28 @@
     10.59
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* chalk-brass (Chalk and brass), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f8f9f3;",
+   "  --surface: #edefdf;",
+   "  --text-primary: #30341b;",
+   "  --text-secondary: #606549;",
+   "  --text-tertiary: #606549;",
+   "  --border: #dcddd5;",
+   "  --border-strong: #8f9181;",
+   "  --primary: #597a06;",
+   "  --primary-ink: #f8f9f3;",
+   "  --primary-hover: #537009;",
+   "  --primary-pressed: #4e660c;",
+   "  --primary-tint: #e5ead7;",
+   "  --link: #597a06;",
+   "  --focus: #597a06;",
+   "  --field-1-bg: #e8ebd6;  --field-1-ink: #30341b;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "meadow-dew",
@@ -889,7 +1309,28 @@
     11.51
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* meadow-dew (Meadow dew), light. accentUse: text */",
+   ":root {",
+   "  --bg: #e4efe1;",
+   "  --surface: #d3e7ce;",
+   "  --text-primary: #1c2e18;",
+   "  --text-secondary: #4b6046;",
+   "  --text-tertiary: #4b6046;",
+   "  --border: #c8d4c5;",
+   "  --border-strong: #7b8977;",
+   "  --primary: #2c721b;",
+   "  --primary-ink: #e4efe1;",
+   "  --primary-hover: #2a681b;",
+   "  --primary-pressed: #285f1a;",
+   "  --primary-tint: #cee0c9;",
+   "  --link: #2c721b;",
+   "  --focus: #2c721b;",
+   "  --field-1-bg: #daead7;  --field-1-ink: #1c2e18;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "denim-cream",
@@ -933,7 +1374,28 @@
     13.08
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* denim-cream (Denim and cream), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f9f4ee;",
+   "  --surface: #f4e8d9;",
+   "  --text-primary: #392d1d;",
+   "  --text-secondary: #6b5e4e;",
+   "  --text-tertiary: #6b5e4e;",
+   "  --border: #ded8d1;",
+   "  --border-strong: #948b80;",
+   "  --primary: #1f5cad;",
+   "  --primary-ink: #f9f4ee;",
+   "  --primary-hover: #235597;",
+   "  --primary-pressed: #264f85;",
+   "  --primary-tint: #dfe2e6;",
+   "  --link: #1f5cad;",
+   "  --focus: #1f5cad;",
+   "  --field-1-bg: #192b43;  --field-1-ink: #f9f4ee;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "periwinkle-post",
@@ -980,7 +1442,29 @@
     11.07
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* periwinkle-post (Periwinkle post), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f0f3fc;",
+   "  --surface: #e2e8fb;",
+   "  --text-primary: #242d47;",
+   "  --text-secondary: #565e77;",
+   "  --text-tertiary: #565e77;",
+   "  --border: #d3d7e3;",
+   "  --border-strong: #848a9d;",
+   "  --primary: #6355e3;",
+   "  --primary-ink: #f2f3f8;",
+   "  --primary-hover: #5a4fcc;",
+   "  --primary-pressed: #514ab7;",
+   "  --primary-tint: #dfe0f9;",
+   "  --link: #6355e3;",
+   "  --focus: #6355e3;",
+   "  --field-1-bg: #dbe6fa;  --field-1-ink: #242d47;",
+   "  --field-2-bg: #f9e2e7;  --field-2-ink: #242d47;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "pebble-violet",
@@ -1023,7 +1507,28 @@
     10.66
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* pebble-violet (Pebble and violet), light. accentUse: text */",
+   ":root {",
+   "  --bg: #e9e7e2;",
+   "  --surface: #e0dcd4;",
+   "  --text-primary: #2c2517;",
+   "  --text-secondary: #5f5745;",
+   "  --text-tertiary: #5f5745;",
+   "  --border: #cfccc6;",
+   "  --border-strong: #868177;",
+   "  --primary: #702fbb;",
+   "  --primary-ink: #e9e7e2;",
+   "  --primary-hover: #662da2;",
+   "  --primary-pressed: #5d2c8d;",
+   "  --primary-tint: #dad1dd;",
+   "  --link: #702fbb;",
+   "  --focus: #702fbb;",
+   "  --field-1-bg: #333028;  --field-1-ink: #e9e7e2;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "ochre-ledger",
@@ -1058,7 +1563,27 @@
    "accent_bg": 5.21,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* ochre-ledger (Ochre ledger), light. accentUse: text */",
+   ":root {",
+   "  --bg: #fcfbf5;",
+   "  --surface: #f4f0dc;",
+   "  --text-primary: #38331d;",
+   "  --text-secondary: #68634c;",
+   "  --text-tertiary: #68634c;",
+   "  --border: #e1dfd7;",
+   "  --border-strong: #959283;",
+   "  --primary: #995c0c;",
+   "  --primary-ink: #fcfbf5;",
+   "  --primary-hover: #8a560f;",
+   "  --primary-pressed: #7e5111;",
+   "  --primary-tint: #f0e8d9;",
+   "  --link: #995c0c;",
+   "  --focus: #995c0c;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "heather-moor",
@@ -1102,7 +1627,28 @@
     10.02
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* heather-moor (Heather moor), light. accentUse: text */",
+   ":root {",
+   "  --bg: #f7f2f7;",
+   "  --surface: #f1e5f1;",
+   "  --text-primary: #432343;",
+   "  --text-secondary: #745474;",
+   "  --text-tertiary: #745474;",
+   "  --border: #ded5de;",
+   "  --border-strong: #988598;",
+   "  --primary: #944291;",
+   "  --primary-ink: #f7f2f7;",
+   "  --primary-hover: #883d85;",
+   "  --primary-pressed: #7d397b;",
+   "  --primary-tint: #ebddeb;",
+   "  --link: #944291;",
+   "  --focus: #944291;",
+   "  --field-1-bg: #e6dbe6;  --field-1-ink: #432343;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "charcoal-ember",
@@ -1144,7 +1690,28 @@
     8.94
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* charcoal-ember (Charcoal and ember), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #1b110e;",
+   "  --surface: #2a1b17;",
+   "  --text-primary: #f0e7e5;",
+   "  --text-secondary: #a68b84;",
+   "  --text-tertiary: #a68b84;",
+   "  --border: #392f2c;",
+   "  --border-strong: #706664;",
+   "  --primary: #f17455;",
+   "  --primary-ink: #1b110e;",
+   "  --primary-hover: #f1856b;",
+   "  --primary-pressed: #f1947d;",
+   "  --primary-tint: #351d17;",
+   "  --link: #f17455;",
+   "  --focus: #f17455;",
+   "  --field-1-bg: #6a281b;  --field-1-ink: #f0e7e5;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "graphite-coral",
@@ -1180,7 +1747,27 @@
    "accent_bg": 7.02,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* graphite-coral (Graphite and coral), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #1c1e21;",
+   "  --surface: #24272b;",
+   "  --text-primary: #e5eaf0;",
+   "  --text-secondary: #8c9aac;",
+   "  --text-tertiary: #8c9aac;",
+   "  --border: #383b3e;",
+   "  --border-strong: #6c7073;",
+   "  --primary: #ef8e7a;",
+   "  --primary-ink: #1c1e21;",
+   "  --primary-hover: #ee9c8c;",
+   "  --primary-pressed: #eca89b;",
+   "  --primary-tint: #352b2c;",
+   "  --link: #ef8e7a;",
+   "  --focus: #ef8e7a;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "walnut-amber",
@@ -1221,7 +1808,28 @@
     10.16
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* walnut-amber (Walnut and amber), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #1e1910;",
+   "  --surface: #292216;",
+   "  --text-primary: #f0ede5;",
+   "  --text-secondary: #a0947b;",
+   "  --text-tertiary: #a0947b;",
+   "  --border: #3b372e;",
+   "  --border-strong: #716e65;",
+   "  --primary: #f29e0d;",
+   "  --primary-ink: #1e1910;",
+   "  --primary-hover: #f2aa2d;",
+   "  --primary-pressed: #f1b449;",
+   "  --primary-tint: #372910;",
+   "  --link: #f29e0d;",
+   "  --focus: #f29e0d;",
+   "  --field-1-bg: #423524;  --field-1-ink: #f0ede5;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "midnight-brass",
@@ -1256,7 +1864,27 @@
    "accent_bg": 7.52,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* midnight-brass (Midnight brass), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #1a1b13;",
+   "  --surface: #25251b;",
+   "  --text-primary: #f0f0e5;",
+   "  --text-secondary: #979972;",
+   "  --text-tertiary: #979972;",
+   "  --border: #383930;",
+   "  --border-strong: #66675d;",
+   "  --primary: #adb12c;",
+   "  --primary-ink: #1a1b13;",
+   "  --primary-hover: #b7ba48;",
+   "  --primary-pressed: #c0c360;",
+   "  --primary-tint: #2c2d16;",
+   "  --link: #adb12c;",
+   "  --focus: #adb12c;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "graphite-violet",
@@ -1292,7 +1920,27 @@
    "accent_bg": 7.55,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* graphite-violet (Graphite and violet), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #1c1e1a;",
+   "  --surface: #242722;",
+   "  --text-primary: #eaf0e5;",
+   "  --text-secondary: #899e79;",
+   "  --text-tertiary: #899e79;",
+   "  --border: #393b36;",
+   "  --border-strong: #6e716a;",
+   "  --primary: #ca9af4;",
+   "  --primary-ink: #1c1e1a;",
+   "  --primary-hover: #cfa7f2;",
+   "  --primary-pressed: #d3b2f0;",
+   "  --primary-tint: #312d34;",
+   "  --link: #ca9af4;",
+   "  --focus: #ca9af4;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "bottle-tan",
@@ -1335,7 +1983,28 @@
     6.84
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* bottle-tan (Bottle and tan), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #0f1f19;",
+   "  --surface: #132920;",
+   "  --text-primary: #e5f0ec;",
+   "  --text-secondary: #7a9f90;",
+   "  --text-tertiary: #7a9f90;",
+   "  --border: #2d3c37;",
+   "  --border-strong: #64726d;",
+   "  --primary: #c6b073;",
+   "  --primary-ink: #0f1f19;",
+   "  --primary-hover: #cbba85;",
+   "  --primary-pressed: #cfc295;",
+   "  --primary-tint: #253024;",
+   "  --link: #c6b073;",
+   "  --focus: #c6b073;",
+   "  --field-1-bg: #774422;  --field-1-ink: #e5f0ec;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "forest-copper",
@@ -1378,7 +2047,28 @@
     10.52
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* forest-copper (Forest and copper), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #0d1b14;",
+   "  --surface: #13261b;",
+   "  --text-primary: #e5f0ea;",
+   "  --text-secondary: #769c88;",
+   "  --text-tertiary: #769c88;",
+   "  --border: #2b3932;",
+   "  --border-strong: #637069;",
+   "  --primary: #de8754;",
+   "  --primary-ink: #0d1b14;",
+   "  --primary-hover: #df976a;",
+   "  --primary-pressed: #e0a47e;",
+   "  --primary-tint: #26281c;",
+   "  --link: #de8754;",
+   "  --focus: #de8754;",
+   "  --field-1-bg: #1c3b2b;  --field-1-ink: #e5f0ea;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "lagoon-amber",
@@ -1421,7 +2111,28 @@
     9.67
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* lagoon-amber (Lagoon and amber), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #0d1a1c;",
+   "  --surface: #122527;",
+   "  --text-primary: #e5eff0;",
+   "  --text-secondary: #789a9e;",
+   "  --text-tertiary: #789a9e;",
+   "  --border: #2b383a;",
+   "  --border-strong: #636f71;",
+   "  --primary: #eaa00c;",
+   "  --primary-ink: #0d1a1c;",
+   "  --primary-hover: #e9ac2e;",
+   "  --primary-pressed: #e9b64c;",
+   "  --primary-tint: #282a1a;",
+   "  --link: #eaa00c;",
+   "  --focus: #eaa00c;",
+   "  --field-1-bg: #174045;  --field-1-ink: #e5eff0;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "deep-sea",
@@ -1457,7 +2168,27 @@
    "accent_bg": 8.04,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* deep-sea (Deep sea), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #0d181c;",
+   "  --surface: #132329;",
+   "  --text-primary: #e5edf0;",
+   "  --text-secondary: #7c97a0;",
+   "  --text-tertiary: #7c97a0;",
+   "  --border: #2b363a;",
+   "  --border-strong: #636d71;",
+   "  --primary: #19bddd;",
+   "  --primary-ink: #0d181c;",
+   "  --primary-hover: #38c4e0;",
+   "  --primary-pressed: #52cae2;",
+   "  --primary-tint: #0e2c33;",
+   "  --link: #19bddd;",
+   "  --focus: #19bddd;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "ink-amber",
@@ -1500,7 +2231,28 @@
     8.99
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* ink-amber (Ink and amber), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #0d121c;",
+   "  --surface: #151d2e;",
+   "  --text-primary: #e5e9f0;",
+   "  --text-secondary: #8490a6;",
+   "  --text-tertiary: #8490a6;",
+   "  --border: #2b303a;",
+   "  --border-strong: #636771;",
+   "  --primary: #dd9f0e;",
+   "  --primary-ink: #0d121c;",
+   "  --primary-hover: #deaa30;",
+   "  --primary-pressed: #dfb44d;",
+   "  --primary-tint: #26231a;",
+   "  --link: #dd9f0e;",
+   "  --focus: #dd9f0e;",
+   "  --field-1-bg: #1e3d67;  --field-1-ink: #e5e9f0;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "midnight-indigo",
@@ -1536,7 +2288,27 @@
    "accent_bg": 7.05,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* midnight-indigo (Midnight indigo), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #0d0b19;",
+   "  --surface: #1b1633;",
+   "  --text-primary: #e7e5f0;",
+   "  --text-secondary: #8e89a9;",
+   "  --text-tertiary: #8e89a9;",
+   "  --border: #2c2a37;",
+   "  --border-strong: #64626e;",
+   "  --primary: #a48bf6;",
+   "  --primary-ink: #0d0b19;",
+   "  --primary-hover: #ae98f5;",
+   "  --primary-pressed: #b7a4f4;",
+   "  --primary-tint: #1f1a34;",
+   "  --link: #a48bf6;",
+   "  --focus: #a48bf6;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "plum-sprout",
@@ -1578,7 +2350,28 @@
     10.57
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* plum-sprout (Plum and sprout), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #1c141f;",
+   "  --surface: #291d2d;",
+   "  --text-primary: #ede5f0;",
+   "  --text-secondary: #a38bab;",
+   "  --text-tertiary: #a38bab;",
+   "  --border: #39313c;",
+   "  --border-strong: #6f6772;",
+   "  --primary: #39c56c;",
+   "  --primary-ink: #1c141f;",
+   "  --primary-hover: #54ca80;",
+   "  --primary-pressed: #6bce91;",
+   "  --primary-tint: #1f2928;",
+   "  --link: #39c56c;",
+   "  --focus: #39c56c;",
+   "  --field-1-bg: #402848;  --field-1-ink: #ede5f0;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "mulberry-night",
@@ -1620,7 +2413,28 @@
     7.9
    ]
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* mulberry-night (Mulberry night), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #1e101a;",
+   "  --surface: #2d1827;",
+   "  --text-primary: #f0e5ed;",
+   "  --text-secondary: #a8879e;",
+   "  --text-tertiary: #a8879e;",
+   "  --border: #3b2e38;",
+   "  --border-strong: #71656e;",
+   "  --primary: #f17ece;",
+   "  --primary-ink: #1e101a;",
+   "  --primary-hover: #f18dd3;",
+   "  --primary-pressed: #f19bd7;",
+   "  --primary-tint: #371d30;",
+   "  --link: #f17ece;",
+   "  --focus: #f17ece;",
+   "  --field-1-bg: #7a1f59;  --field-1-ink: #f0e5ed;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  },
  {
   "id": "garnet-dusk",
@@ -1656,6 +2470,26 @@
    "accent_bg": 7.05,
    "fields": []
   },
-  "accentUse": "text"
+  "accentUse": "text",
+  "css": [
+   "/* garnet-dusk (Garnet dusk), dark. accentUse: text */",
+   ":root {",
+   "  --bg: #1c1114;",
+   "  --surface: #2b1a1e;",
+   "  --text-primary: #f0e5e8;",
+   "  --text-secondary: #a98890;",
+   "  --text-tertiary: #a98890;",
+   "  --border: #3a2f32;",
+   "  --border-strong: #716669;",
+   "  --primary: #ed7e97;",
+   "  --primary-ink: #1c1114;",
+   "  --primary-hover: #ed8da3;",
+   "  --primary-pressed: #ee9bae;",
+   "  --primary-tint: #351e24;",
+   "  --link: #ed7e97;",
+   "  --focus: #ed7e97;",
+   "}",
+   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+  ]
  }
 ]

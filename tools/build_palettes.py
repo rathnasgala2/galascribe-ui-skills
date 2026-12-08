@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Build references/palettes.json from a raw palette list.
+"""Maintainer tool: build the visual-polish palettes.json from tools/palettes.raw.json.
 
 Usage: build_palettes.py [RAW_JSON [OUT_JSON]]
-Defaults: references/palettes.raw.json in, references/palettes.json out.
-Adds mode, contrast and accentUse to each palette. Standard library only.
+Defaults: tools/palettes.raw.json in, the plugin palettes.json out.
+Adds mode, contrast, accentUse and css (role token lines) to each palette. Standard library only.
 After it, run pick_palette.py --write-index, then check_palette_design.py.
 """
 import json
 import os
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))
+from pick_palette import css_lines  # noqa: E402
 
 
 def lum(h):
@@ -37,12 +40,14 @@ def build(p):
     }
     a = q["contrast"]["accent_bg"]
     q["accentUse"] = "text" if a >= 4.5 else "large-and-ui" if a >= 3 else "fill-only"
+    q["css"] = css_lines(q)
     return q
 
 
 if __name__ == "__main__":
-    refs = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "references")
-    src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(refs, "palettes.raw.json")
+    here = os.path.dirname(os.path.realpath(__file__))
+    refs = os.path.join(here, "..", "ui-design", "skills", "visual-polish", "references")
+    src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "palettes.raw.json")
     out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(refs, "palettes.json")
     with open(src) as f:
         raw = json.load(f)

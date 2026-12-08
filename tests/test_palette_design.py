@@ -8,7 +8,7 @@ import sys
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCRIPT = os.path.join(ROOT, "skills", "visual-polish", "scripts", "check_palette_design.py")
+SCRIPT = os.path.join(ROOT, "tools", "check_palette_design.py")
 
 
 class PaletteDesignTest(unittest.TestCase):

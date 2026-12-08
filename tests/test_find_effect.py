@@ -1,4 +1,4 @@
-"""Tests for skills/showpiece-effects/scripts/find_effect.py and effects.json.
+"""Tests for tools/find_effect.py and the showpiece-effects effects.json.
 
 Run: python3 -m unittest discover -s tests -p 'test_*.py'
 Search cases state the answer first, read from the catalogue, then check the ranking.
@@ -10,7 +10,7 @@ import sys
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCRIPT_DIR = os.path.join(ROOT, "skills", "showpiece-effects", "scripts")
+SCRIPT_DIR = os.path.join(ROOT, "tools")
 SCRIPT = os.path.join(SCRIPT_DIR, "find_effect.py")
 sys.path.insert(0, SCRIPT_DIR)
 import find_effect as fe  # noqa: E402

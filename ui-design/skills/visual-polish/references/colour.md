@@ -262,7 +262,7 @@ Tune by eye. These are a workable default.
 - Gradients: keep the two hues less than 30 degrees apart (see images-and-finishing.md).
 - Check on a low-quality monitor or a phone outside. Light borders and pale tints vanish first.
 
-Palette library: before you invent a palette, run the palette picker (`SKILL.md`, "Running the palette picker") and expand a library palette as `palette-library.md` describes. This file explains the rules the expansion follows.
+Palette library: before you invent a palette, read the palette index (`SKILL.md`, "Applying a library palette") and expand a library palette as `palette-library.md` describes. This file explains the rules the expansion follows.
 
 ## 17. Proportions, perceptual colour and panels
 
