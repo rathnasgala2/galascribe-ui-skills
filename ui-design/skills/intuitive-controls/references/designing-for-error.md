@@ -337,7 +337,7 @@ After: title "Delete 12 pages from 'Acme site'?", body "They move to Trash for 3
 
 Error message.
 Before: banner "Error: validation failed", form cleared.
-After: summary "2 problems to fix" with links, inline "Enter an email address like ana@acme.com" under the email field, values kept, focus on the first field.
+After: summary "2 problems to fix" with links, inline "Enter an email address like `ana@acme.com`" under the email field, values kept, focus on the first field.
 
 Sensibility check.
 ```js

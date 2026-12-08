@@ -54,7 +54,7 @@ Contents:
 8. Do not add your own spinners. The sheet already shows loading and progress.
 
 ### Website icon
-- Sites with Apple Pay provide an icon used in authorization, especially Handoff to another device, and in Wallet for subscriptions. Sizes: 60x60 pt at @2x (120x120 px) and at @3x (180x180 px).
+- Sites with Apple Pay provide an icon used in authorization, especially Handoff to another device, and in Wallet for subscriptions. Sizes: 60x60 pt at `@2x` (120x120 px) and at `@3x` (180x180 px).
 
 ### Errors and validation
 1. Before authorization, only card type and a redacted shipping address are visible to you (privacy). Validate what you can then, and always show errors when authorization fails.
@@ -236,7 +236,7 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 - Pass Designer previews and builds passes from templates.
 - Styles: boarding pass (semantic tags for airlines; fields for other transport), coupon, event ticket (poster style uses full artwork; standard uses fields plus background and thumbnail), store card (loyalty, gift, balance), poster generic (full background, flexible), generic (gym card, coat check).
 
-### Images (PNG, @2x and @3x, keep files small)
+### Images (PNG, `@2x` and `@3x`, keep files small)
 | Image | File | Size (pt) | Used for |
 |---|---|---|---|
 | Logo | logo.png | 50 high, 50 to 160 wide | Field-based styles, top leading. No inner drop shadows |

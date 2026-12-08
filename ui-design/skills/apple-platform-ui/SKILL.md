@@ -283,7 +283,7 @@ withAnimation(reduceMotion ? .easeInOut(duration: 0.15) : .spring(duration: 0.4,
 | Possessives | "Favorites", not "Your Favorites". |
 | Flows | "Get Started", then the same word each step (Continue or Next), end with "Done". |
 | Input verb | "Tap" on touch, "click" with a pointer. |
-| Hints | Show a format ("name@example.com"). Settings labels are practical names. |
+| Hints | Show a format ("`name@example.com`"). Settings labels are practical names. |
 | Permission strings | Specific purpose: "The app records during the night to detect snoring sounds." No "Turn on" call to action. |
 
 | Before | After |

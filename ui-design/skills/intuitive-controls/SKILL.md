@@ -241,7 +241,7 @@ Set the status to "Saving...", then "Saved just now" or "Not saved. Your changes
 
 Error that clears the form.
 Before: banner "Invalid input", all fields reset.
-After: values kept, summary "1 problem to fix" linking to the field, inline text "Enter an email like ana@acme.com", focus on the field.
+After: values kept, summary "1 problem to fix" linking to the field, inline text "Enter an email like `ana@acme.com`", focus on the field.
 
 Toggle with unclear state.
 Before: a grey knob in both states, label "Notifications".

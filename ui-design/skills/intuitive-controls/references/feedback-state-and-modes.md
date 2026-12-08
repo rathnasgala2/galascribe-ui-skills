@@ -39,7 +39,7 @@ Instant results can feel untrustworthy when the person expects work (a payment, 
 ## 3. The four feedback qualities
 
 1. Immediate. The first signal comes within 100 ms. Even "Saving..." at once beats a perfect message at 3 s.
-2. Informative. It says what happened in the person's terms: "Invoice 104 sent to ana@acme.com", not "Success". Include the object, the effect, and where to find it.
+2. Informative. It says what happened in the person's terms: "Invoice 104 sent to `ana@acme.com`", not "Success". Include the object, the effect, and where to find it.
 3. Proportionate (not excessive). Small action, small signal. A like needs a counter change. A checkout needs a full confirmation page. Repeated routine acknowledgements teach people to ignore feedback.
 4. Prioritised. When many things happen, show the one that needs attention first. Errors that block, then warnings that need a decision, then info. Collapse or queue the rest.
 

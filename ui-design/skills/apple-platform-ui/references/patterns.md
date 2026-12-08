@@ -73,7 +73,7 @@ Show the tip once, near the control, on first need. Store dismissal.
 
 1. Gather first. Do not ask for what you can read from settings or from permissioned sources (location, calendar).
 2. Support every input method: keyboard, dictation, paste, drag and drop, pickers, scanning, autofill.
-3. State what you need: a label ("Email") and a hint (name@example.com). Prefill sensible defaults.
+3. State what you need: a label ("Email") and a hint (`name@example.com`). Prefill sensible defaults.
 4. Secure fields for secrets. Never prepopulate a password field. Use biometrics or keychain instead.
 5. Offer choices instead of typing: picker, menu, segmented control.
 6. Validate as people enter. Show the error the moment you detect it and next to the field. Email: validate on leaving the field. New username or password: validate before they move on.

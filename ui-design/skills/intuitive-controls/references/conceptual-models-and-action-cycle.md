@@ -185,7 +185,7 @@ Task: a user wants to invite a teammate with edit rights.
 | Settings page | 1 | slow | Invite lives under "Seats" | Rename to "Team and invites" |
 | Click Invite | 3 | pass | | |
 | Form: email, role | 4 | fail | Role defaults to "Member" with no description | Describe each role in one line, default to least access |
-| Send | 5 | fail | No result shown, the form just closes | Show "Invite sent to ana@acme.com. Expires in 7 days" and show the pending row |
+| Send | 5 | fail | No result shown, the form just closes | Show "Invite sent to `ana@acme.com`. Expires in 7 days" and show the pending row |
 | Pending list | 6 | slow | Status "Awaiting" is unclear | "Invite sent. Not accepted yet" |
 | Done? | 7 | fail | No way to see the role granted | Show role in the row |
 

@@ -105,10 +105,10 @@ Content should feel the same everywhere with no manual sync.
 - Compact view (below the transcript, about keyboard height) holds the most-used items. Expanded view for the rest. Allow text editing only in expanded view.
 - Stickers: expressive, inclusive, legible on any background and when rotated or scaled. Transparency helps blending. Give each a localized alternative description for VoiceOver.
 - App icon sizes (square corners, system rounds them), width x height px:
-  - Messages, notifications and the app drawer use several sizes (@2x px: 148x110, 143x100, 120x90, 64x48, 54x40; @3x px: 180x135, 96x72, 81x60). Which size serves which place was in an image: see the live page.
-  - Settings: 58x58 (@2x), 87x87 (@3x).
+  - Messages, notifications and the app drawer use several sizes (`@2x` px: 148x110, 143x100, 120x90, 64x48, 54x40; `@3x` px: 180x135, 96x72, 81x60). Which size serves which place was in an image: see the live page.
+  - Settings: 58x58 (`@2x`), 87x87 (`@3x`).
   - App Store: 1024x1024.
-- Sticker sizes (@3x px): small 300x300, regular 408x408, large 618x618. Use one size per pack. System downscales for @2x and @1x.
+- Sticker sizes (`@3x` px): small 300x300, regular 408x408, large 618x618. Use one size per pack. System downscales for `@2x` and `@1x`.
 - Files at most 500 KB. Formats: PNG (8-bit transparency, no animation), APNG (8-bit transparency, animation), GIF (single-color transparency, animation), JPEG (neither).
 
 ## 7. Live Photos

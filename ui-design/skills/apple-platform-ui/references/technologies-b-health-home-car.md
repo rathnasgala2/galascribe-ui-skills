@@ -23,7 +23,7 @@ Drivers use it while driving. Build with the system templates (audio, communicat
 - Display sizes (px): 800x480 (5:3), 960x540 (16:9), 1280x720 (16:9), 1920x720 (8:3). The system scales to look about the same size on each.
 - Layout: clean, scannable, no clutter, consistent. Big items look important and are easier to tap. Put key content and controls in the upper half.
 - Color: limited palette that matches the logo. Do not use one color for interactive and non-interactive elements. Test in a real car, in different light (night, sun glare, window tint). Support light and dark. Do not rely on color alone.
-- Images: supply @2x and @3x for all artwork (landscape and portrait supported). Reuse the iPhone app icon. Do not use a black icon background (lighten it or add a border). App icon sizes: 120x120 px (@2x), 180x180 px (@3x).
+- Images: supply `@2x` and `@3x` for all artwork (landscape and portrait supported). Reuse the iPhone app icon. Do not use a black icon background (lighten it or add a border). App icon sizes: 120x120 px (`@2x`), 180x180 px (`@3x`).
 
 ## 2. HealthKit
 
@@ -96,9 +96,9 @@ Use HomeKit terms exactly. Home is the root of the hierarchy (homes, rooms, zone
 - Custom links use Apple artwork unaltered and exact terms: Game Center (not GameKit or game center), Game Center Profile, Achievements (not Awards, Trophies), Leaderboards (not Rankings, Scores), Challenges (not Competitions), Add Friends.
 - Achievements: four states (locked, in progress, hidden, completed). Upload order is display order. Title and description max two lines each (title-style caps for title, sentence-style for description). Use progressive achievements. One unique image per achievement, circular mask so keep content centered. Image size: see the live page.
 - Leaderboards: classic (best all time) or recurring (resets on an interval). Group with leaderboard sets (difficulty, activity, genre). One unique image each. tvOS needs layered images for focus. Keep key content clear of crops. Image size: see the live page.
-- Challenges: built on leaderboards, 1 to 5 minutes, solo-playable, skill-based. Track the most recent score, not personal best or total progress. Deep-link into the exact mode, run onboarding first and say the challenge starts afterward. Artwork: JPEG or PNG, sRGB or P3, 72 DPI minimum, 1920x1080 pt (3840x2160 px at @2x), cropped area 1465x767 pt (2930x1534 px at @2x). Keep key content out of the title and description area. Localize text in the art through App Store Connect or Xcode.
+- Challenges: built on leaderboards, 1 to 5 minutes, solo-playable, skill-based. Track the most recent score, not personal best or total progress. Deep-link into the exact mode, run onboarding first and say the challenge starts afterward. Artwork: JPEG or PNG, sRGB or P3, 72 DPI minimum, 1920x1080 pt (3840x2160 px at `@2x`), cropped area 1465x767 pt (2930x1534 px at `@2x`). Keep key content out of the title and description area. Localize text in the art through App Store Connect or Xcode.
 - Multiplayer (real-time or turn-based): party codes are alphanumeric, typically eight characters (for example 2MP4-9CMF). Allow late join, early leave, return, show the current code, allow manual entry. Default invite UI covers nearby or recent players, friends, contacts. Activity artwork uses the same spec as challenge artwork.
-- tvOS: optional dashboard image 600x180 pt (1200x360 px at @2x), PNG, TIF or JPG, sRGB or P3, 72 DPI minimum. Use a logo or word mark, not the app icon.
+- tvOS: optional dashboard image 600x180 pt (1200x360 px at `@2x`), PNG, TIF or JPG, sRGB or P3, 72 DPI minimum. Use a logo or word mark, not the app icon.
 - watchOS: no system Game Center UI. The content appears on the paired iPhone.
 
 ## 7. Augmented reality (iOS, iPadOS)

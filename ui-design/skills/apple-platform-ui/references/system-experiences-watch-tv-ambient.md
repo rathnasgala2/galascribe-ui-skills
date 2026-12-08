@@ -30,7 +30,7 @@ A complication shows timely information on the watch face at every wrist raise. 
 | Rectangular | Rounded, Medium | 16.5, 17.5, 18, 19.5 pt |
 Circular text can curve along the bezel on some faces (Infograph), filling nearly 180 degrees before truncating. Circular, corner and gauge images get a circular mask. Large rectangular images get a 4 pt corner radius.
 
-Sampled image sizes (pt, @2x doubles the pixels)
+Sampled image sizes (pt, `@2x` doubles the pixels)
 | Layout | 40mm | 45mm and 49mm |
 |---|---|---|
 | Circular image | 42x42 | 50x50 |

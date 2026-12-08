@@ -192,7 +192,7 @@ Use `<bdi>` for user-generated names. Do not flip `<img>` photos.
 10. Empty states: say what to do next and give the button or link. Keep the voice, keep it useful.
 11. Errors: put near the problem, do not blame, say how to fix. "Choose a password with at least 8 characters." beats "That password is too short." Skip "Oops!".
 12. Settings labels: practical names. Explain what the setting does when on, and let people infer the opposite. If you must point to a setting, give a direct link or button, not a path.
-13. Text field hints show format ("name@example.com") or description. Errors next to the field.
+13. Text field hints show format ("`name@example.com`") or description. Errors next to the field.
 14. Choose the delivery by urgency: inline text, banner, alert, notification.
 15. Size of writing follows the device: tiny watch screens need brevity, TV text must be large and short, and a TV is seen by a room.
 

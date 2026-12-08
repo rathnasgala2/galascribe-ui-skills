@@ -7,7 +7,7 @@ Contents
 2. Do you need a web font at all
 3. Formats
 4. Variable fonts
-5. @font-face anatomy
+5. `@font-face` anatomy
 6. Subsetting and unicode-range
 7. Loading strategy and font-display
 8. Preload and connections
@@ -87,7 +87,7 @@ A variable font holds a range along one or more axes in one file.
 }
 ```
 
-## 5. @font-face anatomy
+## 5. `@font-face` anatomy
 
 ```css
 @font-face {

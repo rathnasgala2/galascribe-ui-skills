@@ -152,8 +152,8 @@ Further icon rules:
 macOS document icons:
 - A document icon is a paper sheet with a folded top-right corner. If you supply none, macOS composites your app icon and the file extension.
 - You supply any mix of background fill, centre image and text. The system layers, masks and composites them.
-- Background fill sizes (px, @1x and @2x): 512 and 1024; 256 and 512; 128 and 256; 32 and 64; 16 and 32. Nothing important in the top-right corner (the fold covers it). Use simple shapes and a limited palette. Reduce detail in small sizes (fewer, thicker lines on the reduced grid, none at 16 px).
-- Centre image: half the size of the canvas. Sizes (px, @1x and @2x): 256 and 512; 128 and 256; 32 and 64; 16 and 32. Keep about 80 percent of the canvas used and a margin of about 10 percent (a 256 canvas keeps content inside about 205 px).
+- Background fill sizes (px, `@1x` and `@2x`): 512 and 1024; 256 and 512; 128 and 256; 32 and 64; 16 and 32. Nothing important in the top-right corner (the fold covers it). Use simple shapes and a limited palette. Reduce detail in small sizes (fewer, thicker lines on the reduced grid, none at 16 px).
+- Centre image: half the size of the canvas. Sizes (px, `@1x` and `@2x`): 256 and 512; 128 and 256; 32 and 64; 16 and 32. Keep about 80 percent of the canvas used and a margin of about 10 percent (a 256 canvas keeps content inside about 205 px).
 - Extension text: the system shows the file extension at the bottom, capitalised and auto-scaled. Give a short descriptive term if the extension is unfamiliar (for example "scene" for scn).
 
 ## 6. SF Symbols
@@ -225,10 +225,10 @@ Rules:
 
 | Platform | Scale factors |
 |---|---|
-| iOS | @2x and @3x |
-| iPadOS, watchOS | @2x |
-| macOS, tvOS | @1x and @2x |
-| visionOS | @2x or higher, prefer vectors |
+| iOS | `@2x` and `@3x` |
+| iPadOS, watchOS | `@2x` |
+| macOS, tvOS | `@1x` and `@2x` |
+| visionOS | `@2x` or higher, prefer vectors |
 
 | Type | Format |
 |---|---|
@@ -241,10 +241,10 @@ Rules:
 Design at the lowest resolution and scale up. Align control points to whole values at 1x. Include a colour profile. Test on real devices. watchOS: autoscaling PDFs designed for 40 and 42 mm at 2x scale to 90 percent on 38 mm, 106 percent on 41 mm, 110 percent on 44 mm, 119 percent on 45 and 49 mm. tvOS layered images need an opaque background layer, text in the foreground layer, and a safe zone.
 
 More image rules:
-- A point is an abstract unit. On 2D screens it maps to 1, 2 or 3 pixels (the scale factor). In visionOS a point is an angular value, so content scales with viewing distance. Name files with @1x, @2x, @3x in the asset catalog.
+- A point is an abstract unit. On 2D screens it maps to 1, 2 or 3 pixels (the scale factor). In visionOS a point is an angular value, so content scales with viewing distance. Name files with `@1x`, `@2x`, `@3x` in the asset catalog.
 - Keep vector control points on whole values at 1x so they stay on the pixel grid at 2x and 3x.
 - tvOS layered images: two to five layers. The tvOS app icon must be layered. Other focusable images should be layered where possible. Foreground holds prominent items and text, middle holds secondary content and shadows, background is opaque (an error if it is not). Keep depth simple and subtle. Leave a safe zone around foreground content because focus scaling crops it. Use standard views and focus APIs for the automatic parallax. Runtime-downloaded layered images must be `.lcr` files made with `layerutil` from LSR or Photoshop files, and are not embedded. Preview in Xcode, Parallax Previewer or Parallax Exporter, then on a real TV.
-- visionOS: images appear at many sizes, so prefer vectors for 2D art. If you need bitmaps, a higher resolution than @2x looks sharper up close, at a cost in file size and speed. Spatial photos are stereo HEIC with spatial metadata (from iPhone 15 Pro or later, Apple Vision Pro or compatible cameras). A spatial scene is a 3D image made from a 2D one (it can take seconds to generate). Show them in separate views (sheet, window), not inline, or leave generous space around inline stereo images. Use the feathered glass background effect behind text over spatial photos. Mind comfort when changing disparity. Make spatial scenes large and centred, and keep immersive UI minimal. Do not show many scenes at once.
+- visionOS: images appear at many sizes, so prefer vectors for 2D art. If you need bitmaps, a higher resolution than `@2x` looks sharper up close, at a cost in file size and speed. Spatial photos are stereo HEIC with spatial metadata (from iPhone 15 Pro or later, Apple Vision Pro or compatible cameras). A spatial scene is a 3D image made from a 2D one (it can take seconds to generate). Show them in separate views (sheet, window), not inline, or leave generous space around inline stereo images. Use the feathered glass background effect behind text over spatial photos. Mind comfort when changing disparity. Make spatial scenes large and centred, and keep immersive UI minimal. Do not show many scenes at once.
 - watchOS: avoid transparency to keep files small (unless the image is a template, as in complications and menu icons). Include a constant background in the image.
 
 ## 9. Motion

@@ -382,7 +382,7 @@ const stopPill = (function () {
 - Touch: works (tap moves the pill).
 - Failure modes: applying the gooey filter to the text (blurs it); `filter` on a huge element; the indicator and real current-page state out of sync (the code above keeps `aria-current` on the real link); fading the pill with its own `opacity` (the filter then turns it fully transparent; fade the layer instead).
 
-## A4. Perspective grid floor and @property glow
+## A4. Perspective grid floor and `@property` glow
 
 Effects: perspective-grid-floor, border-glow (animated angle), floating-3d-object.
 
