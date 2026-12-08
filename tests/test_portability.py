@@ -303,8 +303,10 @@ class PluginShape(unittest.TestCase):
     def test_each_plugin_is_complete_and_within_the_text_limit(self):
         self.assertEqual(len(PLUGINS), 5)
         for plugin in PLUGINS:
-            for needed in ("README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json"),
-                           os.path.join(".claude-plugin", "icon.png")):
+            # No image inside a plugin: the directory's automated review refuses a version that has one.
+            # The listing icon was taken at first submission; the source image is assets/icon.png.
+            self.assertEqual(glob.glob(os.path.join(plugin, "**", "*.png"), recursive=True), [])
+            for needed in ("README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json")):
                 self.assertTrue(os.path.isfile(os.path.join(plugin, needed)), (plugin, needed))
             size = 0
             for base, _, files in os.walk(plugin):

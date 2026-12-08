@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "UI design skills that make a coding agent design, build and review interfaces to a professional standard.",
-    "version": "0.6.1"
+    "version": "0.6.2"
   },
   "plugins": [
     {
       "name": "galascribe-visual-design",
       "source": "./galascribe-visual-design",
       "description": "Two skills that make a coding agent set hierarchy, spacing, colour and type so a screen looks designed. Includes a library of 40 original, contrast-checked colour palettes.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "author": {
         "name": "Galascribe"
       },
@@ -30,7 +30,7 @@
       "name": "galascribe-usability",
       "source": "./galascribe-usability",
       "description": "Three skills that make a coding agent build pages people can use at a glance, controls that explain themselves, and small interactions that are specified before they are coded.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "author": {
         "name": "Galascribe"
       },
@@ -47,7 +47,7 @@
       "name": "galascribe-native-ui",
       "source": "./galascribe-native-ui",
       "description": "One skill that makes a coding agent build apps and web apps that follow the conventions of iOS, iPadOS and macOS, in SwiftUI or HTML and CSS.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "author": {
         "name": "Galascribe"
       },
@@ -64,7 +64,7 @@
       "name": "galascribe-design-process",
       "source": "./galascribe-design-process",
       "description": "Two skills for before and after the build: turn a feature request into a testable bet before any UI is made, and review a working demo bluntly with a clear verdict.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "author": {
         "name": "Galascribe"
       },
@@ -81,7 +81,7 @@
       "name": "galascribe-showpiece-effects",
       "source": "./galascribe-showpiece-effects",
       "description": "One skill that picks and builds a fitting scroll, cursor, type or 3D effect for a marketing page, from a catalogue of 154 effects with browser-tested recipes, and refuses on product screens.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "author": {
         "name": "Galascribe"
       },

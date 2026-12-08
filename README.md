@@ -23,7 +23,7 @@ Five Claude Code plugins, nine skills in all, that make a coding agent design, b
 
 ## Where things are
 
-- Each `galascribe-*` folder is one plugin. It holds only Markdown, JSON and one PNG. Its README lists its skills and the sources of the ideas.
+- Each `galascribe-*` folder is one plugin. It holds only Markdown and JSON. Its README lists its skills and the sources of the ideas.
 - `tools/` holds maintainer scripts that rebuild and check the palette and effect data. They are not part of any plugin.
 - `tests/` holds the tests for the tools and the data, and a browser gate for the effect recipes.
 - `.claude-plugin/marketplace.json` lists the plugins for `/plugin marketplace add`.

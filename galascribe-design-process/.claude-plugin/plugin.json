@@ -1,6 +1,6 @@
 {
   "name": "galascribe-design-process",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "Two skills for before and after the build: turn a feature request into a testable bet before any UI is made, and review a working demo bluntly with a clear verdict.",
   "author": {
     "name": "Galascribe"
