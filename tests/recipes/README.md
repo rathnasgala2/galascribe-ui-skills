@@ -1,6 +1,6 @@
 # Recipe gate
 
-Browser tests for the build recipes in `ui-design/skills/showpiece-effects/references/`
+Browser tests for the build recipes in `galascribe-showpiece-effects/skills/showpiece-effects/references/`
 (`build-scroll.md`, `build-cursor-and-type.md`, `build-media-and-transitions.md`,
 `build-shader-3d-and-ambient.md`) and the code blocks in `guardrails.md`.
 

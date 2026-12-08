@@ -3,7 +3,7 @@
 
 Run: python3 tools/check_palette_design.py
 Reads palettes.raw.json from tools/, and palettes.json and palette-index.md from
-ui-design/skills/visual-polish/references/. Prints one FAIL line per broken rule and exits 1, or exits 0.
+galascribe-visual-design/skills/visual-polish/references/. Prints one FAIL line per broken rule and exits 1, or exits 0.
 Standard library only, Python 3.8 or later.
 """
 import colorsys
@@ -15,7 +15,7 @@ import sys
 from collections import Counter
 
 HERE = os.path.dirname(os.path.realpath(__file__))
-REF = os.path.join(HERE, "..", "ui-design", "skills", "visual-polish", "references")
+REF = os.path.join(HERE, "..", "galascribe-visual-design", "skills", "visual-polish", "references")
 RAW = os.path.join(HERE, "palettes.raw.json")
 HEX = re.compile(r"^#[0-9a-f]{6}$")
 KEYS = ["bg", "surface", "ink", "muted", "accent", "accentInk"]

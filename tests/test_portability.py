@@ -13,8 +13,8 @@ import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PLUGIN = os.path.join(ROOT, "ui-design")
-SKILLS = os.path.join(PLUGIN, "skills")
+PLUGINS = sorted(d for d in glob.glob(os.path.join(ROOT, "galascribe-*")) if os.path.isdir(d))
+TEXT_LIMIT = 500 * 1024  # the plugin directory's limit on text per plugin
 TOOLS = os.path.join(ROOT, "tools")
 
 SPECS = {
@@ -33,7 +33,9 @@ ALLOWED_EXT = {".md", ".json", ".png"}
 
 
 def skill_dir(name, root=ROOT):
-    return os.path.join(root, "ui-design", "skills", name)
+    found = glob.glob(os.path.join(root, "galascribe-*", "skills", name))
+    assert len(found) == 1, (name, found)
+    return found[0]
 
 
 def refs(name, file, root=ROOT):
@@ -85,7 +87,8 @@ def copy_repo(dest):
     """Copy tools and the plugin into dest, the layout the tools expect."""
     ig = shutil.ignore_patterns("__pycache__")
     shutil.copytree(TOOLS, os.path.join(dest, "tools"), ignore=ig)
-    shutil.copytree(PLUGIN, os.path.join(dest, "ui-design"), ignore=ig)
+    for plugin in PLUGINS:
+        shutil.copytree(plugin, os.path.join(dest, os.path.basename(plugin)), ignore=ig)
 
 
 def read_entry(name, target):
@@ -246,9 +249,10 @@ class Css(unittest.TestCase):
 class PluginShape(unittest.TestCase):
     def plugin_files(self):
         out = []
-        for base, dirs, files in os.walk(PLUGIN):
-            dirs[:] = [d for d in dirs if d != "__pycache__"]
-            out += [os.path.join(base, f) for f in files]
+        for plugin in PLUGINS:
+            for base, dirs, files in os.walk(plugin):
+                dirs[:] = [d for d in dirs if d != "__pycache__"]
+                out += [os.path.join(base, f) for f in files]
         return out
 
     def test_only_allowed_file_types(self):
@@ -264,12 +268,12 @@ class PluginShape(unittest.TestCase):
 
     def test_no_scripts_folder_or_shebang(self):
         for path in self.plugin_files():
-            self.assertNotIn("scripts", os.path.relpath(path, PLUGIN).split(os.sep))
+            self.assertNotIn("scripts", os.path.relpath(path, ROOT).split(os.sep))
             with open(path, "rb") as f:
                 self.assertNotEqual(f.read(2), b"#!", path)
 
     def test_no_script_instructions_in_markdown(self):
-        files = glob.glob(os.path.join(PLUGIN, "**", "*.md"), recursive=True)
+        files = [p for p in self.plugin_files() if p.endswith(".md")]
         self.assertTrue(files)
         pattern = re.compile(r"python3|scripts/|SKILL_DIR|\.py\b|\bnode ")
         bad = []
@@ -281,19 +285,41 @@ class PluginShape(unittest.TestCase):
         self.assertEqual(bad, [])
 
     def test_skill_files_stay_within_400_lines(self):
-        for path in glob.glob(os.path.join(SKILLS, "*", "SKILL.md")):
+        for path in glob.glob(os.path.join(ROOT, "galascribe-*", "skills", "*", "SKILL.md")):
             with open(path, encoding="utf-8") as f:
                 self.assertLessEqual(len(f.read().split("\n")) - 1, 400, path)
 
     def test_manifests_agree(self):
-        with open(os.path.join(PLUGIN, ".claude-plugin", "plugin.json"), encoding="utf-8") as f:
-            plugin = json.load(f)
         with open(os.path.join(ROOT, ".claude-plugin", "marketplace.json"), encoding="utf-8") as f:
             market = json.load(f)
-        entry = market["plugins"][0]
-        self.assertEqual(entry["source"], "./ui-design")
-        self.assertEqual(entry["name"], plugin["name"])
-        self.assertEqual(entry["version"], plugin["version"])
+        self.assertEqual(sorted(e["source"] for e in market["plugins"]),
+                         sorted("./" + os.path.basename(p) for p in PLUGINS))
+        for entry in market["plugins"]:
+            with open(os.path.join(ROOT, entry["source"], ".claude-plugin", "plugin.json"), encoding="utf-8") as f:
+                plugin = json.load(f)
+            self.assertEqual(entry["name"], plugin["name"])
+            self.assertEqual(entry["version"], plugin["version"])
+
+    def test_each_plugin_is_complete_and_within_the_text_limit(self):
+        self.assertEqual(len(PLUGINS), 5)
+        for plugin in PLUGINS:
+            for needed in ("README.md", "LICENSE", os.path.join(".claude-plugin", "plugin.json"),
+                           os.path.join(".claude-plugin", "icon.png")):
+                self.assertTrue(os.path.isfile(os.path.join(plugin, needed)), (plugin, needed))
+            size = 0
+            for base, _, files in os.walk(plugin):
+                size += sum(os.path.getsize(os.path.join(base, f)) for f in files if not f.endswith(".png"))
+            self.assertLessEqual(size, TEXT_LIMIT, (os.path.basename(plugin), size))
+
+    def test_no_at_sign_followed_by_a_short_key_path(self):
+        # The directory refuses a file with "@Name(\.key)"; the full "\Type.key" form passes.
+        bad = []
+        for p in self.plugin_files():
+            if p.endswith(".md"):
+                with open(p, encoding="utf-8") as fh:
+                    if re.search(r"@\w+\(\s*\\\.", fh.read()):
+                        bad.append(os.path.relpath(p, ROOT))
+        self.assertEqual(bad, [])
 
 
 class Instructions(unittest.TestCase):

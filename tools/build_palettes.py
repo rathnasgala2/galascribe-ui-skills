@@ -46,7 +46,7 @@ def build(p):
 
 if __name__ == "__main__":
     here = os.path.dirname(os.path.realpath(__file__))
-    refs = os.path.join(here, "..", "ui-design", "skills", "visual-polish", "references")
+    refs = os.path.join(here, "..", "galascribe-visual-design", "skills", "visual-polish", "references")
     src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "palettes.raw.json")
     out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(refs, "palettes.json")
     with open(src) as f:

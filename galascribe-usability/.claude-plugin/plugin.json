@@ -1,0 +1,18 @@
+{
+  "name": "galascribe-usability",
+  "version": "0.6.0",
+  "description": "Three skills that make a coding agent build pages people can use at a glance, controls that explain themselves, and small interactions that are specified before they are coded.",
+  "author": {
+    "name": "Galascribe"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ux",
+    "usability",
+    "forms",
+    "accessibility",
+    "interaction"
+  ],
+  "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills"
+}

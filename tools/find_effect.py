@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Maintainer tool: find showpiece effects in the effects.json of ui-design/skills/showpiece-effects.
+"""Maintainer tool: find showpiece effects in the effects.json of galascribe-showpiece-effects/skills/showpiece-effects.
 
 Standard library only. Never prints the whole catalogue.
 Examples:
@@ -19,8 +19,8 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.realpath(__file__))
-DATA = os.path.join(HERE, "..", "ui-design", "skills", "showpiece-effects", "references", "effects.json")
-INDEX = os.path.join(HERE, "..", "ui-design", "skills", "showpiece-effects", "references", "effects-index.md")
+DATA = os.path.join(HERE, "..", "galascribe-showpiece-effects", "skills", "showpiece-effects", "references", "effects.json")
+INDEX = os.path.join(HERE, "..", "galascribe-showpiece-effects", "skills", "showpiece-effects", "references", "effects-index.md")
 
 GROUPS = ["scroll", "cursor-hover", "typography", "media-gallery", "transition",
           "shader-3d", "ambient-background", "navigation", "micro-feedback"]

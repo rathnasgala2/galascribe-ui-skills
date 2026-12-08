@@ -20,8 +20,8 @@ import zlib
 from collections import Counter
 
 HERE = os.path.dirname(os.path.realpath(__file__))
-DATA = os.path.join(HERE, "..", "ui-design", "skills", "visual-polish", "references", "palettes.json")
-INDEX = os.path.join(HERE, "..", "ui-design", "skills", "visual-polish", "references", "palette-index.md")
+DATA = os.path.join(HERE, "..", "galascribe-visual-design", "skills", "visual-polish", "references", "palettes.json")
+INDEX = os.path.join(HERE, "..", "galascribe-visual-design", "skills", "visual-polish", "references", "palette-index.md")
 HEX = re.compile(r"^#[0-9a-fA-F]{6}$")
 REQUIRED = ["id", "name", "tags", "directions", "trades", "bg", "surface", "ink", "muted",
             "accent", "accentInk", "fields", "note", "mode", "contrast", "accentUse", "css"]

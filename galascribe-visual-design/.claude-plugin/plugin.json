@@ -1,0 +1,19 @@
+{
+  "name": "galascribe-visual-design",
+  "version": "0.6.0",
+  "description": "Two skills that make a coding agent set hierarchy, spacing, colour and type so a screen looks designed. Includes a library of 40 original, contrast-checked colour palettes.",
+  "author": {
+    "name": "Galascribe"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "design",
+    "colour",
+    "palette",
+    "typography",
+    "css"
+  ],
+  "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills"
+}

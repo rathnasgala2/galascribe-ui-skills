@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const ROOT = path.resolve(here, '..');
-export const REFS = path.resolve(ROOT, '../../ui-design/skills/showpiece-effects/references');
+export const REFS = path.resolve(ROOT, '../../galascribe-showpiece-effects/skills/showpiece-effects/references');
 export const PAGES = path.join(ROOT, 'generated-pages');
 
 const cache = new Map();
