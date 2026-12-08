@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "UI design skills that make a coding agent design, build and review interfaces to a professional standard.",
-    "version": "0.4.0"
+    "version": "0.4.1"
   },
   "plugins": [
     {
       "name": "ui-design",
       "source": "./",
       "description": "Nine UI design skills: visual polish with a palette library, web typography, usability review, intuitive controls, Apple platform UI, interaction details, validating before building, a demanding design review, and showpiece effects for marketing pages.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "author": {
         "name": "Galascribe"
       },
