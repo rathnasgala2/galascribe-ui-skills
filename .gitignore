@@ -1,0 +1,10 @@
+.DS_Store
+library/
+__pycache__/
+
+# recipe gate
+tests/recipes/node_modules/
+tests/recipes/test-results/
+tests/recipes/playwright-report/
+tests/recipes/generated-pages/
+tests/recipes/generated-assets/

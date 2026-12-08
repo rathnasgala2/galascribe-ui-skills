@@ -1,0 +1,42 @@
+// Per-recipe facts the generic checks need. Selectors only; no recipe code lives here.
+// content: things that must be readable in every static state.
+// tab: interactive parts that Tab must reach (desktop). touchTab: same on a phone, when different.
+// ring: focus indicator lives on another element.
+export const CASES = {
+  S1: { content: ['h1', '#heroMedia img'] },
+  S2: { content: ['.hscroll-track li:first-child h2'] },
+  S3: { content: ['svg.draw'] },
+  S4: { content: ['#s1 h2'], tab: ['a[href="#s1"]', 'a[href="#s2"]', 'a[href="#s3"]'], touchTab: [] },
+  S5: { content: ['#skewA p'] },
+  S6: { content: ['.count'] },
+  S7: { content: ['.seq-stage'] },
+  C1: { content: ['#dot'] },
+  C2: { content: ['.cta span'], tab: ['.cta'] },
+  C3: { content: ['a[data-cursor]'], tab: ['a[data-cursor]'] },
+  C4: { content: ['.tilt-inner h3'] },
+  C5: { content: ['.spot .over'] },
+  T1: { content: ['#t1'] },
+  T2: { content: ['#h'] },
+  T3: { content: ['#sc'] },
+  T4: { content: ['.scrub'] },
+  T5: { content: ['.marquee-track span'] },
+  M1: { content: ['.ba'], tab: ['.ba-range'], ring: { '.ba-range': '.ba-handle' } },
+  M2: { content: ['a[data-id] img'], tab: ['a[data-id]'] },
+  M3: { content: ['.layer.a'], tab: ['#wipeBtn'] },
+  M4: { content: ['.flip-toggle .front'], tab: ['.flip-toggle'] },
+  M5: { content: ['.cf li:nth-child(2) img'], tab: ['#cf'] },
+  M6: { content: ['#px'], tab: ['#pxBtn'] },
+  M7: { content: ['.hs img'], tab: ['.pin'] },
+  M8: { content: ['video'] },
+  W1: { content: ['#gl'] },
+  W2: { content: ['#scene'] },
+  A1: { content: [] },
+  A2: { content: ['#copy'] },
+  A3: { content: ['.gnav a'], tab: ['.gnav a:nth-of-type(1)', '.gnav a:nth-of-type(2)', '.gnav a:nth-of-type(3)'] },
+  A4: { content: ['.glowcard h3'] },
+  A5: { content: ['p'] },
+  G2: { content: ['#fx span'] },
+  G8: { content: ['p'], noLoopCheck: true },
+  G9: { content: ['#box'], noLoopCheck: true },
+  G12: { content: ['p'] }
+};

@@ -1,0 +1,3904 @@
+[
+ {
+  "id": "count-up-ring",
+  "name": "Scroll count-up with ring",
+  "summary": "A number counts up and a ring fills when the stat enters view.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Triggered Counter / Progress Ring",
+   "Scroll-Triggered Count-Up & Ring",
+   "Scroll-Triggered Count & Ring"
+  ],
+  "cost": "js",
+  "technique": "IntersectionObserver adds a class once; CSS transitions do the motion starts a requestAnimationFrame tween once; SVG circle stroke-dashoffset for the ring",
+  "fits": [
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Print the final number and filled ring.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "dolly-zoom",
+  "name": "Scroll dolly zoom",
+  "summary": "The scene appears to push toward the visitor as they scroll, using scale and perspective.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Driven Camera Dolly Zoom",
+   "Scroll-Driven Dolly Camera Zoom"
+  ],
+  "cost": "css",
+  "technique": "a tall wrapper with a position: sticky stage; scroll progress (CSS scroll-driven animation or a requestAnimationFrame-throttled scroll read) sets a CSS custom property that drives transforms with scale and translateZ on layered elements; CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback",
+  "fits": [
+   "brand-campaign",
+   "hospitality",
+   "event"
+  ],
+  "role": "signature",
+  "touch": "works: scroll-driven; keep the travel small",
+  "reducedMotion": "Show the end framing, no travel.",
+  "risk": [
+   "motion-sickness",
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "dual-speed-columns",
+  "name": "Dual-speed columns",
+  "summary": "Two columns move at different speeds or in opposite directions while the visitor scrolls.",
+  "group": "scroll",
+  "variants": [
+   "Split-Screen Dual Scroll (Counter-Scroll)",
+   "Split-Screen Parallax Columns",
+   "Counter-Scrolling Dual Columns",
+   "Asymmetric Speed Split Columns",
+   "Opposite-Direction Dual Scroll",
+   "Counter-Scrolling Split Columns"
+  ],
+  "cost": "css",
+  "technique": "CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback with opposite translateY on each column, or sticky with a taller column",
+  "fits": [
+   "editorial",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "adapt: collapse to one column on narrow screens",
+  "reducedMotion": "Lay the columns out as a plain two-column or stacked grid.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "elastic-edge-overscroll",
+  "name": "Elastic edge overscroll",
+  "summary": "A carousel or track stretches and springs back when dragged past its end.",
+  "group": "scroll",
+  "variants": [
+   "Elastic Overscroll / Rubber-Band Pull",
+   "Elastic Overscroll Bounce on Carousel End",
+   "Elastic Overscroll Resistance",
+   "Elastic Overscroll Spring",
+   "Rubber-Banded Boundary Clamp",
+   "Rubber-Banded Edge Stretch"
+  ],
+  "cost": "js",
+  "technique": "pointer drag with resistance curve and a spring back in requestAnimationFrame; keep it on the track, never the page",
+  "fits": [
+   "ecommerce",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "works: touch drag is the native case",
+  "reducedMotion": "Clamp at the edge with no stretch.",
+  "risk": [
+   "scroll-hijack"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "exploded-view",
+  "name": "Exploded view",
+  "summary": "Layers or parts of a product slide apart as the visitor scrolls, then settle back together.",
+  "group": "scroll",
+  "variants": [
+   "Exploded View"
+  ],
+  "cost": "js",
+  "technique": "a tall wrapper with a position: sticky stage; scroll progress (CSS scroll-driven animation or a requestAnimationFrame-throttled scroll read) sets a CSS custom property that drives transforms; each layer is an absolutely positioned element offset by a custom property; CSS 3D transforms (perspective, transform-style: preserve-3d) for depth",
+  "fits": [
+   "product-launch",
+   "ecommerce"
+  ],
+  "role": "signature",
+  "touch": "adapt: scroll still drives it; keep the pinned run short and labelled",
+  "reducedMotion": "Show the assembled and the separated views as two static images with labels.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "image-sequence-scrub",
+  "name": "Scroll image-sequence scrub",
+  "summary": "A pre-rendered frame sequence plays forward and back as the visitor scrolls.",
+  "group": "scroll",
+  "variants": [
+   "3D Flipbook / Frame Scrubber",
+   "Frame-by-Frame Flipbook Scrubber",
+   "Interactive Flipbook Frame Scrubber",
+   "Interactive Flipbook Scrubber"
+  ],
+  "cost": "canvas",
+  "technique": "canvas drawImage of preloaded frames chosen by scroll progress; load frames in chunks, start with the first",
+  "fits": [
+   "product-launch",
+   "brand-campaign"
+  ],
+  "role": "signature",
+  "touch": "adapt: lower frame count and resolution on touch and small screens",
+  "reducedMotion": "Show one poster frame.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "inertial-track",
+  "name": "Inertial drag track",
+  "summary": "A contained track carries momentum after a drag, with friction.",
+  "group": "scroll",
+  "variants": [
+   "Interactive Frictionless / Inertial Scroll Track"
+  ],
+  "cost": "js",
+  "technique": "pointer events, velocity tracking, decay in requestAnimationFrame; scroll-snap as base layer; never on the page scroller",
+  "fits": [
+   "ecommerce",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: touch drag",
+  "reducedMotion": "Use native overflow scrolling with scroll-snap.",
+  "risk": [
+   "scroll-hijack"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "parallax-image-window",
+  "name": "Parallax image window",
+  "summary": "An image moves slightly inside a fixed frame as the page scrolls.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Linked Parallax Image Mask",
+   "Scroll-Linked Parallax Image Frame",
+   "Scroll-Linked Frame Parallax",
+   "Scroll-Linked Image Frame"
+  ],
+  "cost": "css",
+  "technique": "overflow hidden frame with an oversized image translated by CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback",
+  "fits": [
+   "hospitality",
+   "editorial",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Fix the image position; keep the crop.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "parallax-layers",
+  "name": "Parallax layers",
+  "summary": "Foreground and background layers shift at different rates to suggest depth.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Driven Parallax Layers with Depth Blur",
+   "Scroll-Linked Parallax Depth Columns",
+   "Scroll-Linked Parallax Text & Media Pair",
+   "Scroll-Linked Parallax Background Grid",
+   "Scroll-Linked Parallax Pair",
+   "Scroll-Linked Parallax Grid",
+   "Scroll-Linked Depth Pair",
+   "Scroll-Driven Parallax Depth Stack",
+   "Scroll-Linked Depth Parallax Wall"
+  ],
+  "cost": "css",
+  "technique": "CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback with small translateY differences per layer; will-change only while visible",
+  "fits": [
+   "hospitality",
+   "game",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Remove the offsets so layers sit in their resting positions.",
+  "risk": [
+   "motion-sickness",
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "pinned-horizontal-track",
+  "name": "Pinned horizontal track",
+  "summary": "Vertical scrolling slides a row of panels sideways inside a pinned section.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Linked Horizontal Track (Pinned Section)",
+   "Scroll-Reactive Horizontal Gallery",
+   "Scroll-Reactive Horizontal Track",
+   "Pinned Horizontal Timeline Track",
+   "Sticky Horizontal Milestone Track",
+   "Scroll-Reactive Horizontal Strip"
+  ],
+  "cost": "js",
+  "technique": "a tall wrapper with a position: sticky stage; scroll progress (CSS scroll-driven animation or a requestAnimationFrame-throttled scroll read) sets a CSS custom property that drives transforms with translateX on the row; total scroll height equals row width; or CSS scroll-driven animation on the row",
+  "fits": [
+   "portfolio",
+   "agency",
+   "brand-campaign"
+  ],
+  "role": "signature",
+  "touch": "adapt: keep scroll-driven, or switch to native horizontal swipe with scroll-snap if the pinned run feels sticky",
+  "reducedMotion": "Do not pin. Show the panels as a native swipeable row.",
+  "risk": [
+   "scroll-hijack",
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "rack-focus-scroll",
+  "name": "Scroll rack focus",
+  "summary": "Foreground and background blur swap as the visitor scrolls, like a camera pulling focus.",
+  "group": "scroll",
+  "variants": [
+   "Depth-of-Field / Focus Blur Transition",
+   "Scroll-Linked Depth-of-Field Rack Focus",
+   "Scroll-Linked Rack Focus Blur"
+  ],
+  "cost": "css",
+  "technique": "CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback animating filter: blur on a few layers only",
+  "fits": [
+   "portfolio",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: scroll-driven; blur costs a lot, keep to few elements",
+  "reducedMotion": "Keep every layer sharp.",
+  "risk": [
+   "performance",
+   "readability"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "scroll-fade-lift",
+  "name": "Scroll fade and lift",
+  "summary": "Sections rise slightly and fade in as they reach the viewport.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Driven Section Fade & Lift",
+   "Scroll-Driven Section Entrance",
+   "Scroll-Driven Section Glide"
+  ],
+  "cost": "css",
+  "technique": "IntersectionObserver adds a class once; CSS transitions do the motion adds a class; opacity and translateY only; do not hide content before JS runs",
+  "fits": [
+   "saas-marketing",
+   "ecommerce",
+   "editorial",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show content in place from the first paint.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "scroll-progress-indicator",
+  "name": "Scroll progress indicator",
+  "summary": "A thin bar, arc or ring shows how far through the page or section the visitor is.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Driven Progress Bar / Radial Gauge",
+   "Scroll-Linked Progress Arc Around CTA",
+   "Scroll-Linked Progress Line with Glow",
+   "Scroll-Linked Viewport Progress Bar",
+   "Scroll-Linked Progress Glow",
+   "Scroll-Linked Reading Gauge",
+   "Scroll-Linked Progress Tip",
+   "Scroll-Driven Progress Ring on Section",
+   "Scroll-Driven Section Ring Gauge",
+   "Scroll-Linked Progress Arc"
+  ],
+  "cost": "css",
+  "technique": "CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback scaleX or stroke-dashoffset on a fixed element",
+  "fits": [
+   "editorial",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Hide it or show a static bar.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "scroll-scale-hero",
+  "name": "Scroll-scaling hero",
+  "summary": "A framed hero image or video grows to full bleed, or shrinks away, as the page scrolls.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Reactive Scale / Zoom Hero",
+   "Scroll-Reactive Hero Scale",
+   "Scroll-Reactive Hero Zoom",
+   "Scroll-Driven Full-Bleed Hero Expand",
+   "Scroll-to-Full-Bleed Hero Expand",
+   "Scroll-Reactive Hero Frame Expand"
+  ],
+  "cost": "css",
+  "technique": "CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback; animate transform scale and border-radius, not width and height",
+  "fits": [
+   "agency",
+   "product-launch",
+   "brand-campaign"
+  ],
+  "role": "signature",
+  "touch": "works: scroll-driven, no hover needed",
+  "reducedMotion": "Render the hero at its final size with no scroll link.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "scroll-speed-marquee",
+  "name": "Scroll-speed marquee",
+  "summary": "A text strip changes speed or direction with scroll velocity.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Reactive Horizontal Marquee Speed"
+  ],
+  "cost": "js",
+  "technique": "translateX loop in requestAnimationFrame; scroll delta adds to the speed; pause off screen",
+  "fits": [
+   "agency",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Show the strip static, or as a wrapped line of text.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "scrollytelling-pin-swap",
+  "name": "Pinned scrollytelling stage",
+  "summary": "A visual stays pinned while text steps scroll past and the visual changes with each step.",
+  "group": "scroll",
+  "variants": [
+   "Interactive Scrollytelling Stepper",
+   "Pin-and-Swap Split Stage",
+   "Pinned Stage with Swapping Cards"
+  ],
+  "cost": "js",
+  "technique": "sticky visual column; one IntersectionObserver per step sets data-step on the stage; CSS handles the swap",
+  "fits": [
+   "editorial",
+   "product-launch",
+   "saas-marketing"
+  ],
+  "role": "signature",
+  "touch": "works: stack the visual above each step on narrow screens",
+  "reducedMotion": "Show each step as its own block with its own image.",
+  "risk": [
+   "scroll-hijack"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "stagger-entrance",
+  "name": "Staggered entrance",
+  "summary": "Items in a group appear one after another with a small delay.",
+  "group": "scroll",
+  "variants": [
+   "Staggered Cascade Entry",
+   "Bento Grid Staggered Reveal on Load",
+   "Staggered Grid Wave Entrance",
+   "Staggered List / Card Cascade",
+   "Radial Wave Card Entrance",
+   "Staggered Entrance Cascade",
+   "Bento Grid Staggered Entry"
+  ],
+  "cost": "css",
+  "technique": "IntersectionObserver adds a class once; CSS transitions do the motion adds a class; each child gets transition-delay from an index custom property; keep the total under about a second",
+  "fits": [
+   "saas-marketing",
+   "ecommerce",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show all items at once.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "svg-path-draw",
+  "name": "SVG path draw on scroll",
+  "summary": "A line drawing traces itself as the visitor scrolls.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Linked SVG Path Draw (Line Art)",
+   "Scroll-Linked SVG Stroke Drawing",
+   "Scroll-Linked SVG Line Draw",
+   "Scroll-Linked SVG Draw",
+   "Scroll-Linked Vector Stroke Draw",
+   "Scroll-Linked Vector Path Draw",
+   "Scroll-Linked SVG Stroke Draw"
+  ],
+  "cost": "css",
+  "technique": "SVG path with pathLength=\"1\" and stroke-dasharray 1; stroke-dashoffset driven by CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback or a scroll read",
+  "fits": [
+   "editorial",
+   "saas-marketing"
+  ],
+  "role": "signature",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Show the full drawn line.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "timeline-spine",
+  "name": "Scroll timeline spine",
+  "summary": "A line fills down or across a timeline as milestones come into view.",
+  "group": "scroll",
+  "variants": [
+   "Scroll-Driven Vertical Timeline Spine",
+   "Scroll-Driven Progress Bar with Milestones",
+   "Scroll-Driven Timeline Progress",
+   "Scroll-Driven Milestone Bar",
+   "Scroll-Driven Timeline Spine",
+   "Scroll-Driven Milestone Notches",
+   "Scroll-Driven Timeline Line"
+  ],
+  "cost": "css",
+  "technique": "pseudo-element line scaled by CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback; milestones revealed with IntersectionObserver adds a class once; CSS transitions do the motion",
+  "fits": [
+   "editorial",
+   "event",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Draw the line fully filled and show every milestone.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "velocity-motion-blur",
+  "name": "Velocity motion blur",
+  "summary": "Moving elements smear in the direction of travel at speed.",
+  "group": "scroll",
+  "variants": [
+   "Velocity-Driven Motion Blur Streak",
+   "Velocity-Linked Motion Blur Streak",
+   "Velocity-Linked Motion Blur"
+  ],
+  "cost": "canvas",
+  "technique": "SVG feGaussianBlur with stdDeviation x set from scroll or pointer velocity, only while moving",
+  "fits": [
+   "agency",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Skip the blur.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "velocity-skew",
+  "name": "Scroll-velocity skew",
+  "summary": "Images or text lean slightly in proportion to how fast the page is scrolling.",
+  "group": "scroll",
+  "variants": [
+   "Shear / Skew on Scroll Velocity",
+   "Scroll-Linked Skew + Scale Combo",
+   "Kinetic Type Velocity Skew",
+   "Scroll-Velocity Skew Lean",
+   "Scroll-Speed Skew Lean"
+  ],
+  "cost": "js",
+  "technique": "read scroll delta per frame, smooth with lerp, set a clamped skewY through a custom property",
+  "fits": [
+   "agency",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "works: scroll-driven; clamp to a few degrees",
+  "reducedMotion": "Set skew to zero.",
+  "risk": [
+   "motion-sickness",
+   "readability"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "blob-cursor",
+  "name": "Blob cursor",
+  "summary": "A soft liquid shape follows the pointer and stretches with speed.",
+  "group": "cursor-hover",
+  "variants": [
+   "Gooey Cursor Follower / Blob Trail",
+   "Liquid Blob Cursor Morph",
+   "Velocity-Stretched Blob Follower",
+   "Velocity-Stretched Blob Cursor",
+   "Fluid Metaball Cursor Merge",
+   "Velocity-Stretched Cursor Blob"
+  ],
+  "cost": "canvas",
+  "technique": "several circles following pointer events with requestAnimationFrame and lerp with different lerp, merged by an SVG gooey filter (blur plus feColorMatrix threshold), or a canvas draw",
+  "fits": [
+   "agency",
+   "portfolio",
+   "game"
+  ],
+  "role": "signature",
+  "touch": "drop: no cursor; show a static blob in the hero",
+  "reducedMotion": "Skip it; keep the native cursor.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "blob-hover-fill",
+  "name": "Liquid hover fill",
+  "summary": "A liquid shape swells from the entry point to fill a button or card on hover.",
+  "group": "cursor-hover",
+  "variants": [
+   "Liquid Blob / Droplet Hover Expand",
+   "Liquid Hover Blob Expand",
+   "Liquid Hover Blob"
+  ],
+  "cost": "canvas",
+  "technique": "SVG gooey filter or a scaled circle clipped by overflow hidden, origin from pointer entry",
+  "fits": [
+   "agency",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "adapt: fill on tap or focus",
+  "reducedMotion": "Plain colour change.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "border-glow",
+  "name": "Border glow on hover",
+  "summary": "A soft light follows the pointer along a card's edge or inside it.",
+  "group": "cursor-hover",
+  "variants": [
+   "Bento Card Spotlight Border",
+   "Hover-Reactive Card Border Beam",
+   "Hover-Reactive Card Border Highlight",
+   "Bento Card Spotlight / Glow Hover",
+   "Hover-Reactive Border Glow",
+   "Bento Card Spotlight Glow",
+   "Bento Card Spotlight",
+   "Bento Card Corner Light"
+  ],
+  "cost": "css",
+  "technique": "radial-gradient background on a pseudo-element positioned by --x and --y set from pointermove",
+  "fits": [
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "adapt: light the edge on focus or tap",
+  "reducedMotion": "Static border colour.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "cursor-label",
+  "name": "Cursor label",
+  "summary": "The cursor becomes a small label such as View or Drag over certain items.",
+  "group": "cursor-hover",
+  "variants": [
+   "Contextual Cursor Badge Morph",
+   "Contextual Cursor Action Pill",
+   "Contextual Cursor Action Badge"
+  ],
+  "cost": "js",
+  "technique": "one fixed element following pointer events with requestAnimationFrame and lerp; text set from a data attribute on hover; hide on leave",
+  "fits": [
+   "portfolio",
+   "agency",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "drop: label is shown as visible text on the item",
+  "reducedMotion": "Show the label statically on the item.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "cursor-trail",
+  "name": "Cursor trail",
+  "summary": "A trail of dots, pixels or particles follows the pointer and fades.",
+  "group": "cursor-hover",
+  "variants": [
+   "Dithered / Halftone Cursor Trail",
+   "Particle Trail on Drag / Swipe"
+  ],
+  "cost": "canvas",
+  "technique": "small pool of elements or a canvas, positions from pointer events with requestAnimationFrame and lerp, alpha decay each frame; pointer-events none",
+  "fits": [
+   "game",
+   "event",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "drop: no cursor; or emit on touch drag",
+  "reducedMotion": "Do not render the trail; keep the system cursor.",
+  "risk": [
+   "performance",
+   "readability"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "duotone-grade",
+  "name": "Duotone or grade shift",
+  "summary": "An image moves from grayscale or duotone to full colour on hover or focus.",
+  "group": "cursor-hover",
+  "variants": [
+   "Duotone / Color-Grade Crossfade",
+   "Monochrome-to-Color Hover Transition",
+   "Grayscale-to-Color Hover Shift",
+   "Duotone-to-Color Crossfade"
+  ],
+  "cost": "css",
+  "technique": "CSS filter transition, or SVG feColorMatrix for a true duotone",
+  "fits": [
+   "ecommerce",
+   "editorial",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "adapt: reveal on scroll into view or tap",
+  "reducedMotion": "Show full colour.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "foil-sheen",
+  "name": "Foil and metal sheen",
+  "summary": "A highlight or rainbow gradient slides across a surface with the pointer, like foil or brushed metal.",
+  "group": "cursor-hover",
+  "variants": [
+   "3D Holographic / Iridescent Foil Sheen",
+   "3D Layered Card with Specular Sheen",
+   "3D Layered Card Sheen",
+   "Anisotropic Brushed-Metal Sheen",
+   "Anisotropic Metallic Specular Sweep"
+  ],
+  "cost": "css",
+  "technique": "conic or linear gradient with background-position from custom properties updated by pointer events with requestAnimationFrame and lerp; mix-blend-mode soft-light",
+  "fits": [
+   "brand-campaign",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "adapt: sweep once on scroll into view",
+  "reducedMotion": "Show a still gradient.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "frosted-glass",
+  "name": "Frosted glass panel",
+  "summary": "A translucent blurred panel with a bright edge that catches light.",
+  "group": "cursor-hover",
+  "variants": [
+   "3D Glassmorphism / Frosted Refraction",
+   "Frosted Glass Refraction Panel",
+   "Frosted Glass Specular Card",
+   "Frosted Glass Specular Edge",
+   "Liquid Glass Edge Highlight"
+  ],
+  "cost": "css",
+  "technique": "backdrop-filter blur with a border gradient and inset highlight; check contrast over every background",
+  "fits": [
+   "saas-marketing",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: no hover needed; edge light can follow tap",
+  "reducedMotion": "Solid semi-opaque panel.",
+  "risk": [
+   "readability",
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "hover-video-preview",
+  "name": "Hover video preview",
+  "summary": "A still image plays a short muted clip while hovered.",
+  "group": "cursor-hover",
+  "variants": [
+   "Hover-Triggered Video / Canvas Preview"
+  ],
+  "cost": "js",
+  "technique": "video element with preload none, source set on first hover, muted playsinline; pause on leave",
+  "fits": [
+   "ecommerce",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "adapt: play when the card is centred in view, or on tap",
+  "reducedMotion": "Show the still.",
+  "risk": [
+   "battery",
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "isometric-tile-hover",
+  "name": "Isometric tile hover",
+  "summary": "Tiles on an isometric grid lift and glow under the pointer.",
+  "group": "cursor-hover",
+  "variants": [
+   "3D Isometric Grid / Tiles",
+   "3D Isometric Block Stack / Tower",
+   "3D Isometric Grid Hover Elevation",
+   "3D Isometric Grid / Tiles with Glow",
+   "3D Isometric Tile Glow",
+   "3D Isometric Tile Lift",
+   "Isometric Diamond Tile Lift",
+   "Isometric Tile Hover Elevation",
+   "3D Isometric Grid Wave"
+  ],
+  "cost": "css",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) with a rotateX and rotateZ grid; translateZ on :hover",
+  "fits": [
+   "game",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "adapt: lift on tap or in a slow wave",
+  "reducedMotion": "Static grid.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "lag-ring-cursor",
+  "name": "Lagging ring cursor",
+  "summary": "A ring trails the real cursor with a spring-like lag and grows over links.",
+  "group": "cursor-hover",
+  "variants": [
+   "Spring-Damped Pointer Lag Ring",
+   "Spring-Damped Cursor Halo"
+  ],
+  "cost": "js",
+  "technique": "one fixed element following pointer events with requestAnimationFrame and lerp with lerp factor around 0.15; keep the native cursor visible",
+  "fits": [
+   "portfolio",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "drop: no cursor on touch",
+  "reducedMotion": "Remove the ring.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "layered-logo-depth",
+  "name": "Layered logo depth",
+  "summary": "A logo built from stacked layers shifts to show depth with the pointer.",
+  "group": "cursor-hover",
+  "variants": [
+   "3D Layered Logo / Emblem Depth"
+  ],
+  "cost": "js",
+  "technique": "stacked SVG or image layers with different translate ratios from pointer events with requestAnimationFrame and lerp",
+  "fits": [
+   "brand-campaign",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "adapt: tilt on drag or a slow automatic sway",
+  "reducedMotion": "Flat logo.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "magnetic-button",
+  "name": "Magnetic button",
+  "summary": "A button or link leans toward the cursor as it gets near.",
+  "group": "cursor-hover",
+  "variants": [
+   "Magnetic Cursor & Custom Trail",
+   "Magnetic Button Text Shift",
+   "Magnetic Snap-to-Grid Cursor",
+   "Magnetic Hotzone Snap Cursor"
+  ],
+  "cost": "js",
+  "technique": "pointer events with requestAnimationFrame and lerp; translate by a fraction of the offset from center; reset on pointerleave; keep the hit area still",
+  "fits": [
+   "portfolio",
+   "agency",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "drop: no hover; use a normal press state",
+  "reducedMotion": "Disable the pull; keep the hover colour change.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "magnifier-loupe",
+  "name": "Magnifier loupe",
+  "summary": "A circular lens magnifies the image under the pointer.",
+  "group": "cursor-hover",
+  "variants": [
+   "Lens / Magnifier Loupe",
+   "Interactive Magnifier / Detail Zoom Box",
+   "Interactive Detail Loupe Box",
+   "Interactive Detail Zoom View",
+   "Magnifier Loupe on Media",
+   "Pointer Magnifier Loupe",
+   "Interactive Magnifier Loupe"
+  ],
+  "cost": "js",
+  "technique": "second larger image in a circular clip positioned by pointer events with requestAnimationFrame and lerp, background-position from the offset",
+  "fits": [
+   "ecommerce",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "adapt: tap to open a zoom view or long press to lens",
+  "reducedMotion": "Link to the large image.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "pixel-hover-reveal",
+  "name": "Pixel hover reveal",
+  "summary": "An image resolves from coarse blocks to sharp where the pointer passes.",
+  "group": "cursor-hover",
+  "variants": [
+   "Pixelated / Blocky Hover Reveal",
+   "Pixelated / Blocky Reveal on Hover",
+   "Pixelated / Blocky Hover Clear",
+   "Pixelated / Blocky Reveal"
+  ],
+  "cost": "canvas",
+  "technique": "canvas drawing the image at several block sizes, masked by pointer proximity",
+  "fits": [
+   "portfolio",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "adapt: resolve on scroll or tap",
+  "reducedMotion": "Show the sharp image.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "pointer-light-shadow",
+  "name": "Pointer-driven shadow",
+  "summary": "A shadow shifts opposite the pointer, as if lit from the cursor.",
+  "group": "cursor-hover",
+  "variants": [
+   "3D Depth Shadow / Dynamic Light Source",
+   "Pointer-Driven Dynamic Drop Shadow",
+   "Cursor-Driven Drop Shadow"
+  ],
+  "cost": "css",
+  "technique": "box-shadow or filter drop-shadow offsets from custom properties set by pointer events with requestAnimationFrame and lerp",
+  "fits": [
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "adapt: fixed light direction",
+  "reducedMotion": "Fixed shadow.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "pointer-parallax-depth",
+  "name": "Pointer parallax depth",
+  "summary": "Layers or shapes shift by different amounts as the pointer moves, giving a sense of depth.",
+  "group": "cursor-hover",
+  "variants": [
+   "3D Parallax",
+   "3D Depth-Sorted Floating Badges",
+   "3D Layered Cutout Scene",
+   "3D Parallax Background Shapes",
+   "3D Floating Objects with Depth Parallax",
+   "3D Floating Depth Shapes"
+  ],
+  "cost": "js",
+  "technique": "pointer events with requestAnimationFrame and lerp with per-layer multipliers; transform only",
+  "fits": [
+   "portfolio",
+   "game",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "adapt: slow automatic drift or scroll-linked offset",
+  "reducedMotion": "Keep layers in their resting positions.",
+  "risk": [
+   "motion-sickness"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "pointer-particle-field",
+  "name": "Pointer particle field",
+  "summary": "Particles are pushed away or pulled toward the cursor and drift back.",
+  "group": "cursor-hover",
+  "variants": [
+   "Ambient Particle Field with Pointer Repel",
+   "Particle Field with Cursor Attraction",
+   "Particle Field Pointer Pull",
+   "Particle Repulsion Shockwave",
+   "Particle Field Cursor Drift"
+  ],
+  "cost": "canvas",
+  "technique": "a 2D canvas drawn in a requestAnimationFrame loop; fixed particle count, spring toward home position, force from pointer events with requestAnimationFrame and lerp; pause when off screen",
+  "fits": [
+   "agency",
+   "game",
+   "event"
+  ],
+  "role": "signature",
+  "touch": "adapt: touch moves the force; or a slow automatic wander",
+  "reducedMotion": "Draw the particles at rest.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "pointer-tilt-card",
+  "name": "Pointer tilt card",
+  "summary": "A card tilts in 3D toward the pointer and may lift inner layers or show a glare.",
+  "group": "cursor-hover",
+  "variants": [
+   "Bento Grid Hover Tilt & Border Glow",
+   "3D Pop-Out Layer Card",
+   "3D Stacked Layer Card (Z-Depth Peel)",
+   "3D Floating Card with Pointer Glare",
+   "3D Layered Card with Dynamic Rim Light",
+   "3D Perspective Card Hover Lift",
+   "3D Layered Card with Depth Shadow",
+   "3D Floating Card with Subtle Pitch Roll",
+   "3D Layered Card with Parallax Inner Art",
+   "3D Layered Card with Tilt & Scale",
+   "3D Layered Card with Inner Depth",
+   "3D Perspective Card Tilt",
+   "3D Layered Card Depth",
+   "3D Layered Card Lift & Tilt",
+   "3D Layered Inner Depth",
+   "3D Layered Card Z-Depth",
+   "3D Layered Card Lift",
+   "3D Layered Card Stack with Tilt",
+   "Bento Card Hover Tilt + Glow",
+   "Z-Axis Pop-Out Card Layers",
+   "3D Layered Card Stack Tilt",
+   "Bento Tile Tilt & Rim Glow",
+   "Z-Depth Pop-Out Card Layers",
+   "3D Layered Card with Tilt"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d); rotateX and rotateY from pointer events with requestAnimationFrame and lerp within a few degrees; inner layers with different translateZ",
+  "fits": [
+   "saas-marketing",
+   "product-launch",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "adapt: use device orientation only after a permission tap, else drop the tilt",
+  "reducedMotion": "No tilt; keep the shadow change.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "reveal-spotlight-mask",
+  "name": "Spotlight mask reveal",
+  "summary": "A soft circle around the cursor reveals a second layer or lights the page and dims the rest.",
+  "group": "cursor-hover",
+  "variants": [
+   "Spotlight / Radial Mask Reveal",
+   "Spotlight Cursor with Ambient Dim"
+  ],
+  "cost": "js",
+  "technique": "CSS mask-image radial-gradient with position set by custom properties from pointer events with requestAnimationFrame and lerp",
+  "fits": [
+   "game",
+   "brand-campaign",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "adapt: on touch, move the spot with touch drag or auto-wander slowly",
+  "reducedMotion": "No spotlight; the plain image stays.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "stretchy-cta",
+  "name": "Stretchy blob CTA",
+  "summary": "A button with tendrils or a stretchy outline that reaches toward the cursor.",
+  "group": "cursor-hover",
+  "variants": [
+   "Venom Button"
+  ],
+  "cost": "canvas",
+  "technique": "SVG gooey filter on a layer behind the label, or a canvas with spring points; label stays plain text",
+  "fits": [
+   "agency",
+   "brand-campaign",
+   "game"
+  ],
+  "role": "signature",
+  "touch": "drop: no cursor; plain pressed state",
+  "reducedMotion": "A normal button.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "animated-drop-cap",
+  "name": "Animated drop cap",
+  "summary": "The first letter of a story appears large and settles into place.",
+  "group": "typography",
+  "variants": [
+   "Drop-Cap / Oversized Initial Animation",
+   "Animated Drop-Cap Initial"
+  ],
+  "cost": "css",
+  "technique": "initial-letter or float styling plus a transition on entry",
+  "fits": [
+   "editorial",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static drop cap.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "animated-underline",
+  "name": "Animated underline",
+  "summary": "An underline or strike-through draws itself on hover or on entry.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Underline / Strike-Through Draw",
+   "Animated Underline / Strike Draw",
+   "Animated Stroke Underline/Strike"
+  ],
+  "cost": "css",
+  "technique": "background-size or scaleX transition on a pseudo-element",
+  "fits": [
+   "editorial",
+   "saas-marketing",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "works: use focus or entry rather than hover",
+  "reducedMotion": "Static underline.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "baseline-hop",
+  "name": "Baseline hop",
+  "summary": "Letters bounce up and settle one after another along the baseline.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Baseline Bounce on Type",
+   "Kinetic Baseline Letter Hop",
+   "Kinetic Character Wave Bounce"
+  ],
+  "cost": "css",
+  "technique": "text split into word, line or character spans with aria-label on the parent and aria-hidden on the spans by character; per-letter keyframes translateY with a spring-like curve and staggered delay; run once",
+  "fits": [
+   "game",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover; trigger on entry",
+  "reducedMotion": "Static text.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "char-wave",
+  "name": "Character wave",
+  "summary": "Letters rise and fall in a travelling wave, or change colour in sequence.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Type Baseline Wave",
+   "Kinetic Letter-by-Letter Color Wave",
+   "Kinetic Character Wave on Scroll",
+   "Kinetic Type Wave on Hover",
+   "Kinetic Type Baseline Oscillation",
+   "Kinetic Type Hover Wave",
+   "Kinetic Type Wave Motion",
+   "Kinetic Character Ripple",
+   "Kinetic Type Hover Ripple"
+  ],
+  "cost": "css",
+  "technique": "text split into word, line or character spans with aria-label on the parent and aria-hidden on the spans by character; per-letter sine offset through animation-delay; run once or on hover with a pause",
+  "fits": [
+   "event",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "adapt: run on scroll into view, or loop slowly",
+  "reducedMotion": "Static text.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "cipher-lock",
+  "name": "Cipher lock text",
+  "summary": "Letters resolve from the centre outward as if a code locks into place.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Text Scramble Lock",
+   "Glyph-by-Glyph Cipher Lock",
+   "Center-Out Glyph Cipher Lock"
+  ],
+  "cost": "js",
+  "technique": "per-character timers with a glyph set; resolve order by distance from centre; real text in aria-label",
+  "fits": [
+   "game",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "adapt: trigger on scroll into view, not hover",
+  "reducedMotion": "Show the real text.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "count-odometer",
+  "name": "Odometer counter",
+  "summary": "Digits roll or flip vertically to change a number.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Counter / Odometer Roll",
+   "3D Flip Counter / Mechanical Digit Card",
+   "3D Flip Counter / Scoreboard",
+   "3D Flip Number Counter",
+   "Rolling Odometer Digit Counter",
+   "Rolling Vertical Digit Drums",
+   "Kinetic Counter / Odometer"
+  ],
+  "cost": "css",
+  "technique": "a column of 0 to 9 per digit translated with CSS transition; aria-label carries the real value",
+  "fits": [
+   "saas-marketing",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Swap digits with no roll.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "glitch-text-flash",
+  "name": "Glitch text flash",
+  "summary": "Text jitters, skews or flashes with a scan band for a moment.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Glitch Skew & Jitter",
+   "Kinetic Glitch Scanline Flash",
+   "Kinetic Glitch Scan Band",
+   "Kinetic Glitch Scan Flash"
+  ],
+  "cost": "css",
+  "technique": "clip-path slices and skew keyframes, a few steps long, not looping fast",
+  "fits": [
+   "game",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Plain text, no flashing.",
+  "risk": [
+   "seizure",
+   "readability"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "hover-char-stagger",
+  "name": "Hover character stagger",
+  "summary": "Each letter of a link shifts in turn when hovered.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Character Stagger on Hover"
+  ],
+  "cost": "css",
+  "technique": "text split into word, line or character spans with aria-label on the parent and aria-hidden on the spans by character; per-letter transition-delay on :hover and :focus-visible",
+  "fits": [
+   "portfolio",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "adapt: play on focus or tap",
+  "reducedMotion": "No letter motion; colour change only.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "infinite-marquee",
+  "name": "Infinite marquee",
+  "summary": "A strip of text or logos scrolls endlessly, slowing when hovered.",
+  "group": "typography",
+  "variants": [
+   "Marquee Infinite Loop with Hover Slowdown",
+   "Hover-Pausing Infinite Marquee",
+   "Hover-Slowing Infinite Ticker",
+   "Hover-Slowing Infinite Marquee"
+  ],
+  "cost": "css",
+  "technique": "duplicated track with CSS animation translateX -50%; animation-play-state paused on hover and focus",
+  "fits": [
+   "agency",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "works: no hover needed; add a pause control",
+  "reducedMotion": "Static wrapped list.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "letter-drop-entry",
+  "name": "Letter drop entry",
+  "summary": "Letters fall, bounce or slide into place with a stagger.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Letter Drop / Bounce Entry",
+   "Kinetic Character Cascade on Reveal",
+   "Kinetic Letter Stagger on Scroll Entry",
+   "Kinetic Character Stagger Wave",
+   "Kinetic Character Cascade",
+   "Kinetic Letter Entry Stagger",
+   "Kinetic Character Sequence",
+   "Kinetic Letter Stagger",
+   "Kinetic Letter Drop & Settle"
+  ],
+  "cost": "css",
+  "technique": "text split into word, line or character spans with aria-label on the parent and aria-hidden on the spans by character; per-letter animation-delay; spring-like easing; IntersectionObserver adds a class once; CSS transitions do the motion",
+  "fits": [
+   "brand-campaign",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show the word set.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "marker-highlight",
+  "name": "Marker highlight sweep",
+  "summary": "A highlighter stroke sweeps behind key words as they enter view.",
+  "group": "typography",
+  "variants": [
+   "Text Highlight Brush / Marker Sweep"
+  ],
+  "cost": "css",
+  "technique": "background-image gradient with background-size animated, or an SVG brush shape; contrast checked",
+  "fits": [
+   "editorial",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Highlight drawn at full width.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "perspective-headline",
+  "name": "Perspective headline",
+  "summary": "A headline tilts in 3D with the pointer or with scroll.",
+  "group": "typography",
+  "variants": [
+   "3D Perspective Text Tilt",
+   "3D Perspective Headline Tilt",
+   "3D Perspective Type Tilt"
+  ],
+  "cost": "css",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) on the heading with small rotateX and rotateY",
+  "fits": [
+   "agency",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "adapt: scroll-driven tilt",
+  "reducedMotion": "Flat headline.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "scroll-scaling-headline",
+  "name": "Scroll-scaling headline",
+  "summary": "Giant type scales, shrinks or converges as the visitor scrolls.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Scroll-Reactive Scale Typography",
+   "Scroll-Linked Split Headline Convergence",
+   "Scroll-Reactive Hero Typography Shrink",
+   "Kinetic Scroll-Reactive Display Type",
+   "Kinetic Scroll Display Type"
+  ],
+  "cost": "css",
+  "technique": "CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback on transform scale or translateX of two halves; text stays real text",
+  "fits": [
+   "agency",
+   "brand-campaign",
+   "event"
+  ],
+  "role": "signature",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Fixed size headline.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "split-flap-board",
+  "name": "Split-flap board",
+  "summary": "Characters flip through the alphabet on tiles like a station board.",
+  "group": "typography",
+  "variants": [
+   "Split-Flap / Solari Departure Board",
+   "Split-Flap Mechanical Text",
+   "Split-Flap Departure Tiles",
+   "Split-Flap Mechanical Display"
+  ],
+  "cost": "js",
+  "technique": "per-character tile with two halves and a CSS flip; cycle letters on a timer; real text in aria-label",
+  "fits": [
+   "event",
+   "hospitality",
+   "game"
+  ],
+  "role": "signature",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show the final text as plain type.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "text-mask-reveal",
+  "name": "Masked line reveal",
+  "summary": "Each line rises from behind a mask when it comes into view.",
+  "group": "typography",
+  "variants": [
+   "Staggered Line-by-Line Text Mask Reveal",
+   "Text Reveal via Clip-Path Expand",
+   "Text Reveal via Masked Slide Up",
+   "Text Reveal via Line Clip Slide",
+   "Text Reveal via Clip Mask",
+   "Text Reveal via Line Clip",
+   "Text Reveal via Clip Expand",
+   "Line-by-Line Masked Headline Rise",
+   "Line-Clipped Headline Rise"
+  ],
+  "cost": "css",
+  "technique": "text split into word, line or character spans with aria-label on the parent and aria-hidden on the spans by line; each line in an overflow hidden wrapper; inner span translateY from 100% to 0 with IntersectionObserver adds a class once; CSS transitions do the motion",
+  "fits": [
+   "editorial",
+   "agency",
+   "brand-campaign",
+   "hospitality"
+  ],
+  "role": "signature",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show the text in place.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "text-scramble",
+  "name": "Text scramble",
+  "summary": "Characters flicker through random glyphs before settling on the real word.",
+  "group": "typography",
+  "variants": [
+   "Text Scramble / Decrypt Effect",
+   "Text Scramble on Hover / Focus",
+   "Text Scramble on Scroll Entry",
+   "Text Scramble on Click / Reset",
+   "Kinetic Text Scramble Decode",
+   "Text Scramble on Section Focus",
+   "Kinetic Text Decode on Hover"
+  ],
+  "cost": "js",
+  "technique": "per-character timer swapping from a glyph set to the target; set aria-label to the real text; settle within about a second",
+  "fits": [
+   "game",
+   "product-launch",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "adapt: trigger on scroll into view or tap, not hover",
+  "reducedMotion": "Show the real text.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "type-on-path",
+  "name": "Type on a path",
+  "summary": "Text follows a curve, arc or spiral and slides along it with scroll.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Type Path / Curve on Scroll",
+   "Kinetic Type Along Diagonal / Arc Path",
+   "Kinetic Type Spiral Orbit"
+  ],
+  "cost": "css",
+  "technique": "SVG textPath with startOffset set from CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback or a scroll read; keep a plain-text copy for assistive tech",
+  "fits": [
+   "brand-campaign",
+   "hospitality"
+  ],
+  "role": "signature",
+  "touch": "works: scroll-driven",
+  "reducedMotion": "Place the text on its path at rest.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "type-tilt-stretch",
+  "name": "Type stretch and tilt",
+  "summary": "Headline letters stretch, shear, tilt or change tracking in response to hover or scroll.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Type Kerning / Tracking Expand",
+   "Kinetic Type Stretch & Compress",
+   "Kinetic Type Rotate / Skew on Hover",
+   "Kinetic Type Stretch / Shear",
+   "Kinetic Type Hover Angle",
+   "Kinetic Type Hover Tilt",
+   "Kinetic Type Kerning Snap"
+  ],
+  "cost": "css",
+  "technique": "transform and letter-spacing transitions on :hover, :focus-visible, or CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback",
+  "fits": [
+   "agency",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "adapt: drive from scroll",
+  "reducedMotion": "Fixed type.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "typewriter-reveal",
+  "name": "Typewriter reveal",
+  "summary": "Text appears character by character with a caret.",
+  "group": "typography",
+  "variants": [
+   "Typewriter with Blinking Caret & Glitch",
+   "Typewriter Reveal with Caret",
+   "Typewriter Reveal with Glitch",
+   "Typewriter with Blinking Caret"
+  ],
+  "cost": "js",
+  "technique": "reveal by character count in requestAnimationFrame, or CSS steps() on width for one line; keep the full text in the DOM",
+  "fits": [
+   "editorial",
+   "game",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show the whole line.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "variable-axis-pulse",
+  "name": "Variable axis pulse",
+  "summary": "Letters breathe by changing a font axis over time.",
+  "group": "typography",
+  "variants": [
+   "Kinetic Variable-Axis Pulse"
+  ],
+  "cost": "css",
+  "technique": "CSS keyframes on font-variation-settings; keep the cycle slow",
+  "fits": [
+   "brand-campaign",
+   "editorial"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static axis value.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "variable-optical-size",
+  "name": "Variable optical size",
+  "summary": "Type adjusts its optical size as it scales, so large headings get finer detail.",
+  "group": "typography",
+  "variants": [
+   "Scroll-Reactive Variable Optical Size",
+   "Scroll-Reactive Optical Size Type",
+   "Scroll-Reactive Optical Size"
+  ],
+  "cost": "css",
+  "technique": "font-optical-sizing auto, or font-variation-settings opsz tied to size",
+  "fits": [
+   "editorial",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: no hover needed",
+  "reducedMotion": "Use a fixed optical size.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "variable-weight-scrub",
+  "name": "Variable font weight scrub",
+  "summary": "A variable font changes weight or slant with scroll position or the pointer.",
+  "group": "typography",
+  "variants": [
+   "Variable Font Weight / Slant Scrub",
+   "Variable Slant / Italic Scrub on Hover",
+   "Variable Slant Hover Scrub",
+   "Scroll-Reactive Variable Weight Scrub"
+  ],
+  "cost": "css",
+  "technique": "font-variation-settings (or font-weight) driven by CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback or pointer events with requestAnimationFrame and lerp; the font must ship the axis",
+  "fits": [
+   "editorial",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "adapt: drive from scroll or a slow loop",
+  "reducedMotion": "Fixed weight.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "variable-width-fit",
+  "name": "Variable width fit",
+  "summary": "Type squeezes or stretches to fill its container.",
+  "group": "typography",
+  "variants": [
+   "Variable Font Width Squeeze/Expand",
+   "Variable Width Container Fit"
+  ],
+  "cost": "css",
+  "technique": "font-stretch or the wdth axis set from container width via a small resize observer",
+  "fits": [
+   "editorial",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Fixed width.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "word-stagger-reveal",
+  "name": "Word stagger reveal",
+  "summary": "Words fade or slide in one after another.",
+  "group": "typography",
+  "variants": [
+   "Text Reveal via Staggered Word Mask",
+   "Text Reveal via Word Stagger",
+   "Text Reveal via Word Mask"
+  ],
+  "cost": "css",
+  "technique": "text split into word, line or character spans with aria-label on the parent and aria-hidden on the spans by word; transition-delay from an index property; IntersectionObserver adds a class once; CSS transitions do the motion",
+  "fits": [
+   "saas-marketing",
+   "editorial",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show the text in place.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "before-after-slider",
+  "name": "Before and after slider",
+  "summary": "A draggable divider reveals a second image or state on top of the first.",
+  "group": "media-gallery",
+  "variants": [
+   "Before/After HERO",
+   "Interactive Compare / Toggle Switch (Segmented Pill)",
+   "Interactive Slidable Comparison Curtain",
+   "Interactive Before/After Vertical Wipe",
+   "Interactive Split-View Comparison Slider",
+   "Interactive Split Comparison Slider (Vertical)",
+   "Interactive Split Comparison Slider (Horizontal)",
+   "Interactive Split-Pane Comparison",
+   "Interactive Vertical Split Slider",
+   "Interactive Horizontal Split Slider",
+   "Interactive Split State Slider",
+   "Interactive Vertical Split Wipe",
+   "Interactive Horizontal Split",
+   "Interactive Dual-Layer Wipe"
+  ],
+  "cost": "js",
+  "technique": "two stacked images with clip-path inset set from a range input or pointer drag; the input is the keyboard control",
+  "fits": [
+   "ecommerce",
+   "product-launch"
+  ],
+  "role": "signature",
+  "touch": "works: touch drag is native; keep the handle large",
+  "reducedMotion": "Nothing moves in this effect: the slider stays, set at the middle.",
+  "risk": [
+   "focus-loss"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "booklet-flip",
+  "name": "Booklet page flip",
+  "summary": "Pages of a booklet turn in 3D.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Fold / Page-Turn & Bento Flip",
+   "3D Folded Zine / Brochure Spread",
+   "3D Folded Card / Booklet Flip",
+   "3D Folded Card / Booklet"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) with each page hinged on its spine; drag or button turns by adding a class",
+  "fits": [
+   "editorial",
+   "hospitality",
+   "brand-campaign"
+  ],
+  "role": "signature",
+  "touch": "works: drag or tap; add buttons",
+  "reducedMotion": "Pages as a vertical list.",
+  "risk": [],
+  "weight": 3
+ },
+ {
+  "id": "bubble-cluster",
+  "name": "Bubble cluster",
+  "summary": "Bubbles of different sizes pack together and respond to the pointer.",
+  "group": "media-gallery",
+  "variants": [
+   "Interactive Force-Directed Bubble Cluster"
+  ],
+  "cost": "canvas",
+  "technique": "small physics loop with collision and centre force on canvas",
+  "fits": [
+   "game",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "adapt: drag works on touch",
+  "reducedMotion": "Static packed circles.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "card-deck-swipe",
+  "name": "Swipeable card deck",
+  "summary": "Cards in a stack are flicked off the top to reveal the next.",
+  "group": "media-gallery",
+  "variants": [
+   "Perspective Card Stack / Deck Swipe",
+   "3D Perspective Card Stack with Drag Throw",
+   "3D Perspective Card Stack Depth Peek",
+   "3D Perspective Card Stack Shuffle",
+   "3D Perspective Card Stack Peel"
+  ],
+  "cost": "js",
+  "technique": "pointer drag with velocity threshold; transforms on the top card; spring the rest forward; buttons as keyboard alternative",
+  "fits": [
+   "saas-marketing",
+   "product-launch",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "works: touch drag is native",
+  "reducedMotion": "A simple scroll-snap row of cards.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "card-fan-stack",
+  "name": "Fanned card stack",
+  "summary": "Cards overlap in a stack and fan out on hover or tap.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Perspective Card Stack Fan",
+   "3D Perspective Card Stack Hover Spread",
+   "3D Perspective Card Stack with Fan",
+   "3D Perspective Card Fan",
+   "3D Perspective Stack Fan",
+   "3D Perspective Card Spread",
+   "3D Fanned Card Stack",
+   "3D Fanned Card Deck"
+  ],
+  "cost": "css",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) or plain transforms rotating each card by index around a shared origin",
+  "fits": [
+   "ecommerce",
+   "game",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "adapt: tap to fan; second tap closes",
+  "reducedMotion": "Cards laid out in a row.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "card-flip",
+  "name": "Card flip",
+  "summary": "A card turns over to show more detail on its back.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Card Flip with Backface Metadata",
+   "3D Flip Card with Spring Physics",
+   "3D Card Flip with 3D Depth Shadow",
+   "3D Card Flip with Custom Backface",
+   "3D Card Flip with Smooth Ease & Shadow",
+   "3D Card Flip with Elevation",
+   "3D Card Flip Backface Details",
+   "3D Card Flip Shadow Shift",
+   "3D Card Flip Elevation",
+   "3D Card Flip Backface",
+   "3D Card Flip Shadow",
+   "3D Card Flip with Backface Card"
+  ],
+  "cost": "css",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) with backface-visibility hidden; flip on hover or click; both faces keyboard reachable",
+  "fits": [
+   "saas-marketing",
+   "game",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "adapt: flip on tap",
+  "reducedMotion": "Flip instantly with no turn. Without JavaScript both faces are stacked.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "corner-peel",
+  "name": "Corner peel",
+  "summary": "A page corner lifts to hint at what is underneath.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Folded Paper Corner Peel",
+   "3D Folded Corner / Peel Preview",
+   "3D Folded Corner Peel"
+  ],
+  "cost": "css",
+  "technique": "rotated gradient triangle clipped in the corner; size transitions on hover",
+  "fits": [
+   "editorial",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "adapt: peel on tap or on scroll into view",
+  "reducedMotion": "Static corner or none.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "coverflow-carousel",
+  "name": "Coverflow carousel",
+  "summary": "A row of items with the centre one facing forward and the others angled and scaled back.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Card Stack Carousel (Coverflow)",
+   "3D Perspective Slider with Center Focus",
+   "3D Perspective Carousel with Tilt",
+   "3D Perspective Carousel with Depth Fade",
+   "3D Perspective Carousel / Coverflow",
+   "3D Perspective Carousel Fade",
+   "3D Perspective Card Slider",
+   "3D Perspective Carousel Depth",
+   "3D Coverflow Card Carousel",
+   "3D Coverflow Stack Carousel",
+   "3D Coverflow Card Stack"
+  ],
+  "cost": "js",
+  "technique": "scroll-snap track; each item rotateY and scale from its distance to centre, set by an observer or scroll read; CSS 3D transforms (perspective, transform-style: preserve-3d)",
+  "fits": [
+   "ecommerce",
+   "hospitality",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: swipe is native; add previous and next buttons",
+  "reducedMotion": "A flat scroll-snap row.",
+  "risk": [
+   "focus-loss"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "explorable-canvas",
+  "name": "Explorable canvas",
+  "summary": "A large map, board or diagram that the visitor pans and zooms.",
+  "group": "media-gallery",
+  "variants": [
+   "Zoom-to-Point / Canvas Pan-Zoom",
+   "Interactive Zoom Pan Minimap",
+   "Interactive Pan-Zoom Diagram / Mind Map",
+   "Interactive Pan & Zoom Canvas",
+   "Interactive Pan & Zoom Board",
+   "Pan-and-Zoom Canvas Viewport",
+   "Pan-and-Zoom Canvas Stage",
+   "Interactive Zoomable Timeline",
+   "Interactive Pan-Zoom Node Map",
+   "Interactive Pan & Zoom Map"
+  ],
+  "cost": "js",
+  "technique": "transform on a container with pointer drag and wheel or pinch; keyboard arrows; never capture page scroll without a clear toggle",
+  "fits": [
+   "game",
+   "event",
+   "hospitality"
+  ],
+  "role": "signature",
+  "touch": "works: touch drag and pinch are native",
+  "reducedMotion": "A static overview image with a link to a plain list.",
+  "risk": [
+   "focus-loss",
+   "scroll-hijack"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "hotspot-callouts",
+  "name": "Hotspot callouts",
+  "summary": "Pins on a product or scene open a short note on hover, focus or tap.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Isometric Room / Scene Hotspots",
+   "Interactive Hotspot Callout Pins",
+   "Interactive Hotspot Pins on Visuals",
+   "3D Isometric Diorama Pins",
+   "Interactive Scene Hotspots",
+   "3D Isometric Scene Hotspots",
+   "Interactive Hotspot Callouts"
+  ],
+  "cost": "js",
+  "technique": "absolutely positioned buttons in percentages over the image; popover content toggled with aria-expanded",
+  "fits": [
+   "product-launch",
+   "ecommerce",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: tap opens the note",
+  "reducedMotion": "Nothing moves in this effect. Notes open on tap; without JavaScript they show as captions below the image.",
+  "risk": [
+   "focus-loss"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "image-accordion",
+  "name": "Expanding image panels",
+  "summary": "A row of image strips where the hovered one widens and shows its caption.",
+  "group": "media-gallery",
+  "variants": [
+   "Image Accordion"
+  ],
+  "cost": "css",
+  "technique": "flex or grid-template-columns transition on :hover and :focus-within",
+  "fits": [
+   "hospitality",
+   "portfolio",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "adapt: tap expands one panel; or stack on narrow screens",
+  "reducedMotion": "All panels at equal width with captions visible.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "node-graph-explorer",
+  "name": "Node graph",
+  "summary": "A network of nodes and links that highlights connections on hover.",
+  "group": "media-gallery",
+  "variants": [
+   "Interactive Node Graph / Constellation",
+   "Interactive Node / Connection Line Hover",
+   "Interactive Node & Edge Graph",
+   "Interactive Node & Path Graph"
+  ],
+  "cost": "canvas",
+  "technique": "canvas or SVG with a small force layout; hit test on pointer; cap node count",
+  "fits": [
+   "saas-marketing",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "adapt: tap selects a node",
+  "reducedMotion": "A static diagram or list.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "orbiting-card-carousel",
+  "name": "Orbiting card carousel",
+  "summary": "Cards circle a centre point in depth, with the front card largest.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Orbiting Carousel with Depth Scale",
+   "3D Orbiting Cards / Carousel",
+   "3D Orbiting Carousel with Smooth Spin",
+   "3D Orbiting Carousel Spin",
+   "3D Orbiting Carousel"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) with each card rotated around Y by index and scaled by depth; spin by drag, buttons or a slow timer",
+  "fits": [
+   "game",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "adapt: swipe rotates; provide previous and next buttons",
+  "reducedMotion": "A scroll-snap row of the same cards.",
+  "risk": [
+   "motion-sickness",
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "origami-unfold",
+  "name": "Origami unfold",
+  "summary": "A panel folds open along creases to reveal content.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Folded Card / Origami Unfold",
+   "3D Folded Ribbon / Banner Fold",
+   "3D Folded Paper Accordion",
+   "3D Folded Card / Origami Opening",
+   "3D Folded Card Unfold",
+   "3D Folded Card Creases",
+   "3D Folded Card Opening",
+   "3D Folded Card / Origami Reveal",
+   "Multi-Crease Origami Unfold",
+   "3D Origami Panel Unfold",
+   "Sequential Origami Unfold",
+   "3D Folded Paper Hinge Reveal"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) with panels hinged by transform-origin and rotateY or rotateX in sequence",
+  "fits": [
+   "hospitality",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "adapt: tap opens",
+  "reducedMotion": "Show the opened content directly.",
+  "risk": [],
+  "weight": 3
+ },
+ {
+  "id": "product-color-morph",
+  "name": "Product colour morph",
+  "summary": "Choosing a swatch re-colours the product or page with a smooth transition.",
+  "group": "media-gallery",
+  "variants": [
+   "Interactive Color / Theme Swatch Morph",
+   "Interactive Color Swatch / Theme Switcher",
+   "Interactive Theme Palette Morph",
+   "Live Theme / Palette Swatch Preview",
+   "Live Palette Swatch Morph",
+   "Interactive Color Swatch Wheel",
+   "Interactive Theme Swatch Morph"
+  ],
+  "cost": "js",
+  "technique": "CSS custom properties on a root, transitions on color and background; registered with @property for smooth gradients",
+  "fits": [
+   "ecommerce",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: tap a swatch",
+  "reducedMotion": "Instant colour change.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "ring-carousel",
+  "name": "Ring carousel",
+  "summary": "Items sit on a ring that spins in 3D on drag or on a timer.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Carousel Ring (Circular Stage)",
+   "3D Carousel Ring with Drag Rotation",
+   "3D Carousel Ring Drag",
+   "3D Carousel Ring",
+   "3D Orbiting Ring Carousel"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) with items rotated around Y by index; rotation from pointer drag with inertia",
+  "fits": [
+   "game",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "adapt: swipe rotates; provide buttons",
+  "reducedMotion": "A scroll-snap row.",
+  "risk": [
+   "performance",
+   "motion-sickness"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "spiral-gallery",
+  "name": "Spiral gallery",
+  "summary": "Images sit on a spiral or helix that turns with scroll or drag.",
+  "group": "media-gallery",
+  "variants": [
+   "Spiral Gallery"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) placing images by index on a helix, rotation from scroll progress; or a WebGL plane layout",
+  "fits": [
+   "portfolio",
+   "brand-campaign",
+   "game"
+  ],
+  "role": "signature",
+  "touch": "adapt: swipe to rotate; lower image count",
+  "reducedMotion": "A plain grid or list of the same images.",
+  "risk": [
+   "performance",
+   "motion-sickness"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "tilted-gallery-wall",
+  "name": "Tilted gallery wall",
+  "summary": "Cards float in a tilted perspective wall that drifts with the pointer or scroll.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Tilted Gallery Wall",
+   "3D Floating Cards with Staggered Drift",
+   "3D Floating Cards with Staggered Tilt",
+   "3D Floating Card Wall"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) on a parent with per-card translateZ; small drift from pointer events with requestAnimationFrame and lerp or CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback",
+  "fits": [
+   "portfolio",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "adapt: scroll-driven drift",
+  "reducedMotion": "A flat masonry or grid.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "timeline-scrubber",
+  "name": "Timeline scrubber",
+  "summary": "A draggable timeline moves between eras or versions, changing the content shown.",
+  "group": "media-gallery",
+  "variants": [
+   "Interactive Timeline Scrubber",
+   "Interactive Scrubbable Timeline Bar",
+   "Interactive Timeline Scrubber Bar",
+   "Interactive Era / Milestone Scrubber",
+   "Interactive Version / Era Scrubber",
+   "Interactive Milestone Scrubber"
+  ],
+  "cost": "js",
+  "technique": "range input styled as a track; value sets a data attribute that swaps content",
+  "fits": [
+   "editorial",
+   "saas-marketing",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: touch drag",
+  "reducedMotion": "A list of eras with one visible at a time.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "turntable-viewer",
+  "name": "Drag turntable",
+  "summary": "A product can be rotated by dragging, built from a frame sequence or a 3D model.",
+  "group": "media-gallery",
+  "variants": [
+   "3D Turntable / Spin Viewer",
+   "Interactive Scrubbable 3D / Frame Turntable",
+   "Interactive Scrubbable 3D Model / Angle",
+   "Interactive 3D Angle Scrubber",
+   "Interactive 3D Turntable",
+   "3D Turntable / 360-Degree Spin",
+   "3D Inertia Turntable"
+  ],
+  "cost": "canvas",
+  "technique": "preloaded frames on a canvas chosen by drag distance with inertia; or a Three.js model viewer",
+  "fits": [
+   "ecommerce",
+   "product-launch"
+  ],
+  "role": "signature",
+  "touch": "works: touch drag is native",
+  "reducedMotion": "Show three still angles.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "video-scrub",
+  "name": "Scrubbable video",
+  "summary": "A video follows scroll or drag position instead of playing on its own.",
+  "group": "media-gallery",
+  "variants": [
+   "Interactive Scrubbable Video / Motion Timeline"
+  ],
+  "cost": "js",
+  "technique": "set video.currentTime from scroll progress with requestAnimationFrame; encode with frequent keyframes; or use an image sequence",
+  "fits": [
+   "product-launch",
+   "brand-campaign",
+   "hospitality"
+  ],
+  "role": "signature",
+  "touch": "adapt: scroll-driven; lower resolution on touch",
+  "reducedMotion": "Show a poster frame or let the video play normally.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "wireframe-xray",
+  "name": "Wireframe and X-ray toggle",
+  "summary": "A toggle or hover switches a visual between finished and wireframe or inner-layer views.",
+  "group": "media-gallery",
+  "variants": [
+   "Interactive Wireframe / X-Ray Toggle",
+   "Interactive Blueprint / Layer Inspector",
+   "Interactive Wireframe / Blueprint Mode",
+   "Interactive Layer / Blueprint Overlay",
+   "Toggleable Wireframe / X-Ray View",
+   "Interactive Blueprint Layer Overlay",
+   "Interactive Layer Mask Toggle",
+   "Interactive Blueprint Overlay"
+  ],
+  "cost": "js",
+  "technique": "two stacked images or SVG layers with opacity or mask transition",
+  "fits": [
+   "product-launch",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "works: button toggle",
+  "reducedMotion": "Show both views side by side.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "directional-wipe",
+  "name": "Directional wipe",
+  "summary": "A shape sweeps across the screen or an image to change content.",
+  "group": "transition",
+  "variants": [
+   "Mask Wipe / Diagonal Clip Reveal",
+   "Split-Screen Curtain Wipe",
+   "Diagonal / Directional Clip Wipe",
+   "Directional Clip-Path Wipe",
+   "Interactive Split-Screen Curtain"
+  ],
+  "cost": "css",
+  "technique": "clip-path polygon transition between two layers; or the View Transitions API with a class-swap fallback",
+  "fits": [
+   "agency",
+   "brand-campaign",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Instant swap or short fade.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "domino-flip-cascade",
+  "name": "Domino flip cascade",
+  "summary": "A grid of tiles flips one after another to change an image or state.",
+  "group": "transition",
+  "variants": [
+   "Sequential Card Flip Cascade",
+   "Domino Flip Cascade"
+  ],
+  "cost": "css",
+  "technique": "per-tile rotate transition with a delay by distance from the start tile; CSS 3D transforms (perspective, transform-style: preserve-3d)",
+  "fits": [
+   "game",
+   "event",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Swap the image directly.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "glitch-slice-shift",
+  "name": "Glitch slice shift",
+  "summary": "Horizontal slices of an image shift out of place for a moment.",
+  "group": "transition",
+  "variants": [
+   "Glitch / Datamosh Slice Shift",
+   "Horizontal Slice Glitch Shift",
+   "Horizontal Scan-Slice Glitch"
+  ],
+  "cost": "canvas",
+  "technique": "clip-path strips with random translateX, a few frames only; or a shader",
+  "fits": [
+   "game",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Plain image; no flashing.",
+  "risk": [
+   "seizure"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "halftone-crossfade",
+  "name": "Halftone crossfade",
+  "summary": "One image becomes the next through growing and shrinking dots.",
+  "group": "transition",
+  "variants": [
+   "Dithered / Halftone Image Crossfade",
+   "Halftone Dot Crossfade Transition",
+   "Halftone Dot Scale on Hover",
+   "Halftone Dot Crossfade"
+  ],
+  "cost": "canvas",
+  "technique": "canvas or shader halftone with a progress value mixing two images",
+  "fits": [
+   "portfolio",
+   "brand-campaign",
+   "editorial"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Swap the picture instantly.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "ink-bleed-reveal",
+  "name": "Ink bleed reveal",
+  "summary": "Ink or smoke spreads across the screen to reveal the next scene.",
+  "group": "transition",
+  "variants": [
+   "Fluid Smoke / Ink Bleed Mask",
+   "Liquid Ink / Paint Pour Transition",
+   "Ink-Bleed / Smoke Mask Reveal",
+   "Liquid Paint Pour Transition",
+   "Ink-Bleed Mask Reveal"
+  ],
+  "cost": "webgl",
+  "technique": "WebGL noise-based mask with a progress uniform; or an SVG feTurbulence mask for small areas",
+  "fits": [
+   "brand-campaign",
+   "hospitality",
+   "agency"
+  ],
+  "role": "signature",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Cross-fade.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "liquid-wave-divider",
+  "name": "Liquid wave divider",
+  "summary": "A wavy edge separates sections and may move as the page scrolls.",
+  "group": "transition",
+  "variants": [
+   "Liquid Wave Divider Between Sections",
+   "Liquid Wave Section Transition",
+   "Liquid Wave Section Edge",
+   "Liquid Wave Section Divider"
+  ],
+  "cost": "css",
+  "technique": "SVG path with animated d or translateX on a wide wave tile; or CSS scroll-driven animations (animation-timeline: view() or scroll()) inside @supports, with an IntersectionObserver or passive scroll listener fallback",
+  "fits": [
+   "hospitality",
+   "saas-marketing",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static wave.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "pixel-dither-transition",
+  "name": "Pixel and dither transition",
+  "summary": "An image breaks into blocks or a dither pattern while changing to the next.",
+  "group": "transition",
+  "variants": [
+   "Pixelation / Mosaic Dissolve",
+   "Dithered / Pixel Transition Between Slides",
+   "Dithered / Pixel Reveal Transition",
+   "Dithered / Pixel Transition on Tab Switch",
+   "Dithered / Pixel Dissolve Between Views",
+   "Dithered / Pixel Tab Wipe",
+   "Dithered / Pixel State Dissolve",
+   "Dithered / Pixel Tab Dissolve",
+   "Dithered / Pixel Dissolve"
+  ],
+  "cost": "canvas",
+  "technique": "canvas drawing both images at falling then rising block size; or a threshold map in a shader",
+  "fits": [
+   "game",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Cross-fade.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "portal-zoom",
+  "name": "Portal zoom transition",
+  "summary": "The view zooms through an opening into the next page or scene.",
+  "group": "transition",
+  "variants": [
+   "3D Perspective Tunnel / Portal Transition",
+   "3D Perspective Tunnel Zoom"
+  ],
+  "cost": "js",
+  "technique": "scale and perspective on two layers, with a clip-path circle opening; or the View Transitions API with a class-swap fallback",
+  "fits": [
+   "game",
+   "event"
+  ],
+  "role": "signature",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Cross-fade.",
+  "risk": [
+   "motion-sickness"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "shared-element-morph",
+  "name": "Shared-element morph",
+  "summary": "An element grows from a list or grid into its detail view with one continuous motion.",
+  "group": "transition",
+  "variants": [
+   "Shared-Element Layout Morph (`layoutId`)",
+   "Interactive Grid / List Layout Morph"
+  ],
+  "cost": "js",
+  "technique": "the View Transitions API with a class-swap fallback with view-transition-name on the element; fallback by FLIP: measure first and last rects, animate the transform difference",
+  "fits": [
+   "ecommerce",
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "signature",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Swap the views with no morph; focus moves to the Back button.",
+  "risk": [
+   "focus-loss"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "slatted-blind-reveal",
+  "name": "Slatted blind reveal",
+  "summary": "Strips rotate or slide away in sequence to uncover an image.",
+  "group": "transition",
+  "variants": [
+   "3D Curtain / Blind Reveal",
+   "3D Slatted Curtain / Blind Reveal",
+   "3D Slatted Blind Reveal"
+  ],
+  "cost": "css",
+  "technique": "row of strips each with a delayed transform transition; CSS 3D transforms (perspective, transform-style: preserve-3d) for rotation",
+  "fits": [
+   "portfolio",
+   "hospitality",
+   "editorial"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show the image.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "tile-expand",
+  "name": "Tile expand to detail",
+  "summary": "A tile in a bento grid grows to fill space and shows more detail.",
+  "group": "transition",
+  "variants": [
+   "Bento Drawer / Expandable Tile",
+   "Bento Tile Expand-to-Modal Transition",
+   "Bento Grid Expandable Card",
+   "Bento Tile Expand View",
+   "Expandable Bento Detail Tile",
+   "Expandable Bento Detail Card",
+   "Expandable Bento Tile View",
+   "Bento Card Expand-to-Drawer"
+  ],
+  "cost": "js",
+  "technique": "FLIP or the View Transitions API with a class-swap fallback; move focus to the opened region and return it on close; Escape closes",
+  "fits": [
+   "saas-marketing",
+   "portfolio",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "works: tap opens",
+  "reducedMotion": "Open the detail view with no morph.",
+  "risk": [
+   "focus-loss"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "voronoi-shatter",
+  "name": "Shatter transition",
+  "summary": "An image breaks into shards that scatter to reveal the next view.",
+  "group": "transition",
+  "variants": [
+   "Voronoi / Shatter Glass Transition"
+  ],
+  "cost": "webgl",
+  "technique": "shader or canvas clip paths from a precomputed Voronoi set; keep under one second",
+  "fits": [
+   "game",
+   "brand-campaign",
+   "agency"
+  ],
+  "role": "signature",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Cross-fade.",
+  "risk": [
+   "performance",
+   "seizure"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "ascii-render",
+  "name": "ASCII render",
+  "summary": "An image or video is redrawn as moving text characters.",
+  "group": "shader-3d",
+  "variants": [
+   "ASCII Animation"
+  ],
+  "cost": "canvas",
+  "technique": "draw video to a small canvas, map brightness to a character ramp, draw glyphs; or a shader",
+  "fits": [
+   "game",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Show the source image.",
+  "risk": [
+   "readability",
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "chromatic-glitch",
+  "name": "Chromatic aberration glitch",
+  "summary": "Colour channels split apart on motion or scrub.",
+  "group": "shader-3d",
+  "variants": [
+   "RGB Chromatic Aberration / Glitch Scrub"
+  ],
+  "cost": "webgl",
+  "technique": "shader sampling the texture three times with offsets, or CSS drop-shadow filters for text; offset from velocity",
+  "fits": [
+   "game",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "adapt: tie to scroll velocity",
+  "reducedMotion": "No split.",
+  "risk": [
+   "seizure",
+   "readability"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "cloth-banner",
+  "name": "Cloth banner",
+  "summary": "A flag-like banner ripples and reacts to pointer or scroll.",
+  "group": "shader-3d",
+  "variants": [
+   "Cloth / Soft-Body Physics Banner"
+  ],
+  "cost": "canvas",
+  "technique": "grid of points with spring constraints on canvas or a Three.js plane with vertex displacement",
+  "fits": [
+   "event",
+   "brand-campaign"
+  ],
+  "role": "signature",
+  "touch": "adapt: wind loop on touch",
+  "reducedMotion": "Flat banner image.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "cube-rotator",
+  "name": "Rotating cube",
+  "summary": "A cube or prism turns to show a face for each message.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Cube / Prism Rotator",
+   "3D Rotating Cube / Die Showcase",
+   "3D Cube / Prism Face Rotator",
+   "3D Rotating Cube / Prism"
+  ],
+  "cost": "css",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) with six faces; rotation by scroll or buttons",
+  "fits": [
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: tap or buttons rotate",
+  "reducedMotion": "Faces listed in a row.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "dither-explosion",
+  "name": "Dither explosion",
+  "summary": "A dithered image bursts into pixel fragments.",
+  "group": "shader-3d",
+  "variants": [
+   "Dither Explosion"
+  ],
+  "cost": "canvas",
+  "technique": "canvas threshold dither then particle burst; one event, short",
+  "fits": [
+   "game",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "works: trigger by scroll or tap",
+  "reducedMotion": "Static dithered image.",
+  "risk": [
+   "seizure",
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "floating-device-mockup",
+  "name": "Floating device mockup",
+  "summary": "A device frame holding a screen tilts and floats.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Floating Device Mockup with Tilt",
+   "3D Floating Mockup with Reflection",
+   "3D Floating Device Mockup with Screen Glow",
+   "3D Floating Mockup with Subtle Tilt",
+   "3D Floating Mockup Glow",
+   "3D Floating Device Tilt",
+   "3D Floating Mockup with Tilt"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D transforms (perspective, transform-style: preserve-3d) with slow keyframes plus pointer tilt from pointer events with requestAnimationFrame and lerp; screen is a real image or video",
+  "fits": [
+   "product-launch",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "adapt: slow idle tilt or scroll-linked rotation",
+  "reducedMotion": "Flat device image.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "glass-prism-refraction",
+  "name": "Glass and prism refraction",
+  "summary": "A glass shape bends and splits the scene behind it.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Glass Shard / Prism Refraction",
+   "Liquid Refraction Glass Card",
+   "3D Floating Prism with Refraction"
+  ],
+  "cost": "webgl",
+  "technique": "a Three.js scene (or raw WebGL), module loaded only when the section nears the viewport with a transmission material or a refraction shader over a captured texture",
+  "fits": [
+   "brand-campaign",
+   "agency"
+  ],
+  "role": "signature",
+  "touch": "adapt: auto-rotate slowly",
+  "reducedMotion": "A static render image.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "halftone-dither-image",
+  "name": "Halftone and dither image",
+  "summary": "An image is shown as dots or a dither pattern, with a control that changes the grain.",
+  "group": "shader-3d",
+  "variants": [
+   "Halftone / Dot-Matrix Reveal",
+   "Dithered Halftone Portrait / Artwork",
+   "Dithered / Bayer Threshold Slider"
+  ],
+  "cost": "canvas",
+  "technique": "canvas or shader threshold with a Bayer matrix; dot size from a slider or pointer",
+  "fits": [
+   "portfolio",
+   "editorial"
+  ],
+  "role": "supporting",
+  "touch": "works: slider works on touch",
+  "reducedMotion": "Show the plain image.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "isometric-diorama",
+  "name": "Isometric diorama",
+  "summary": "A small isometric room or map built from layers, with parts that react.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Isometric Diorama / Room",
+   "3D Isometric Map / Terrain Blocks",
+   "3D Isometric Card Stack",
+   "3D Isometric Scene with Hover Zoom",
+   "3D Isometric Scene / Diorama",
+   "3D Isometric Scene Zoom",
+   "3D Isometric Cutaway Scene",
+   "3D Isometric Cutaway Highlights",
+   "3D Isometric Diorama Zoom"
+  ],
+  "cost": "js",
+  "technique": "CSS 3D with a rotated grid, or a Three.js orthographic scene",
+  "fits": [
+   "game",
+   "portfolio",
+   "hospitality"
+  ],
+  "role": "signature",
+  "touch": "adapt: tap highlights a part",
+  "reducedMotion": "Static illustration.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "liquid-distortion",
+  "name": "Liquid distortion",
+  "summary": "An image warps like liquid around the pointer or with scroll.",
+  "group": "shader-3d",
+  "variants": [
+   "Liquid Distortion",
+   "Liquid Ripple on Image Hover",
+   "Liquid Ripple Shader on Pointer",
+   "Liquid Ripple Pointer Waves",
+   "Liquid Ripple Shader Wave"
+  ],
+  "cost": "webgl",
+  "technique": "a WebGL fragment shader on a full-screen quad, with textures from images with a displacement field or ripple uniform fed by pointer events with requestAnimationFrame and lerp; load the shader code only near viewport",
+  "fits": [
+   "agency",
+   "brand-campaign",
+   "portfolio"
+  ],
+  "role": "signature",
+  "touch": "adapt: touch moves the ripple; or a slow automatic wave",
+  "reducedMotion": "Show the image still.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "particle-portrait",
+  "name": "Particle portrait",
+  "summary": "An image is rebuilt from particles that scatter and re-form.",
+  "group": "shader-3d",
+  "variants": [
+   "Particle Portrait"
+  ],
+  "cost": "canvas",
+  "technique": "sample pixel brightness into particle targets; canvas or GPU points; cap count by device",
+  "fits": [
+   "portfolio",
+   "brand-campaign",
+   "game"
+  ],
+  "role": "signature",
+  "touch": "adapt: scatter on tap or scroll",
+  "reducedMotion": "Show the image.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "pixel-smear-scrub",
+  "name": "Pixel smear scrub",
+  "summary": "Frames smear along their motion as the visitor scrubs through an image or video.",
+  "group": "shader-3d",
+  "variants": [
+   "Optical Flow / Pixel Smear Scrub",
+   "Optical Flow Frame Smear"
+  ],
+  "cost": "webgl",
+  "technique": "WebGL shader mixing two frames displaced by a velocity field",
+  "fits": [
+   "agency",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "adapt: tie it to scroll on touch",
+  "reducedMotion": "Cut between frames.",
+  "risk": [
+   "performance",
+   "motion-sickness"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "refractive-lens",
+  "name": "Refractive lens",
+  "summary": "A glass lens follows the pointer and bends the content below.",
+  "group": "shader-3d",
+  "variants": [
+   "Liquid Glass / Refraction Lens",
+   "Refractive Glass Lens Follower",
+   "Refractive Pointer Lens"
+  ],
+  "cost": "webgl",
+  "technique": "a WebGL fragment shader on a full-screen quad, with textures from images sampling the page texture with a lens distortion around pointer events with requestAnimationFrame and lerp",
+  "fits": [
+   "product-launch",
+   "agency",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "drop: no cursor; show a fixed lens",
+  "reducedMotion": "Show the lens at rest.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "ribbon-trail-3d",
+  "name": "Ribbon trail",
+  "summary": "A 3D ribbon follows a path or the pointer.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Ribbon / Trail Extrusion",
+   "3D Ribbon Extruded Along Path",
+   "3D Extruded Path Ribbon"
+  ],
+  "cost": "webgl",
+  "technique": "a Three.js scene (or raw WebGL), module loaded only when the section nears the viewport tube or ribbon geometry along a curve updated per frame",
+  "fits": [
+   "brand-campaign",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "adapt: auto path",
+  "reducedMotion": "Static ribbon image.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "shader-orb",
+  "name": "Shader orb",
+  "summary": "A glowing sphere with noise-driven surface that bobs and reacts to the pointer.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Floating Sphere / Orb with Shader",
+   "3D Floating Orb / Gem with Glare",
+   "3D Floating Sphere with Rim Light",
+   "3D Floating Orb with Glare",
+   "3D Floating Sphere Shader",
+   "3D Floating Orb Highlights",
+   "3D Floating Sphere with Noise"
+  ],
+  "cost": "webgl",
+  "technique": "a Three.js scene (or raw WebGL), module loaded only when the section nears the viewport: icosphere with a noise displacement shader; or a fragment shader raymarch for a flat canvas",
+  "fits": [
+   "product-launch",
+   "brand-campaign"
+  ],
+  "role": "signature",
+  "touch": "adapt: slow idle motion",
+  "reducedMotion": "A rendered still of the orb.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "tag-sphere",
+  "name": "Tag sphere",
+  "summary": "Words or icons sit on a sphere that rotates with the pointer.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Sphere / Globe Tag Cloud",
+   "3D Tag Cloud / Globe Sphere",
+   "3D Rotating Tag Sphere"
+  ],
+  "cost": "canvas",
+  "technique": "project 3D points to 2D each frame; links stay real anchors",
+  "fits": [
+   "saas-marketing",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "adapt: auto rotate, drag",
+  "reducedMotion": "A plain list of links.",
+  "risk": [
+   "readability",
+   "focus-loss"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "warp-tunnel",
+  "name": "Warp tunnel",
+  "summary": "The viewer flies through a tunnel or a field of streaking stars.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Tunnel / Warp Flythrough",
+   "3D Perspective Gallery Tunnel",
+   "3D Tunnel / Star-Streak Zoom",
+   "3D Warp Tunnel on Scroll/Nav",
+   "3D Warp Tunnel on Scroll"
+  ],
+  "cost": "webgl",
+  "technique": "a Three.js scene (or raw WebGL), module loaded only when the section nears the viewport with instanced lines or rings moving along Z at scroll-set speed; or a shader",
+  "fits": [
+   "game",
+   "event",
+   "brand-campaign"
+  ],
+  "role": "signature",
+  "touch": "adapt: scroll-driven",
+  "reducedMotion": "Still frame.",
+  "risk": [
+   "motion-sickness",
+   "performance"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "water-caustics",
+  "name": "Water and caustic light",
+  "summary": "Moving light patterns ripple over a surface as if under water.",
+  "group": "shader-3d",
+  "variants": [
+   "Water / Caustic Reflection Surface"
+  ],
+  "cost": "webgl",
+  "technique": "a WebGL fragment shader on a full-screen quad, with textures from images fragment shader with layered noise or cell patterns; cap resolution",
+  "fits": [
+   "hospitality",
+   "brand-campaign"
+  ],
+  "role": "signature",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static image.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "wave-mesh-surface",
+  "name": "Wave mesh surface",
+  "summary": "A rolling wireframe or shaded surface moves in the background.",
+  "group": "shader-3d",
+  "variants": [
+   "3D Perspective Ribbon / Wave Mesh",
+   "3D Perspective Wave Surface",
+   "3D Perspective Ribbon Wave"
+  ],
+  "cost": "webgl",
+  "technique": "a Three.js scene (or raw WebGL), module loaded only when the section nears the viewport plane geometry with sine vertex displacement",
+  "fits": [
+   "product-launch",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static render.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 4
+ },
+ {
+  "id": "ambient-particle-drift",
+  "name": "Ambient particle drift",
+  "summary": "Dots drift slowly behind content for atmosphere.",
+  "group": "ambient-background",
+  "variants": [
+   "Ambient Particle Field with Gentle Drift",
+   "Ambient Particle Drift Field",
+   "Ambient Particle Field"
+  ],
+  "cost": "canvas",
+  "technique": "canvas with fixed count; cap by screen area; pause off screen and on hidden tab",
+  "fits": [
+   "hospitality",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static dots.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "atmospheric-motes",
+  "name": "Atmospheric motes",
+  "summary": "Dust, rain or snow drifts across the view.",
+  "group": "ambient-background",
+  "variants": [
+   "Ambient Weather / Atmospheric Particles",
+   "Ambient Dust / Rain / Snow Motes",
+   "Ambient Atmospheric Motes"
+  ],
+  "cost": "canvas",
+  "technique": "canvas or many small CSS elements; low count; pause off screen",
+  "fits": [
+   "hospitality",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static or none.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "audio-visualizer",
+  "name": "Audio visualizer bars",
+  "summary": "Bars or a waveform move with a playing sound.",
+  "group": "ambient-background",
+  "variants": [
+   "Interactive Waveform / Audio Visualizer Bars"
+  ],
+  "cost": "canvas",
+  "technique": "Web Audio AnalyserNode drawing bars on canvas; start only on user action",
+  "fits": [
+   "event",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "works: tap play",
+  "reducedMotion": "Static bars.",
+  "risk": [
+   "battery"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "boid-flocking",
+  "name": "Flocking swarm",
+  "summary": "Dots move as a flock with separation, alignment and cohesion.",
+  "group": "ambient-background",
+  "variants": [
+   "Particle Swarm / Boid Flocking",
+   "Boid / Swarm Particle Steering",
+   "Boid Flocking Particle Field"
+  ],
+  "cost": "canvas",
+  "technique": "boid rules on canvas with a small count; grid hash for neighbours",
+  "fits": [
+   "game",
+   "agency"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Still frame.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "caustic-floor",
+  "name": "Caustic light projection",
+  "summary": "Rippling light patterns fall on a floor or wall.",
+  "group": "ambient-background",
+  "variants": [
+   "Caustic Light Projection on Floor/Wall",
+   "Caustic Light Ripples on Backdrop"
+  ],
+  "cost": "css",
+  "technique": "blended SVG feTurbulence layers animated slowly, or a small shader",
+  "fits": [
+   "hospitality",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static pattern.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "constellation-lines",
+  "name": "Constellation lines",
+  "summary": "Dots connect with faint lines when near.",
+  "group": "ambient-background",
+  "variants": [
+   "Particle Constellation Lines"
+  ],
+  "cost": "canvas",
+  "technique": "canvas with a distance check; hash grid for speed",
+  "fits": [
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static network image.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "contact-shadow",
+  "name": "Contact shadow",
+  "summary": "Soft shadows under a floating object ground it.",
+  "group": "ambient-background",
+  "variants": [
+   "Ambient Occlusion Contact Shadow",
+   "Ambient Occlusion Edge Darkening"
+  ],
+  "cost": "css",
+  "technique": "blurred radial-gradient ellipse under the object; scale with the bob",
+  "fits": [
+   "ecommerce",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Fixed shadow.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "crt-scanlines",
+  "name": "CRT and scanline overlay",
+  "summary": "A scanline or phosphor layer gives a screen look to an image or section.",
+  "group": "ambient-background",
+  "variants": [
+   "CRT / VHS / Scanline Overlay Toggle",
+   "Scanline / Phosphor Sweep Accent",
+   "Phosphor Scan Sweep Accent"
+  ],
+  "cost": "css",
+  "technique": "repeating-linear-gradient overlay with pointer-events none; optional slow sweep",
+  "fits": [
+   "game",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Remove the overlay.",
+  "risk": [
+   "readability",
+   "seizure"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "dot-grid-field",
+  "name": "Reactive dot grid",
+  "summary": "A field of dots that bend, scale or snap toward the cursor.",
+  "group": "ambient-background",
+  "variants": [
+   "Magnetic Grid / Snap-to-Dot Field",
+   "Cursor-Reactive Dot / Grid Field",
+   "Magnetic Dot / Grid Field"
+  ],
+  "cost": "canvas",
+  "technique": "canvas with a fixed grid; displacement from distance to pointer events with requestAnimationFrame and lerp; draw only dirty rows",
+  "fits": [
+   "saas-marketing",
+   "product-launch",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "adapt: on touch, react to touch position or run a slow ripple",
+  "reducedMotion": "Draw a static dot grid.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "film-grain",
+  "name": "Film grain overlay",
+  "summary": "A faint moving noise layer gives a printed or filmic feel.",
+  "group": "ambient-background",
+  "variants": [
+   "Shader Noise / Film Grain Overlay",
+   "Dithered / Halftone Grain Layer",
+   "Analog Film Grain / Noise Layer",
+   "Subtle Film Grain Overlay",
+   "Subtle Film Grain Texture"
+  ],
+  "cost": "css",
+  "technique": "SVG feTurbulence tile as a background, stepped translate animation; low opacity",
+  "fits": [
+   "editorial",
+   "brand-campaign",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static noise or none.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "floating-3d-object",
+  "name": "Floating bob and tilt",
+  "summary": "An object bobs and rotates slowly as if levitating.",
+  "group": "ambient-background",
+  "variants": [
+   "3D Floating Object with Bob & Tilt",
+   "Floating Bob-and-Tilt 3D Object",
+   "Levitate-and-Tilt 3D Object"
+  ],
+  "cost": "css",
+  "technique": "CSS keyframes translateY and rotate; slow, with ease-in-out",
+  "fits": [
+   "product-launch",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static object.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "flow-field-vortex",
+  "name": "Flow-field vortex",
+  "summary": "Particles swirl in a curl-noise field.",
+  "group": "ambient-background",
+  "variants": [
+   "Particle Vortex / Swirl Field",
+   "Particle Vortex / Curl Flow"
+  ],
+  "cost": "canvas",
+  "technique": "canvas lines following a noise vector field with fade",
+  "fits": [
+   "game",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "A still frame.",
+  "risk": [
+   "performance",
+   "battery"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "halftone-texture",
+  "name": "Halftone texture",
+  "summary": "A dot or dither pattern fills a background or overlay.",
+  "group": "ambient-background",
+  "variants": [
+   "Dithered / Halftone Background Pattern",
+   "Dithered / Halftone Texture Overlay"
+  ],
+  "cost": "css",
+  "technique": "radial-gradient repeating pattern, or SVG pattern; mix-blend-mode multiply",
+  "fits": [
+   "editorial",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Same, static.",
+  "risk": [
+   "readability"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "morphing-blob",
+  "name": "Morphing blob",
+  "summary": "A soft blob changes shape slowly behind content.",
+  "group": "ambient-background",
+  "variants": [
+   "Morphing SVG Blob / Shape Shifter",
+   "Morphing SVG Blob / Shape",
+   "SVG Blob Path Interpolation",
+   "Morphing SVG Shape Shift"
+  ],
+  "cost": "css",
+  "technique": "SVG path d animated between compatible paths, or border-radius keyframes",
+  "fits": [
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static blob.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "orbiting-badges",
+  "name": "Orbiting badges",
+  "summary": "Small badges or logos circle a central element.",
+  "group": "ambient-background",
+  "variants": [
+   "3D Orbiting Satellites / Nodes",
+   "3D Floating Badges with Gentle Bob",
+   "3D Floating Badges / Chips",
+   "3D Floating Badges Bob",
+   "Orbiting Badges Around Focal Point",
+   "Orbiting Badges Around Hub",
+   "Orbiting Satellites Around Hub"
+  ],
+  "cost": "css",
+  "technique": "rotated wrapper with counter-rotated children in CSS keyframes",
+  "fits": [
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static ring of badges.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "parallax-starfield",
+  "name": "Parallax starfield",
+  "summary": "Layers of dots drift at different depths behind content.",
+  "group": "ambient-background",
+  "variants": [
+   "Parallax Starfield / Depth Grid",
+   "Multi-Plane Parallax Starfield",
+   "Multi-Depth Parallax Starfield",
+   "Multi-Layer Parallax Starfield"
+  ],
+  "cost": "canvas",
+  "technique": "canvas with three layers and different speeds; pause off screen",
+  "fits": [
+   "game",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static dots.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "particle-grid-wave",
+  "name": "Particle grid wave",
+  "summary": "A grid of points ripples in waves.",
+  "group": "ambient-background",
+  "variants": [
+   "Particle Grid / Matrix Wave",
+   "Particle Matrix Ripple",
+   "Particle Grid Wave"
+  ],
+  "cost": "canvas",
+  "technique": "canvas dots with sine offsets, or a shader on points",
+  "fits": [
+   "game",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static grid.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 3
+ },
+ {
+  "id": "perspective-grid-floor",
+  "name": "Perspective grid floor",
+  "summary": "A receding grid drifts toward the viewer like a floor.",
+  "group": "ambient-background",
+  "variants": [
+   "Perspective Grid Floor / Horizon",
+   "3D Perspective Grid Zoom",
+   "3D Perspective Grid Floor with Glow",
+   "3D Perspective Grid with Horizon Fade",
+   "3D Perspective Horizon Grid",
+   "3D Perspective Grid Floor",
+   "Perspective Horizon Grid Lines",
+   "Perspective Receding Grid Floor",
+   "Perspective Grid Horizon Floor"
+  ],
+  "cost": "css",
+  "technique": "rotateX plane with a repeating gradient and background-position animation",
+  "fits": [
+   "game",
+   "event",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static grid.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "sine-wave-grid",
+  "name": "Sine-wave grid",
+  "summary": "Lines or strips move in a sine wave behind content.",
+  "group": "ambient-background",
+  "variants": [
+   "Wave / Sine-Grid Distortion",
+   "Sine-Wave Grid / Strip Motion",
+   "Sine-Wave Strip / Grid Motion"
+  ],
+  "cost": "canvas",
+  "technique": "SVG paths with animated d, or canvas lines",
+  "fits": [
+   "saas-marketing",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static lines.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "translucent-glow",
+  "name": "Translucent backlight",
+  "summary": "A soft backlight makes a surface look like wax or skin.",
+  "group": "ambient-background",
+  "variants": [
+   "Subsurface / Wax Translucent Glow",
+   "Subsurface Translucent Backlight"
+  ],
+  "cost": "css",
+  "technique": "stacked blurred gradients behind the shape; inner shadow",
+  "fits": [
+   "hospitality",
+   "ecommerce",
+   "brand-campaign"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Fixed glow.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "floating-dock",
+  "name": "Floating dock",
+  "summary": "A small floating bar holds the main actions and shifts to match the section.",
+  "group": "navigation",
+  "variants": [
+   "Floating Pill Command Bar / Context Dock",
+   "Floating Context Toolbar / Dock",
+   "Adaptive Floating Action Dock"
+  ],
+  "cost": "js",
+  "technique": "position fixed, safe-area insets, content swap on observer events",
+  "fits": [
+   "saas-marketing",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "works: no hover needed",
+  "reducedMotion": "Fixed bar with no animation.",
+  "risk": [
+   "focus-loss"
+  ],
+  "weight": 1
+ },
+ {
+  "id": "gooey-nav-pill",
+  "name": "Gooey navigation pill",
+  "summary": "A highlight pill stretches and merges like liquid between navigation items.",
+  "group": "navigation",
+  "variants": [
+   "Fluid Metaball Nav / Gooey Dock",
+   "Liquid Morphing Navigation Pill",
+   "Liquid / Gooey Pill Tab Bar",
+   "Liquid Gooey Pill / Dock Indicator",
+   "Liquid Morphing Pill Navigation",
+   "Liquid Gooey Dock Pill",
+   "Liquid Morphing Nav Pill",
+   "Liquid Gooey Dock",
+   "Liquid Morphing Pill",
+   "Liquid Blob Nav Indicator"
+  ],
+  "cost": "canvas",
+  "technique": "SVG gooey filter on the indicator layer only (blur plus colour matrix threshold); position by transform; text sits above the filtered layer",
+  "fits": [
+   "agency",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "adapt: same behaviour on tap",
+  "reducedMotion": "Indicator moves with a plain transition.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "radial-menu",
+  "name": "Radial menu",
+  "summary": "Actions fan out in an arc around a trigger.",
+  "group": "navigation",
+  "variants": [
+   "Radial Pie Menu / Arc Context Nav",
+   "Radial Arc / Pie Action Menu",
+   "Radial Context Pie Menu",
+   "Radial Arc Context Menu"
+  ],
+  "cost": "js",
+  "technique": "absolutely positioned buttons placed by angle with staggered transitions; Escape closes; focus moves in",
+  "fits": [
+   "game",
+   "portfolio"
+  ],
+  "role": "supporting",
+  "touch": "works: tap the trigger",
+  "reducedMotion": "A normal list menu.",
+  "risk": [
+   "focus-loss"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "scroll-spy-rail",
+  "name": "Scroll-spy rail",
+  "summary": "A small sticky index highlights the current section as the visitor scrolls.",
+  "group": "navigation",
+  "variants": [
+   "Sticky Side-Index / Scrollytelling Rail",
+   "Scroll-Driven Section Indicator Dots",
+   "Scroll-Driven Chapter Progress Pill",
+   "Scroll-Driven Sticky Sidebar / TOC",
+   "Scroll-Driven Section Dots with Label",
+   "Scroll-Driven Sticky Chapter Rail",
+   "Scroll-Driven Section Dots",
+   "Scroll-Driven Sticky Index",
+   "Sticky Chapter Index Rail",
+   "Pinned Chapter Progress Rail",
+   "Scroll-Driven Sticky Sidebar"
+  ],
+  "cost": "js",
+  "technique": "one IntersectionObserver on the sections with a rootMargin band; set aria-current on the active link",
+  "fits": [
+   "editorial",
+   "saas-marketing"
+  ],
+  "role": "supporting",
+  "touch": "adapt: hide the rail below a width threshold or turn it into a top progress strip",
+  "reducedMotion": "Highlight changes instantly, no sliding.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "sliding-tab-indicator",
+  "name": "Sliding tab indicator",
+  "summary": "An underline or pill glides between tabs with a small overshoot.",
+  "group": "navigation",
+  "variants": [
+   "Elastic Tab Underline / Indicator",
+   "Spring-Sliding Tab Indicator",
+   "Spring-Gliding Tab Indicator"
+  ],
+  "cost": "css",
+  "technique": "one indicator moved by transform and width from the active tab's rect",
+  "fits": [
+   "saas-marketing",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Instant move.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "burst-on-click",
+  "name": "Particle burst on click",
+  "summary": "A short burst of particles marks a click or success.",
+  "group": "micro-feedback",
+  "variants": [
+   "Particle Burst on Click / Submit",
+   "Particle Burst on Interaction",
+   "Particle Burst Click Effect",
+   "Click-Triggered Particle Burst",
+   "Click-Radiating Particle Burst"
+  ],
+  "cost": "canvas",
+  "technique": "pool of small elements or canvas; remove after under a second; one burst at a time",
+  "fits": [
+   "game",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "works: tap triggers",
+  "reducedMotion": "A check mark and text.",
+  "risk": [
+   "seizure",
+   "performance"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "button-press-feedback",
+  "name": "Press feedback",
+  "summary": "A button presses in, ripples or springs back to feel physical.",
+  "group": "micro-feedback",
+  "variants": [
+   "Haptic-Style Button Press & Ripple",
+   "Elastic Spring Button Press & Bounce",
+   "Tactile Keycap / Mechanical Button Press",
+   "Elastic Spring Button Bounce",
+   "Elastic Spring Button Snap"
+  ],
+  "cost": "css",
+  "technique": "CSS transform scale on :active, a ripple pseudo-element, a spring easing",
+  "fits": [
+   "saas-marketing",
+   "ecommerce",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "works: press is the touch event",
+  "reducedMotion": "Colour change only.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "detent-scrub",
+  "name": "Detent scrub",
+  "summary": "Dragging or scrolling a control clicks through steps.",
+  "group": "micro-feedback",
+  "variants": [
+   "Tactile Detent Scrubbing (Scroll/Wheel Clicks)",
+   "Tactile Detent Wheel Snap"
+  ],
+  "cost": "js",
+  "technique": "snap value to steps while dragging; optional vibration where available",
+  "fits": [
+   "ecommerce",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: drag",
+  "reducedMotion": "Continuous control.",
+  "risk": [
+   "scroll-hijack"
+  ],
+  "weight": 2
+ },
+ {
+  "id": "icon-hover-motion",
+  "name": "Icon hover motion",
+  "summary": "An icon plays a short motion on hover or focus.",
+  "group": "micro-feedback",
+  "variants": [
+   "Hover-Triggered Micro-Animation Icon",
+   "Hover-Triggered Icon Motion",
+   "Hover-Triggered Icon Bounce"
+  ],
+  "cost": "css",
+  "technique": "CSS keyframes or SVG path morph on :hover and :focus-visible",
+  "fits": [
+   "saas-marketing",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "adapt: play once on tap",
+  "reducedMotion": "Static icon.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "keycap-press",
+  "name": "Keycap press",
+  "summary": "A button that depresses like a mechanical key, with shadow change.",
+  "group": "micro-feedback",
+  "variants": [
+   "Tactile Mechanical Keycap Press",
+   "Tactile Keycap Press State",
+   "Tactile Keycap Press"
+  ],
+  "cost": "css",
+  "technique": "layered box-shadow and translateY on :active; optional click sound off by default",
+  "fits": [
+   "game",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: press",
+  "reducedMotion": "Flat button.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "pulse-ring",
+  "name": "Pulse ring",
+  "summary": "A ring expands and fades to mark a live item or hotspot.",
+  "group": "micro-feedback",
+  "variants": [
+   "Radar / Pulse Ping Indicator",
+   "Pulsing Radar / Hotspot Ring",
+   "Detent-Snapping Bottom Sheet",
+   "Pulsing Radar Status Ring"
+  ],
+  "cost": "css",
+  "technique": "two pseudo-element rings with scale and opacity keyframes",
+  "fits": [
+   "product-launch",
+   "saas-marketing",
+   "event"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static dot.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "rotary-dial",
+  "name": "Rotary dial control",
+  "summary": "A knob or arc control that can be dragged round with weight.",
+  "group": "micro-feedback",
+  "variants": [
+   "Draggable Physics Knobs / Rotary Dials",
+   "Interactive Radial Dial / Sector Selector",
+   "Interactive Radial Progress Ring on Hover",
+   "Interactive Scrubbable Arc / Dial Slider",
+   "Interactive Radial Ring / Gauge Control",
+   "Interactive Rotary / Arc Slider",
+   "Interactive Radial Gauge Control",
+   "Interactive Arc / Dial Control",
+   "Interactive Radial Gauge"
+  ],
+  "cost": "js",
+  "technique": "pointer angle maths with inertia; hidden range input as the accessible control",
+  "fits": [
+   "game",
+   "ecommerce"
+  ],
+  "role": "supporting",
+  "touch": "works: touch drag",
+  "reducedMotion": "A plain slider.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "sound-toggle",
+  "name": "Interface sound toggle",
+  "summary": "Short UI sounds that play only if the visitor switches them on.",
+  "group": "micro-feedback",
+  "variants": [
+   "Ambient Sound / Micro-Audio Toggle",
+   "Optional UI Micro-Audio Toggle",
+   "Muteable UI Micro-Sound Toggle",
+   "Ambient UI Micro-Sound Toggle"
+  ],
+  "cost": "js",
+  "technique": "Web Audio or small audio files started by a user gesture; off by default; state remembered",
+  "fits": [
+   "game",
+   "event",
+   "hospitality"
+  ],
+  "role": "supporting",
+  "touch": "works: tap toggle",
+  "reducedMotion": "Silent.",
+  "risk": [],
+  "weight": 1
+ },
+ {
+  "id": "spring-connector",
+  "name": "Spring connector line",
+  "summary": "A line connecting two elements sags and springs as one moves.",
+  "group": "micro-feedback",
+  "variants": [
+   "Elastic Rope / Spring Line Connector",
+   "Spring-Tethered Connector Line",
+   "Elastic Spring Tether Line"
+  ],
+  "cost": "js",
+  "technique": "SVG path with a quadratic control point driven by a spring simulation",
+  "fits": [
+   "saas-marketing",
+   "game"
+  ],
+  "role": "supporting",
+  "touch": "works: touch drag",
+  "reducedMotion": "Straight line.",
+  "risk": [],
+  "weight": 2
+ },
+ {
+  "id": "wireframe-orbit-loader",
+  "name": "Showpiece loader",
+  "summary": "A branded loading mark such as a metaball or orbiting ring.",
+  "group": "micro-feedback",
+  "variants": [
+   "Liquid Droplet / Metaball Loader",
+   "3D Rotating Ring / Orbit Loader"
+  ],
+  "cost": "css",
+  "technique": "SVG or CSS animation; only shown when loading takes noticeable time; never gates first paint",
+  "fits": [
+   "game",
+   "product-launch"
+  ],
+  "role": "supporting",
+  "touch": "works: needs no hover",
+  "reducedMotion": "Static mark with a text status.",
+  "risk": [
+   "performance"
+  ],
+  "weight": 2
+ }
+]

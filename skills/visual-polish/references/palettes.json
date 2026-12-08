@@ -1,0 +1,1661 @@
+[
+ {
+  "id": "slate-ember",
+  "name": "Slate and ember",
+  "tags": [
+   "sharp",
+   "cool"
+  ],
+  "directions": [
+   "off-white-ground",
+   "one-loud-accent"
+  ],
+  "trades": [
+   "saas",
+   "devtool",
+   "fintech",
+   "agency"
+  ],
+  "bg": "#f8fafc",
+  "surface": "#ebeff6",
+  "ink": "#253348",
+  "muted": "#566477",
+  "accent": "#c73f16",
+  "accentInk": "#f8fafc",
+  "fields": [
+   {
+    "bg": "#1b2432",
+    "ink": "#f8fafc"
+   }
+  ],
+  "note": "Cool white page, one step darker for cards and inputs, slate-blue ink for text, ember red-orange for the single button and the links, and the dark slate band for the footer or one feature strip. Do not use ember for headings or backgrounds, it is for actions only.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.2,
+   "muted_bg": 5.76,
+   "ink_surface": 11.06,
+   "accentInk_accent": 4.84,
+   "accent_bg": 4.84,
+   "fields": [
+    14.92
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "linen-indigo",
+  "name": "Linen and indigo",
+  "tags": [
+   "quiet",
+   "warm"
+  ],
+  "directions": [
+   "stone-oat"
+  ],
+  "trades": [
+   "law",
+   "fintech",
+   "studio",
+   "wedding",
+   "hotel"
+  ],
+  "bg": "#f9f6f0",
+  "surface": "#f2eada",
+  "ink": "#382f1d",
+  "muted": "#695f4c",
+  "accent": "#4e3bc6",
+  "accentInk": "#f9f6f0",
+  "fields": [
+   {
+    "bg": "#e5e2f3",
+    "ink": "#382f1d"
+   }
+  ],
+  "note": "Linen page, slightly deeper linen for cards, brown-black ink for text, deep indigo for buttons and links, and the pale indigo band for a quote or sign-off. Do not add a second accent next to the indigo, let the linen carry the rest.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.23,
+   "muted_bg": 5.83,
+   "ink_surface": 11.02,
+   "accentInk_accent": 7.04,
+   "accent_bg": 7.04,
+   "fields": [
+    10.36
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "oat-clay",
+  "name": "Oat and clay",
+  "tags": [
+   "earthy",
+   "warm"
+  ],
+  "directions": [
+   "stone-oat",
+   "clay"
+  ],
+  "trades": [
+   "bakery",
+   "cafe",
+   "restaurant",
+   "retail"
+  ],
+  "bg": "#eee9e2",
+  "surface": "#e6ded1",
+  "ink": "#302719",
+  "muted": "#635848",
+  "accent": "#92572a",
+  "accentInk": "#f8f5f2",
+  "fields": [
+   {
+    "bg": "#e8d9cf",
+    "ink": "#302719"
+   }
+  ],
+  "note": "Oat page, a darker oat for cards, warm brown ink for text, clay for the button and the links, and the pale clay band for the menu or a footer. Do not set long paragraphs on the clay band, keep it to short lines.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.16,
+   "muted_bg": 5.76,
+   "ink_surface": 11.0,
+   "accentInk_accent": 5.34,
+   "accent_bg": 4.81,
+   "fields": [
+    10.67
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "fog-teal",
+  "name": "Fog and teal",
+  "tags": [
+   "quiet",
+   "cool"
+  ],
+  "directions": [
+   "deep-teal"
+  ],
+  "trades": [
+   "clinic",
+   "wellness",
+   "saas",
+   "hardware",
+   "bakery"
+  ],
+  "bg": "#e3ebed",
+  "surface": "#d3e2e5",
+  "ink": "#182b2f",
+  "muted": "#475d62",
+  "accent": "#0b6a8c",
+  "accentInk": "#e3ebed",
+  "fields": [],
+  "note": "Foggy white page, a cooler grey for cards and inputs, deep green-grey ink for text, teal for the one button and for links. Do not fill whole sections with teal, use it only on actions and small markers.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.19,
+   "muted_bg": 5.77,
+   "ink_surface": 11.07,
+   "accentInk_accent": 5.03,
+   "accent_bg": 5.03,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "milk-mustard",
+  "name": "Milk and mustard",
+  "tags": [
+   "bold",
+   "sharp"
+  ],
+  "directions": [
+   "brights",
+   "off-white-ground"
+  ],
+  "trades": [
+   "retail",
+   "consumer-product",
+   "game",
+   "agency",
+   "cafe"
+  ],
+  "bg": "#f9fafd",
+  "surface": "#ebeff9",
+  "ink": "#28324e",
+  "muted": "#59627b",
+  "accent": "#948a04",
+  "accentInk": "#0c0f18",
+  "fields": [
+   {
+    "bg": "#11349c",
+    "ink": "#f9fafd"
+   },
+   {
+    "bg": "#f47183",
+    "ink": "#28324e"
+   }
+  ],
+  "note": "Milk-white page, a cooler step for cards, blue-black ink for text, mustard as a fill for the button and badges, and two loud bands, cobalt and coral, for feature strips. Do not use mustard for text or thin lines, and never put two loud bands side by side.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.15,
+   "muted_bg": 5.82,
+   "ink_surface": 11.02,
+   "accentInk_accent": 5.37,
+   "accent_bg": 3.41,
+   "fields": [
+    10.09,
+    4.55
+   ]
+  },
+  "accentUse": "large-and-ui"
+ },
+ {
+  "id": "sage-paper",
+  "name": "Sage paper",
+  "tags": [
+   "quiet",
+   "earthy"
+  ],
+  "directions": [
+   "pale-sage"
+  ],
+  "trades": [
+   "wellness",
+   "clinic",
+   "workshop",
+   "studio",
+   "bakery"
+  ],
+  "bg": "#e6efea",
+  "surface": "#d5e6dd",
+  "ink": "#182f23",
+  "muted": "#466153",
+  "accent": "#1b7350",
+  "accentInk": "#f2f8f5",
+  "fields": [
+   {
+    "bg": "#d9e8e0",
+    "ink": "#182f23"
+   }
+  ],
+  "note": "Pale green paper for the page, a deeper sage for cards, forest-black ink for text, leaf green for the button and links, and the sage band for a calm break. Do not mix a warm colour in, the page should stay in green.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.18,
+   "muted_bg": 5.78,
+   "ink_surface": 11.02,
+   "accentInk_accent": 5.4,
+   "accent_bg": 4.95,
+   "fields": [
+    11.27
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "rose-quartz",
+  "name": "Rose quartz",
+  "tags": [
+   "soft",
+   "warm"
+  ],
+  "directions": [
+   "rose-plum"
+  ],
+  "trades": [
+   "wedding",
+   "retail",
+   "bakery",
+   "hotel",
+   "consumer-product"
+  ],
+  "bg": "#f7e3e7",
+  "surface": "#f5d6db",
+  "ink": "#3b1e23",
+  "muted": "#6f5055",
+  "accent": "#b72b68",
+  "accentInk": "#f8f2f3",
+  "fields": [
+   {
+    "bg": "#f2d9df",
+    "ink": "#3b1e23"
+   }
+  ],
+  "note": "Rose-white page, a pinker step for cards, plum-brown ink for text, raspberry rose for the button and links, and the blush band for the invitation or footer. Do not turn the page pink all over, the accent stays on the one action.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.25,
+   "muted_bg": 5.79,
+   "ink_surface": 11.12,
+   "accentInk_accent": 5.33,
+   "accent_bg": 4.8,
+   "fields": [
+    11.29
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "lilac-haze",
+  "name": "Lilac haze",
+  "tags": [
+   "soft",
+   "cool"
+  ],
+  "directions": [
+   "pastel-blend"
+  ],
+  "trades": [
+   "ai",
+   "wellness",
+   "studio",
+   "saas"
+  ],
+  "bg": "#f9f5fc",
+  "surface": "#f0e8f8",
+  "ink": "#3b284e",
+  "muted": "#6b5a7c",
+  "accent": "#8647c5",
+  "accentInk": "#f9f5fc",
+  "fields": [
+   {
+    "bg": "#ebdef7",
+    "ink": "#3b284e"
+   },
+   {
+    "bg": "#f7f4c9",
+    "ink": "#3b284e"
+   }
+  ],
+  "note": "Lilac-white page, a deeper lilac for cards, ink-violet for text, violet for the button and links, and two pale bands, lilac and butter, for alternate sections. Do not put the two bands next to each other, keep a plain section between them.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.19,
+   "muted_bg": 5.77,
+   "ink_surface": 11.01,
+   "accentInk_accent": 5.24,
+   "accent_bg": 5.24,
+   "fields": [
+    10.21,
+    11.72
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "harbour-morning",
+  "name": "Harbour morning",
+  "tags": [
+   "quiet",
+   "cool"
+  ],
+  "directions": [
+   "off-white-ground",
+   "powder-blue"
+  ],
+  "trades": [
+   "fintech",
+   "law",
+   "saas",
+   "hotel",
+   "clinic"
+  ],
+  "bg": "#f5f9fc",
+  "surface": "#e4eff9",
+  "ink": "#223342",
+  "muted": "#536473",
+  "accent": "#1667af",
+  "accentInk": "#f5f9fc",
+  "fields": [
+   {
+    "bg": "#182a39",
+    "ink": "#f5f9fc"
+   }
+  ],
+  "note": "Clear white page with a blue cast, a deeper blue-grey for cards, navy ink for text, harbour blue for the button and links, and the navy band for the footer. Do not set the harbour blue against the navy band as text, use the page colour there.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.24,
+   "muted_bg": 5.77,
+   "ink_surface": 11.12,
+   "accentInk_accent": 5.52,
+   "accent_bg": 5.52,
+   "fields": [
+    13.88
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "celery-oat",
+  "name": "Celery and oat",
+  "tags": [
+   "earthy",
+   "quiet"
+  ],
+  "directions": [
+   "celery",
+   "stone-oat"
+  ],
+  "trades": [
+   "workshop",
+   "restaurant",
+   "hotel",
+   "cafe"
+  ],
+  "bg": "#ebe7e0",
+  "surface": "#e3dccf",
+  "ink": "#2d2517",
+  "muted": "#605746",
+  "accent": "#426f23",
+  "accentInk": "#f8f6f2",
+  "fields": [
+   {
+    "bg": "#cae4b4",
+    "ink": "#2d2517"
+   }
+  ],
+  "note": "Oat page, a darker oat for cards, brown-black ink for text, deep celery green for the button and links, and the fresh celery band for one calm strip. Do not put the green accent on the celery band, use the ink there.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.27,
+   "muted_bg": 5.78,
+   "ink_surface": 11.09,
+   "accentInk_accent": 5.51,
+   "accent_bg": 4.83,
+   "fields": [
+    11.0
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "sand-turquoise",
+  "name": "Sand and turquoise",
+  "tags": [
+   "warm",
+   "bold"
+  ],
+  "directions": [
+   "deep-teal"
+  ],
+  "trades": [
+   "hotel",
+   "restaurant",
+   "wellness",
+   "consumer-product"
+  ],
+  "bg": "#f8eee4",
+  "surface": "#f5e2d0",
+  "ink": "#37291c",
+  "muted": "#695b4c",
+  "accent": "#07777f",
+  "accentInk": "#f8f5f2",
+  "fields": [
+   {
+    "bg": "#1a7393",
+    "ink": "#f8eee4"
+   }
+  ],
+  "note": "Sand page, a deeper sand for cards, dark brown ink for text, turquoise for the button and links, and the deep turquoise band for one strong strip. Do not put turquoise text on the sand band, the band is for white-sand text only.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.26,
+   "muted_bg": 5.73,
+   "ink_surface": 11.14,
+   "accentInk_accent": 4.89,
+   "accent_bg": 4.64,
+   "fields": [
+    4.68
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "bone-crimson",
+  "name": "Bone and crimson",
+  "tags": [
+   "sharp",
+   "quiet"
+  ],
+  "directions": [
+   "stone-oat"
+  ],
+  "trades": [
+   "law",
+   "studio",
+   "agency",
+   "workshop"
+  ],
+  "bg": "#edebe5",
+  "surface": "#e5e0d7",
+  "ink": "#302819",
+  "muted": "#625947",
+  "accent": "#aa1e23",
+  "accentInk": "#edebe5",
+  "fields": [],
+  "note": "Stone-bone page, a greyer stone for cards, warm black ink for text, crimson for the button and links. Do not use crimson for body text or warnings, it should mean one thing: act.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.21,
+   "muted_bg": 5.8,
+   "ink_surface": 11.07,
+   "accentInk_accent": 6.03,
+   "accent_bg": 6.03,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "fennel-rice",
+  "name": "Fennel and rice",
+  "tags": [
+   "soft",
+   "quiet"
+  ],
+  "directions": [
+   "off-white-ground",
+   "pale-sage"
+  ],
+  "trades": [
+   "wellness",
+   "bakery",
+   "cafe",
+   "wedding",
+   "clinic"
+  ],
+  "bg": "#fafdfa",
+  "surface": "#e6f5e6",
+  "ink": "#1e3a1e",
+  "muted": "#4e6b4e",
+  "accent": "#236f28",
+  "accentInk": "#fafdfa",
+  "fields": [
+   {
+    "bg": "#deede1",
+    "ink": "#1e3a1e"
+   }
+  ],
+  "note": "Rice-white page, a pale green-white for cards, deep green-black ink for text, fennel green for the button and links, and the pale sage band for a gentle break. Do not add a warm accent, the page stays in green.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.21,
+   "muted_bg": 5.79,
+   "ink_surface": 11.06,
+   "accentInk_accent": 6.07,
+   "accent_bg": 6.07,
+   "fields": [
+    10.31
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "mint-blush",
+  "name": "Mint and blush",
+  "tags": [
+   "soft",
+   "cool"
+  ],
+  "directions": [
+   "pastel-blend",
+   "off-white-ground"
+  ],
+  "trades": [
+   "clinic",
+   "wellness",
+   "saas",
+   "consumer-product"
+  ],
+  "bg": "#fafdfc",
+  "surface": "#e5f5f0",
+  "ink": "#1d3930",
+  "muted": "#4d6a61",
+  "accent": "#0c938f",
+  "accentInk": "#0c1814",
+  "fields": [
+   {
+    "bg": "#daf1e6",
+    "ink": "#1d3930"
+   },
+   {
+    "bg": "#fae1e7",
+    "ink": "#1d3930"
+   }
+  ],
+  "note": "Near-white page, a pale mint for cards, deep green-black ink for text, bright teal as a fill for the button and badges, and two pale bands, mint and blush, for alternate sections. Do not use teal for links or small text, links take the underlined ink.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.21,
+   "muted_bg": 5.78,
+   "ink_surface": 11.1,
+   "accentInk_accent": 4.83,
+   "accent_bg": 3.67,
+   "fields": [
+    10.54,
+    10.11
+   ]
+  },
+  "accentUse": "large-and-ui"
+ },
+ {
+  "id": "pine-parchment",
+  "name": "Pine and parchment",
+  "tags": [
+   "earthy",
+   "quiet"
+  ],
+  "directions": [
+   "heritage-green"
+  ],
+  "trades": [
+   "restaurant",
+   "hotel",
+   "workshop",
+   "law",
+   "cafe"
+  ],
+  "bg": "#f3f5e5",
+  "surface": "#e7ecc9",
+  "ink": "#2d3119",
+  "muted": "#5e6247",
+  "accent": "#17642f",
+  "accentInk": "#f3f5e5",
+  "fields": [
+   {
+    "bg": "#dac8a9",
+    "ink": "#2d3119"
+   }
+  ],
+  "note": "Parchment page, a darker parchment for cards, warm black ink for text, deep pine green for the button and links, and the tan band for the footer or a menu. Do not use a bright green anywhere, the pine is dark on purpose.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.14,
+   "muted_bg": 5.73,
+   "ink_surface": 11.02,
+   "accentInk_accent": 6.55,
+   "accent_bg": 6.55,
+   "fields": [
+    8.19
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "lemongrass-wire",
+  "name": "Lemongrass wire",
+  "tags": [
+   "bold",
+   "sharp"
+  ],
+  "directions": [
+   "celery",
+   "off-white-ground"
+  ],
+  "trades": [
+   "game",
+   "devtool",
+   "hardware",
+   "agency"
+  ],
+  "bg": "#fbfcf8",
+  "surface": "#eef3df",
+  "ink": "#2f361c",
+  "muted": "#60674a",
+  "accent": "#4b9d1c",
+  "accentInk": "#15180c",
+  "fields": [],
+  "note": "Chalk-green page, a deeper step for cards, deep green-black ink for text, and vivid lime as a fill for the button and badges. Do not put lime text on the page, links take the underlined ink instead.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.24,
+   "muted_bg": 5.76,
+   "ink_surface": 11.12,
+   "accentInk_accent": 5.26,
+   "accent_bg": 3.32,
+   "fields": []
+  },
+  "accentUse": "large-and-ui"
+ },
+ {
+  "id": "glacier-cobalt",
+  "name": "Glacier and cobalt",
+  "tags": [
+   "cool",
+   "quiet"
+  ],
+  "directions": [
+   "powder-blue",
+   "one-loud-accent"
+  ],
+  "trades": [
+   "saas",
+   "hardware",
+   "fintech",
+   "devtool"
+  ],
+  "bg": "#dee5eb",
+  "surface": "#d0dbe4",
+  "ink": "#18252f",
+  "muted": "#485864",
+  "accent": "#0f42ba",
+  "accentInk": "#dee5eb",
+  "fields": [
+   {
+    "bg": "#20326f",
+    "ink": "#dee5eb"
+   }
+  ],
+  "note": "Pale glacier-grey page, a deeper blue-grey for cards, blue-black ink for text, cobalt for the button and links, and the deep cobalt band for a hero or footer. Do not use cobalt as a page colour, keep it on actions.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.28,
+   "muted_bg": 5.78,
+   "ink_surface": 11.11,
+   "accentInk_accent": 6.58,
+   "accent_bg": 6.58,
+   "fields": [
+    9.45
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "plum-ledger",
+  "name": "Plum ledger",
+  "tags": [
+   "quiet",
+   "sharp"
+  ],
+  "directions": [
+   "rose-plum"
+  ],
+  "trades": [
+   "fintech",
+   "law",
+   "agency",
+   "studio"
+  ],
+  "bg": "#eae1e8",
+  "surface": "#e3d5e1",
+  "ink": "#341b31",
+  "muted": "#694c65",
+  "accent": "#832677",
+  "accentInk": "#eae1e8",
+  "fields": [],
+  "note": "Grey-mauve page, a deeper mauve for cards, plum-black ink for text, plum for the button and links. Do not use plum on large blocks, it should stay as a thin signal.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.2,
+   "muted_bg": 5.82,
+   "ink_surface": 11.04,
+   "accentInk_accent": 6.55,
+   "accent_bg": 6.55,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "orchid-pop",
+  "name": "Orchid pop",
+  "tags": [
+   "bold",
+   "soft"
+  ],
+  "directions": [
+   "brights"
+  ],
+  "trades": [
+   "retail",
+   "game",
+   "consumer-product",
+   "agency"
+  ],
+  "bg": "#fdf9fb",
+  "surface": "#fbebf3",
+  "ink": "#4c2739",
+  "muted": "#7b596a",
+  "accent": "#ee2fa2",
+  "accentInk": "#180c12",
+  "fields": [
+   {
+    "bg": "#fad82e",
+    "ink": "#4c2739"
+   },
+   {
+    "bg": "#1540c1",
+    "ink": "#fdf9fb"
+   }
+  ],
+  "note": "Pink-white page, a pinker step for cards, wine-black ink for text, orchid magenta for the button and large type, and two loud bands, sunny yellow and cobalt, for feature strips. Do not use orchid for body links, they take the underlined ink instead.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.15,
+   "muted_bg": 5.78,
+   "ink_surface": 11.03,
+   "accentInk_accent": 5.06,
+   "accent_bg": 3.62,
+   "fields": [
+    9.01,
+    7.94
+   ]
+  },
+  "accentUse": "large-and-ui"
+ },
+ {
+  "id": "chalk-brass",
+  "name": "Chalk and brass",
+  "tags": [
+   "warm",
+   "quiet"
+  ],
+  "directions": [
+   "off-white-ground"
+  ],
+  "trades": [
+   "cafe",
+   "bakery",
+   "hotel",
+   "restaurant"
+  ],
+  "bg": "#f8f9f3",
+  "surface": "#edefdf",
+  "ink": "#30341b",
+  "muted": "#606549",
+  "accent": "#597a06",
+  "accentInk": "#f8f9f3",
+  "fields": [
+   {
+    "bg": "#e8ebd6",
+    "ink": "#30341b"
+   }
+  ],
+  "note": "Chalk page, a warmer chalk for cards, dark olive-brown ink for text, brass for the button and links, and the pale brass band for the menu strip. Do not use brass on the pale band as text, use ink there.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.15,
+   "muted_bg": 5.74,
+   "ink_surface": 11.03,
+   "accentInk_accent": 4.71,
+   "accent_bg": 4.71,
+   "fields": [
+    10.59
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "meadow-dew",
+  "name": "Meadow dew",
+  "tags": [
+   "soft",
+   "earthy"
+  ],
+  "directions": [
+   "pale-sage"
+  ],
+  "trades": [
+   "wellness",
+   "cafe",
+   "workshop",
+   "retail",
+   "wedding"
+  ],
+  "bg": "#e4efe1",
+  "surface": "#d3e7ce",
+  "ink": "#1c2e18",
+  "muted": "#4b6046",
+  "accent": "#2c721b",
+  "accentInk": "#e4efe1",
+  "fields": [
+   {
+    "bg": "#daead7",
+    "ink": "#1c2e18"
+   }
+  ],
+  "note": "Pale meadow page, a deeper green-white for cards, deep fern ink for text, fern green for the button and links, and the soft green band for a section break. Do not add yellow next to the green, it turns the page to lime.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.2,
+   "muted_bg": 5.79,
+   "ink_surface": 11.07,
+   "accentInk_accent": 5.02,
+   "accent_bg": 5.02,
+   "fields": [
+    11.51
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "denim-cream",
+  "name": "Denim and cream",
+  "tags": [
+   "warm",
+   "quiet"
+  ],
+  "directions": [
+   "powder-blue",
+   "stone-oat"
+  ],
+  "trades": [
+   "retail",
+   "law",
+   "workshop",
+   "hardware",
+   "fintech"
+  ],
+  "bg": "#f9f4ee",
+  "surface": "#f4e8d9",
+  "ink": "#392d1d",
+  "muted": "#6b5e4e",
+  "accent": "#1f5cad",
+  "accentInk": "#f9f4ee",
+  "fields": [
+   {
+    "bg": "#192b43",
+    "ink": "#f9f4ee"
+   }
+  ],
+  "note": "Cream page, a deeper cream for cards, ink-brown for text, denim blue for the button and links, and the dark denim band for the footer. Do not use denim blue for backgrounds behind brown text.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.25,
+   "muted_bg": 5.76,
+   "ink_surface": 11.1,
+   "accentInk_accent": 6.01,
+   "accent_bg": 6.01,
+   "fields": [
+    13.08
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "periwinkle-post",
+  "name": "Periwinkle post",
+  "tags": [
+   "cool",
+   "soft"
+  ],
+  "directions": [
+   "pastel-blend"
+  ],
+  "trades": [
+   "saas",
+   "ai",
+   "studio",
+   "consumer-product"
+  ],
+  "bg": "#f0f3fc",
+  "surface": "#e2e8fb",
+  "ink": "#242d47",
+  "muted": "#565e77",
+  "accent": "#6355e3",
+  "accentInk": "#f2f3f8",
+  "fields": [
+   {
+    "bg": "#dbe6fa",
+    "ink": "#242d47"
+   },
+   {
+    "bg": "#f9e2e7",
+    "ink": "#242d47"
+   }
+  ],
+  "note": "Blue-white page, a deeper periwinkle-grey for cards, midnight ink for text, periwinkle violet for the button and links, and two pale bands, sky and blush, for alternate sections. Do not stack two violet shades, the accent is one flat colour.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.28,
+   "muted_bg": 5.8,
+   "ink_surface": 11.14,
+   "accentInk_accent": 4.81,
+   "accent_bg": 4.81,
+   "fields": [
+    10.84,
+    11.07
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "pebble-violet",
+  "name": "Pebble and violet",
+  "tags": [
+   "sharp",
+   "quiet"
+  ],
+  "directions": [
+   "stone-oat"
+  ],
+  "trades": [
+   "studio",
+   "agency",
+   "workshop",
+   "hardware",
+   "devtool"
+  ],
+  "bg": "#e9e7e2",
+  "surface": "#e0dcd4",
+  "ink": "#2c2517",
+  "muted": "#5f5745",
+  "accent": "#702fbb",
+  "accentInk": "#e9e7e2",
+  "fields": [
+   {
+    "bg": "#333028",
+    "ink": "#e9e7e2"
+   }
+  ],
+  "note": "Warm stone page, a darker stone for cards, brown-black ink for text, violet for the button and links, and the dark stone band for the footer. Do not use violet twice in view, one button is enough.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.28,
+   "muted_bg": 5.79,
+   "ink_surface": 11.1,
+   "accentInk_accent": 6.04,
+   "accent_bg": 6.04,
+   "fields": [
+    10.66
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "ochre-ledger",
+  "name": "Ochre ledger",
+  "tags": [
+   "warm",
+   "sharp"
+  ],
+  "directions": [
+   "off-white-ground"
+  ],
+  "trades": [
+   "restaurant",
+   "hotel",
+   "law",
+   "workshop"
+  ],
+  "bg": "#fcfbf5",
+  "surface": "#f4f0dc",
+  "ink": "#38331d",
+  "muted": "#68634c",
+  "accent": "#995c0c",
+  "accentInk": "#fcfbf5",
+  "fields": [],
+  "note": "Ivory page, a darker ivory for cards, umber-black ink for text, dark ochre for the button and links. Do not brighten the ochre toward yellow, it loses its weight.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.21,
+   "muted_bg": 5.82,
+   "ink_surface": 11.05,
+   "accentInk_accent": 5.21,
+   "accent_bg": 5.21,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "heather-moor",
+  "name": "Heather moor",
+  "tags": [
+   "quiet",
+   "soft"
+  ],
+  "directions": [
+   "rose-plum"
+  ],
+  "trades": [
+   "wellness",
+   "wedding",
+   "studio",
+   "hotel",
+   "ai",
+   "clinic"
+  ],
+  "bg": "#f7f2f7",
+  "surface": "#f1e5f1",
+  "ink": "#432343",
+  "muted": "#745474",
+  "accent": "#944291",
+  "accentInk": "#f7f2f7",
+  "fields": [
+   {
+    "bg": "#e6dbe6",
+    "ink": "#432343"
+   }
+  ],
+  "note": "Misty grey-lilac page, a deeper heather for cards, dusk-grey ink for text, heather purple for the button and links, and the heather band for a calm section. Do not saturate the purple, the page depends on its dusty tone.",
+  "mode": "light",
+  "contrast": {
+   "ink_bg": 12.18,
+   "muted_bg": 5.82,
+   "ink_surface": 11.04,
+   "accentInk_accent": 5.51,
+   "accent_bg": 5.51,
+   "fields": [
+    10.02
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "charcoal-ember",
+  "name": "Charcoal and ember",
+  "tags": [
+   "inky",
+   "bold"
+  ],
+  "directions": [
+   "designed-dark"
+  ],
+  "trades": [
+   "restaurant",
+   "game",
+   "agency",
+   "retail"
+  ],
+  "bg": "#1b110e",
+  "surface": "#2a1b17",
+  "ink": "#f0e7e5",
+  "muted": "#a68b84",
+  "accent": "#f17455",
+  "accentInk": "#1b110e",
+  "fields": [
+   {
+    "bg": "#6a281b",
+    "ink": "#f0e7e5"
+   }
+  ],
+  "note": "Brown-black page, a lighter coal for cards, warm bone ink for text, ember red-orange for the button and links, and the burnt ember band for one hot strip. Do not use ember for long text on the dark page, it glares.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 15.24,
+   "muted_bg": 5.87,
+   "ink_surface": 13.62,
+   "accentInk_accent": 6.5,
+   "accent_bg": 6.5,
+   "fields": [
+    8.94
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "graphite-coral",
+  "name": "Graphite and coral",
+  "tags": [
+   "inky",
+   "bold"
+  ],
+  "directions": [
+   "designed-dark",
+   "one-loud-accent"
+  ],
+  "trades": [
+   "workshop",
+   "hardware",
+   "devtool",
+   "cafe"
+  ],
+  "bg": "#1c1e21",
+  "surface": "#24272b",
+  "ink": "#e5eaf0",
+  "muted": "#8c9aac",
+  "accent": "#ef8e7a",
+  "accentInk": "#1c1e21",
+  "fields": [],
+  "note": "Cool graphite page, a lighter graphite for cards, pale grey-blue ink for text, coral for the button and links. Do not add a second bright colour, graphite and coral are the whole palette.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 13.81,
+   "muted_bg": 5.83,
+   "ink_surface": 12.4,
+   "accentInk_accent": 7.02,
+   "accent_bg": 7.02,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "walnut-amber",
+  "name": "Walnut and amber",
+  "tags": [
+   "inky",
+   "earthy"
+  ],
+  "directions": [
+   "designed-dark"
+  ],
+  "trades": [
+   "cafe",
+   "restaurant",
+   "hotel"
+  ],
+  "bg": "#1e1910",
+  "surface": "#292216",
+  "ink": "#f0ede5",
+  "muted": "#a0947b",
+  "accent": "#f29e0d",
+  "accentInk": "#1e1910",
+  "fields": [
+   {
+    "bg": "#423524",
+    "ink": "#f0ede5"
+   }
+  ],
+  "note": "Walnut-black page, a lighter walnut for cards, cream ink for text, amber for the button and links, and the brown band for the menu or footer. Do not set amber behind cream text, use dark ink on amber fills.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 14.94,
+   "muted_bg": 5.84,
+   "ink_surface": 13.45,
+   "accentInk_accent": 8.05,
+   "accent_bg": 8.05,
+   "fields": [
+    10.16
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "midnight-brass",
+  "name": "Midnight brass",
+  "tags": [
+   "inky",
+   "warm"
+  ],
+  "directions": [
+   "designed-dark"
+  ],
+  "trades": [
+   "hotel",
+   "law",
+   "restaurant",
+   "studio"
+  ],
+  "bg": "#1a1b13",
+  "surface": "#25251b",
+  "ink": "#f0f0e5",
+  "muted": "#979972",
+  "accent": "#adb12c",
+  "accentInk": "#1a1b13",
+  "fields": [],
+  "note": "Olive-black page, a lighter olive for cards, ivory ink for text, brass for the button and links. Do not use brass on large areas, it should look like metal trim.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 15.12,
+   "muted_bg": 5.88,
+   "ink_surface": 13.47,
+   "accentInk_accent": 7.52,
+   "accent_bg": 7.52,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "graphite-violet",
+  "name": "Graphite and violet",
+  "tags": [
+   "inky",
+   "sharp"
+  ],
+  "directions": [
+   "designed-dark",
+   "one-loud-accent"
+  ],
+  "trades": [
+   "game",
+   "devtool",
+   "ai",
+   "hardware"
+  ],
+  "bg": "#1c1e1a",
+  "surface": "#242722",
+  "ink": "#eaf0e5",
+  "muted": "#899e79",
+  "accent": "#ca9af4",
+  "accentInk": "#1c1e1a",
+  "fields": [],
+  "note": "Olive graphite page, a lighter step for cards, pale stone ink for text, violet for the button and links. Do not use violet for body copy, keep it on the action.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 14.48,
+   "muted_bg": 5.78,
+   "ink_surface": 13.03,
+   "accentInk_accent": 7.55,
+   "accent_bg": 7.55,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "bottle-tan",
+  "name": "Bottle and tan",
+  "tags": [
+   "inky",
+   "warm"
+  ],
+  "directions": [
+   "heritage-green",
+   "designed-dark"
+  ],
+  "trades": [
+   "hotel",
+   "restaurant",
+   "wedding",
+   "law"
+  ],
+  "bg": "#0f1f19",
+  "surface": "#132920",
+  "ink": "#e5f0ec",
+  "muted": "#7a9f90",
+  "accent": "#c6b073",
+  "accentInk": "#0f1f19",
+  "fields": [
+   {
+    "bg": "#774422",
+    "ink": "#e5f0ec"
+   }
+  ],
+  "note": "Bottle-green page, a lighter green for cards, pale cream ink for text, tan for the button and links, and the copper band for one warm strip. Do not set tan text on the copper band, use the pale ink there.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 14.64,
+   "muted_bg": 5.84,
+   "ink_surface": 13.18,
+   "accentInk_accent": 8.01,
+   "accent_bg": 8.01,
+   "fields": [
+    6.84
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "forest-copper",
+  "name": "Forest and copper",
+  "tags": [
+   "inky",
+   "earthy"
+  ],
+  "directions": [
+   "heritage-green",
+   "clay"
+  ],
+  "trades": [
+   "hotel",
+   "restaurant",
+   "law",
+   "wellness"
+  ],
+  "bg": "#0d1b14",
+  "surface": "#13261b",
+  "ink": "#e5f0ea",
+  "muted": "#769c88",
+  "accent": "#de8754",
+  "accentInk": "#0d1b14",
+  "fields": [
+   {
+    "bg": "#1c3b2b",
+    "ink": "#e5f0ea"
+   }
+  ],
+  "note": "Deep green-black page, a lighter forest for cards, pale sage ink for text, copper for the button and links, and the forest band for a quiet break. Do not use a green accent here, the copper is the only warm colour.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 15.19,
+   "muted_bg": 5.81,
+   "ink_surface": 13.62,
+   "accentInk_accent": 6.5,
+   "accent_bg": 6.5,
+   "fields": [
+    10.52
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "lagoon-amber",
+  "name": "Lagoon and amber",
+  "tags": [
+   "inky",
+   "bold"
+  ],
+  "directions": [
+   "deep-teal",
+   "one-loud-accent"
+  ],
+  "trades": [
+   "wellness",
+   "ai",
+   "saas",
+   "hotel"
+  ],
+  "bg": "#0d1a1c",
+  "surface": "#122527",
+  "ink": "#e5eff0",
+  "muted": "#789a9e",
+  "accent": "#eaa00c",
+  "accentInk": "#0d1a1c",
+  "fields": [
+   {
+    "bg": "#174045",
+    "ink": "#e5eff0"
+   }
+  ],
+  "note": "Teal-black page, a lighter lagoon for cards, pale seafoam ink for text, amber for the button and links, and the deep teal band for one calm strip. Do not add a second warm colour next to the amber.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 15.18,
+   "muted_bg": 5.85,
+   "ink_surface": 13.59,
+   "accentInk_accent": 8.07,
+   "accent_bg": 8.07,
+   "fields": [
+    9.67
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "deep-sea",
+  "name": "Deep sea",
+  "tags": [
+   "inky",
+   "cool"
+  ],
+  "directions": [
+   "deep-teal",
+   "designed-dark"
+  ],
+  "trades": [
+   "fintech",
+   "saas",
+   "devtool",
+   "ai"
+  ],
+  "bg": "#0d181c",
+  "surface": "#132329",
+  "ink": "#e5edf0",
+  "muted": "#7c97a0",
+  "accent": "#19bddd",
+  "accentInk": "#0d181c",
+  "fields": [],
+  "note": "Blue-black page, a lighter navy-teal for cards, pale ice ink for text, cyan for the button and links. Do not use cyan for panels, it is for actions and markers.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 15.2,
+   "muted_bg": 5.83,
+   "ink_surface": 13.62,
+   "accentInk_accent": 8.04,
+   "accent_bg": 8.04,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "ink-amber",
+  "name": "Ink and amber",
+  "tags": [
+   "inky",
+   "sharp"
+  ],
+  "directions": [
+   "designed-dark",
+   "one-loud-accent"
+  ],
+  "trades": [
+   "saas",
+   "devtool",
+   "fintech",
+   "hardware"
+  ],
+  "bg": "#0d121c",
+  "surface": "#151d2e",
+  "ink": "#e5e9f0",
+  "muted": "#8490a6",
+  "accent": "#dd9f0e",
+  "accentInk": "#0d121c",
+  "fields": [
+   {
+    "bg": "#1e3d67",
+    "ink": "#e5e9f0"
+   }
+  ],
+  "note": "Ink-blue page, a lighter blue-black for cards, pale cloud ink for text, amber for the button and links, and the mid-blue band for one hero strip. Do not use amber on the blue band as text, use the pale ink.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 15.39,
+   "muted_bg": 5.82,
+   "ink_surface": 13.83,
+   "accentInk_accent": 8.07,
+   "accent_bg": 8.07,
+   "fields": [
+    8.99
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "midnight-indigo",
+  "name": "Midnight indigo",
+  "tags": [
+   "inky",
+   "soft"
+  ],
+  "directions": [
+   "designed-dark",
+   "one-loud-accent"
+  ],
+  "trades": [
+   "ai",
+   "game",
+   "studio",
+   "saas"
+  ],
+  "bg": "#0d0b19",
+  "surface": "#1b1633",
+  "ink": "#e7e5f0",
+  "muted": "#8e89a9",
+  "accent": "#a48bf6",
+  "accentInk": "#0d0b19",
+  "fields": [],
+  "note": "Indigo-black page, a lighter indigo for cards, pale lavender-white ink for text, periwinkle for the button and links. Do not add glow shadows, depth comes from the card step.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 15.63,
+   "muted_bg": 5.84,
+   "ink_surface": 13.95,
+   "accentInk_accent": 7.05,
+   "accent_bg": 7.05,
+   "fields": []
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "plum-sprout",
+  "name": "Plum and sprout",
+  "tags": [
+   "inky",
+   "soft"
+  ],
+  "directions": [
+   "designed-dark"
+  ],
+  "trades": [
+   "ai",
+   "wedding",
+   "studio",
+   "hotel"
+  ],
+  "bg": "#1c141f",
+  "surface": "#291d2d",
+  "ink": "#ede5f0",
+  "muted": "#a38bab",
+  "accent": "#39c56c",
+  "accentInk": "#1c141f",
+  "fields": [
+   {
+    "bg": "#402848",
+    "ink": "#ede5f0"
+   }
+  ],
+  "note": "Plum-black page, a lighter plum for cards, pale orchid-white ink for text, sprout green for the button and links, and the deep plum band for a section break. Do not use the green on the plum band as text, use the pale ink.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 14.6,
+   "muted_bg": 5.85,
+   "ink_surface": 13.05,
+   "accentInk_accent": 8.02,
+   "accent_bg": 8.02,
+   "fields": [
+    10.57
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "mulberry-night",
+  "name": "Mulberry night",
+  "tags": [
+   "inky",
+   "bold"
+  ],
+  "directions": [
+   "rose-plum"
+  ],
+  "trades": [
+   "retail",
+   "game",
+   "consumer-product",
+   "agency"
+  ],
+  "bg": "#1e101a",
+  "surface": "#2d1827",
+  "ink": "#f0e5ed",
+  "muted": "#a8879e",
+  "accent": "#f17ece",
+  "accentInk": "#1e101a",
+  "fields": [
+   {
+    "bg": "#7a1f59",
+    "ink": "#f0e5ed"
+   }
+  ],
+  "note": "Mulberry-black page, a lighter berry for cards, pale pink-white ink for text, hot pink for the button and links, and the berry band for one loud strip. Do not place hot pink text on the berry band, use the pale ink.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 14.98,
+   "muted_bg": 5.79,
+   "ink_surface": 13.48,
+   "accentInk_accent": 7.53,
+   "accent_bg": 7.53,
+   "fields": [
+    7.9
+   ]
+  },
+  "accentUse": "text"
+ },
+ {
+  "id": "garnet-dusk",
+  "name": "Garnet dusk",
+  "tags": [
+   "inky",
+   "warm"
+  ],
+  "directions": [
+   "rose-plum",
+   "designed-dark"
+  ],
+  "trades": [
+   "restaurant",
+   "wedding",
+   "hotel",
+   "law"
+  ],
+  "bg": "#1c1114",
+  "surface": "#2b1a1e",
+  "ink": "#f0e5e8",
+  "muted": "#a98890",
+  "accent": "#ed7e97",
+  "accentInk": "#1c1114",
+  "fields": [],
+  "note": "Wine-black page, a lighter garnet-brown for cards, pale rose-cream ink for text, rose for the button and links. Do not use pure red, the rose keeps the page refined.",
+  "mode": "dark",
+  "contrast": {
+   "ink_bg": 14.99,
+   "muted_bg": 5.8,
+   "ink_surface": 13.46,
+   "accentInk_accent": 7.05,
+   "accent_bg": 7.05,
+   "fields": []
+  },
+  "accentUse": "text"
+ }
+]
