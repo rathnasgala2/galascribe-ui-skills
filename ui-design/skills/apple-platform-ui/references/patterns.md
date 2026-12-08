@@ -217,7 +217,7 @@ Add a keyboard path: "Move to..." menu, since HTML drag is mouse and touch only.
 4. Standard places: Edit menu on Mac, Command-Z and Shift-Command-Z, three-finger swipe and shake on iOS. Do not redefine those gestures. Add buttons only when necessary, in a toolbar, with the standard symbols (`arrow.uturn.backward`, `arrow.uturn.forward`).
 5. Prefer undo over confirmation dialogs for routine deletes.
 
-SwiftUI: `@Environment(\.undoManager)` with `undoManager?.setActionName("Delete Item")`.
+SwiftUI: `@Environment(\EnvironmentValues.undoManager)` with `undoManager?.setActionName("Delete Item")`.
 Web: keep a history stack, show a toast "Item deleted. Undo" for several seconds, keep it reachable by keyboard and screen reader, and also support Ctrl or Command-Z.
 
 ## 13. File management and saving

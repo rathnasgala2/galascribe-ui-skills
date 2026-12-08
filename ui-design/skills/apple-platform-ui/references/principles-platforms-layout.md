@@ -127,8 +127,8 @@ Rules (all from the layout page):
 SwiftUI:
 ```swift
 struct Home: View {
-    @Environment(\.horizontalSizeClass) private var hSize
-    @Environment(\.dynamicTypeSize) private var typeSize
+    @Environment(\EnvironmentValues.horizontalSizeClass) private var hSize
+    @Environment(\EnvironmentValues.dynamicTypeSize) private var typeSize
 
     var body: some View {
         if hSize == .compact || typeSize.isAccessibilitySize {

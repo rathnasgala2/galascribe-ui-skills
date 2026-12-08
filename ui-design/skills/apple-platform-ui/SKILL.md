@@ -91,7 +91,7 @@ Web: `min-block-size: 44px; min-inline-size: 44px`. visionOS centres at least 60
 
 - Apple gives no single margin number for iOS. Do not hard-code one. Use system layout guides and List or Form, which set the margins. Web gutter: 16px is a workable default, not an Apple value.
 - Safe area: controls and text stay inside; backgrounds and media extend under bars, the Dynamic Island, rounded corners and the home indicator. SwiftUI: extend a background with `.ignoresSafeArea()` on the background only. Pin bottom bars with `.safeAreaInset(edge: .bottom)`.
-- Size class: `@Environment(\.horizontalSizeClass)`; compact or regular. `ViewThatFits` picks the first child that fits. Scale art to fill, never change its aspect ratio.
+- Size class: `@Environment(\EnvironmentValues.horizontalSizeClass)`; compact or regular. `ViewThatFits` picks the first child that fits. Scale art to fill, never change its aspect ratio.
 - Group with space first, lines last. Destructive action in its own group, last.
 - Mac: nothing critical at the window bottom edge or behind the camera housing.
 - Web breakpoint 700px compact or regular is a workable default. Use `@media (pointer: coarse)` for touch sizes, `(hover: hover)` for hover effects. Logical properties (`inline`, `block`) for right-to-left.

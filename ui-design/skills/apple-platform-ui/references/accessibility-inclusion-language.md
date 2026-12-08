@@ -113,7 +113,7 @@ AccessibilityNotification.Announcement("3 items added").post()
 SwiftUI environment values: `\.accessibilityReduceMotion`, `\.accessibilityReduceTransparency`, `\.colorSchemeContrast`, `\.accessibilityDifferentiateWithoutColor`, `\.dynamicTypeSize`, `\.legibilityWeight`.
 
 ```swift
-@Environment(\.accessibilityReduceMotion) private var reduceMotion
+@Environment(\EnvironmentValues.accessibilityReduceMotion) private var reduceMotion
 withAnimation(reduceMotion ? .easeInOut(duration: 0.15) : .spring(duration: 0.4, bounce: 0.2)) { open.toggle() }
 ```
 
