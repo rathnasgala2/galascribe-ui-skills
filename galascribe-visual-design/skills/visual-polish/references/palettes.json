@@ -60,7 +60,7 @@
    "  --focus: #c73f16;",
    "  --field-1-bg: #1b2432;  --field-1-ink: #f8fafc;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -124,7 +124,7 @@
    "  --focus: #4e3bc6;",
    "  --field-1-bg: #e5e2f3;  --field-1-ink: #382f1d;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -188,7 +188,7 @@
    "  --focus: #92572a;",
    "  --field-1-bg: #e8d9cf;  --field-1-ink: #302719;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -244,7 +244,7 @@
    "  --link: #0b6a8c;",
    "  --focus: #0b6a8c;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -315,7 +315,7 @@
    "  --field-1-bg: #11349c;  --field-1-ink: #f9fafd;",
    "  --field-2-bg: #f47183;  --field-2-ink: #28324e;",
    "}",
-   "/* --link: accent mixed 25% toward ink to reach 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent mixed 25% toward ink to reach 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -379,7 +379,7 @@
    "  --focus: #1b7350;",
    "  --field-1-bg: #d9e8e0;  --field-1-ink: #182f23;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -443,7 +443,7 @@
    "  --focus: #b72b68;",
    "  --field-1-bg: #f2d9df;  --field-1-ink: #3b1e23;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -512,7 +512,7 @@
    "  --field-1-bg: #ebdef7;  --field-1-ink: #3b284e;",
    "  --field-2-bg: #f7f4c9;  --field-2-ink: #3b284e;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -577,7 +577,7 @@
    "  --focus: #1667af;",
    "  --field-1-bg: #182a39;  --field-1-ink: #f5f9fc;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -641,7 +641,7 @@
    "  --focus: #426f23;",
    "  --field-1-bg: #cae4b4;  --field-1-ink: #2d2517;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -704,7 +704,7 @@
    "  --focus: #07777f;",
    "  --field-1-bg: #1a7393;  --field-1-ink: #f8eee4;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -759,7 +759,7 @@
    "  --link: #aa1e23;",
    "  --focus: #aa1e23;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -824,7 +824,7 @@
    "  --focus: #236f28;",
    "  --field-1-bg: #deede1;  --field-1-ink: #1e3a1e;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -894,7 +894,7 @@
    "  --field-1-bg: #daf1e6;  --field-1-ink: #1d3930;",
    "  --field-2-bg: #fae1e7;  --field-2-ink: #1d3930;",
    "}",
-   "/* --link: accent mixed 20% toward ink to reach 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent mixed 20% toward ink to reach 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -958,7 +958,7 @@
    "  --focus: #17642f;",
    "  --field-1-bg: #dac8a9;  --field-1-ink: #2d3119;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1014,7 +1014,7 @@
    "  --link: #44831c;",
    "  --focus: #4b9d1c;",
    "}",
-   "/* --link: accent mixed 25% toward ink to reach 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent mixed 25% toward ink to reach 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1078,7 +1078,7 @@
    "  --focus: #0f42ba;",
    "  --field-1-bg: #20326f;  --field-1-ink: #dee5eb;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1133,7 +1133,7 @@
    "  --link: #832677;",
    "  --focus: #832677;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1202,7 +1202,7 @@
    "  --field-1-bg: #fad82e;  --field-1-ink: #4c2739;",
    "  --field-2-bg: #1540c1;  --field-2-ink: #fdf9fb;",
    "}",
-   "/* --link: accent mixed 20% toward ink to reach 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent mixed 20% toward ink to reach 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1265,7 +1265,7 @@
    "  --focus: #597a06;",
    "  --field-1-bg: #e8ebd6;  --field-1-ink: #30341b;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1329,7 +1329,7 @@
    "  --focus: #2c721b;",
    "  --field-1-bg: #daead7;  --field-1-ink: #1c2e18;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1394,7 +1394,7 @@
    "  --focus: #1f5cad;",
    "  --field-1-bg: #192b43;  --field-1-ink: #f9f4ee;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1463,7 +1463,7 @@
    "  --field-1-bg: #dbe6fa;  --field-1-ink: #242d47;",
    "  --field-2-bg: #f9e2e7;  --field-2-ink: #242d47;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1527,7 +1527,7 @@
    "  --focus: #702fbb;",
    "  --field-1-bg: #333028;  --field-1-ink: #e9e7e2;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1582,7 +1582,7 @@
    "  --link: #995c0c;",
    "  --focus: #995c0c;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1647,7 +1647,7 @@
    "  --focus: #944291;",
    "  --field-1-bg: #e6dbe6;  --field-1-ink: #432343;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1710,7 +1710,7 @@
    "  --focus: #f17455;",
    "  --field-1-bg: #6a281b;  --field-1-ink: #f0e7e5;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1766,7 +1766,7 @@
    "  --link: #ef8e7a;",
    "  --focus: #ef8e7a;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1828,7 +1828,7 @@
    "  --focus: #f29e0d;",
    "  --field-1-bg: #423524;  --field-1-ink: #f0ede5;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1883,7 +1883,7 @@
    "  --link: #adb12c;",
    "  --focus: #adb12c;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -1939,7 +1939,7 @@
    "  --link: #ca9af4;",
    "  --focus: #ca9af4;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2003,7 +2003,7 @@
    "  --focus: #c6b073;",
    "  --field-1-bg: #774422;  --field-1-ink: #e5f0ec;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2067,7 +2067,7 @@
    "  --focus: #de8754;",
    "  --field-1-bg: #1c3b2b;  --field-1-ink: #e5f0ea;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2131,7 +2131,7 @@
    "  --focus: #eaa00c;",
    "  --field-1-bg: #174045;  --field-1-ink: #e5eff0;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2187,7 +2187,7 @@
    "  --link: #19bddd;",
    "  --focus: #19bddd;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2251,7 +2251,7 @@
    "  --focus: #dd9f0e;",
    "  --field-1-bg: #1e3d67;  --field-1-ink: #e5e9f0;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2307,7 +2307,7 @@
    "  --link: #a48bf6;",
    "  --focus: #a48bf6;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2370,7 +2370,7 @@
    "  --focus: #39c56c;",
    "  --field-1-bg: #402848;  --field-1-ink: #ede5f0;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2433,7 +2433,7 @@
    "  --focus: #f17ece;",
    "  --field-1-bg: #7a1f59;  --field-1-ink: #f0e5ed;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  },
  {
@@ -2489,7 +2489,7 @@
    "  --link: #ed7e97;",
    "  --focus: #ed7e97;",
    "}",
-   "/* --link: accent passes 4.5:1 on bg. --text-tertiary equals muted: this palette has one muted grey. */"
+   "/* --link: accent passes 4.5:1 on bg. text-tertiary equals muted: this palette has one muted grey. */"
   ]
  }
 ]

@@ -186,7 +186,7 @@ def css_lines(p):
     for i, f in enumerate(p["fields"], 1):
         out.append(f"  --field-{i}-bg: {f['bg']};  --field-{i}-ink: {f['ink']};")
     out.append("}")
-    out.append(f"/* --link: {why}. --text-tertiary equals muted: this palette has one muted grey. */")
+    out.append(f"/* --link: {why}. text-tertiary equals muted: this palette has one muted grey. */")
     return out
 
 

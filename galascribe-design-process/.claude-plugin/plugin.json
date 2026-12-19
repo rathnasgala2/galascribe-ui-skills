@@ -1,17 +1,17 @@
 {
   "name": "galascribe-design-process",
-  "version": "0.6.2",
-  "description": "Two skills for before and after the build: turn a feature request into a testable bet before any UI is made, and review a working demo bluntly with a clear verdict.",
+  "version": "0.7.0",
+  "description": "One skill that reviews a working product, screen or flow bluntly and ends in one verdict: ship, fix named things, or start over.",
   "author": {
     "name": "Galascribe"
   },
   "license": "MIT",
   "keywords": [
     "ux",
-    "product",
     "design-review",
-    "hypothesis",
-    "mvp"
+    "critique",
+    "product",
+    "demo"
   ],
   "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
   "repository": "https://github.com/rathnasgala2/galascribe-ui-skills",

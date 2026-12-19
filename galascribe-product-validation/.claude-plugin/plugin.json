@@ -1,0 +1,20 @@
+{
+  "name": "galascribe-product-validation",
+  "version": "0.7.0",
+  "description": "One skill that turns a feature request into a testable bet, with the cheapest experiment that could disprove it, before any UI is made.",
+  "author": {
+    "name": "Galascribe"
+  },
+  "license": "MIT",
+  "keywords": [
+    "product",
+    "hypothesis",
+    "mvp",
+    "experiments",
+    "lean"
+  ],
+  "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "privacyPolicyUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/blob/main/galascribe-product-validation/README.md#privacy",
+  "supportUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/issues"
+}

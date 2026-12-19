@@ -104,7 +104,7 @@ Lifecycle:
 | Stage | Result | Note |
 |---|---|---|
 | Discovery | Pass | The invite message is clear |
-| Getting it | Pass | Install is quick |
+| Getting it | Pass | Setup is quick |
 | First run | Fail | Four setup screens, notification prompt without reason |
 | First value | Fail | 1:23 to the first bill |
 | First message | Partial | Welcome email has no action |

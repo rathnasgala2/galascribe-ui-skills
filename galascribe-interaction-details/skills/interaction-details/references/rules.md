@@ -222,7 +222,7 @@ Copy is part of the rules because it carries them. Keep it minimal.
 - Label over instruction: a clear label ("Card number") replaces "Please enter your card number below".
 - Truncation: truncate in the middle for file names and identifiers (`report-q3...final.pdf`), at the end for prose. Show the full text on focus or long press.
 - Placement: put text where the eyes already are, beside the field, not in a footer.
-- Placeholders: use them for a format example only (`name@example.com`), never as the only label, and never for instructions that must stay visible.
+- Placeholders: use them for a format example only (a sample email format), never as the only label, and never for instructions that must stay visible.
 - Relative time: "3 minutes ago" for recent, a date after a day or two, and the exact time on hover or focus.
 - Negatives: write positive wording. "Notifications on" beats "Do not disable notifications".
 

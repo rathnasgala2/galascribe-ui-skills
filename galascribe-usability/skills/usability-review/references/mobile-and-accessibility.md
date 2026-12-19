@@ -109,7 +109,7 @@ Before/after:
 ## 6. Deep links and the full site
 
 - A shared link opens one page. That page must work on its own, with navigation back to the site, including on mobile.
-- Do not redirect deep links to the home page or an app install page.
+- Do not redirect deep links to the home page or an app store page.
 - If an app exists, offer it with a small banner that is easy to dismiss and never blocks content.
 - Provide a way to the full desktop site only if the mobile site lacks content; better, remove the gap.
 - URLs should be stable and readable; keep the same content address on all devices.
@@ -205,7 +205,7 @@ After:
 ```html
 <label for="email">Email</label>
 <input id="email" type="email" autocomplete="email" aria-describedby="email-err" aria-invalid="true">
-<p id="email-err" class="error">Enter an email like name@example.com.</p>
+<p id="email-err" class="error">Enter an email with an @ and a domain.</p>
 ```
 
 ### Focus

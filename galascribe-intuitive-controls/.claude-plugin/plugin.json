@@ -1,0 +1,20 @@
+{
+  "name": "galascribe-intuitive-controls",
+  "version": "0.7.0",
+  "description": "One skill that makes a coding agent build forms, settings, confirmations and error messages so people can tell what to do, see what happened, and recover from mistakes.",
+  "author": {
+    "name": "Galascribe"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ux",
+    "forms",
+    "errors",
+    "usability",
+    "controls"
+  ],
+  "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "privacyPolicyUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/blob/main/galascribe-intuitive-controls/README.md#privacy",
+  "supportUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/issues"
+}

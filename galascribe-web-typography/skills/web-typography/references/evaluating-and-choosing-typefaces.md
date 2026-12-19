@@ -166,7 +166,7 @@ File weight:
 ## 11. Workhorse faces
 
 A workhorse is a face that works on many jobs without drawing attention. For body and UI default to one of these characteristics and choose a face that fits.
-- A system UI stack (San Francisco, Segoe UI, Roboto and so on) needs no download, matches the platform and is a strong default for tools and dashboards. Use `font-family: system-ui, ...`.
+- A system UI stack (San Francisco, Segoe UI, Roboto and so on) needs no font files, matches the platform and is a strong default for tools and dashboards. Use `font-family: system-ui, ...`.
 - A humanist sans with a wide weight range and tabular numerals for products.
 - A sturdy transitional or old-style text serif with a real italic for long reading.
 - A neutral grotesque for interfaces where the type should step back.

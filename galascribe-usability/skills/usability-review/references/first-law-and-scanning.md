@@ -293,7 +293,7 @@ After:
 <a class="card" href="/plans">
   <h3>Plans</h3>
   <p>Compare monthly and yearly prices.</p>
-  <span class="card-cue">View plans &rarr;</span>
+  <span class="card-cue">View plans →</span>
 </a>
 ```
 

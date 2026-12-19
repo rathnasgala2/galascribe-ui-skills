@@ -121,7 +121,7 @@ Rules:
 - When choices are needed, offer a small number. A workable default: three or fewer visible choices at one decision point, five at most, and one marked as recommended.
 - Put the recommended choice first and pre-selected.
 - A choice with no clear difference in the labels is not a choice. Merge or rename.
-- Preferences that nobody changes after install are defaults in disguise. Remove the control.
+- Preferences that nobody changes after first set-up are defaults in disguise. Remove the control.
 - Ask "who would pick the other one, and when?" If nobody can answer, remove it.
 
 Settings audit:

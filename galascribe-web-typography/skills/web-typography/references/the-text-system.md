@@ -70,9 +70,9 @@ Text roles beyond the paragraph:
 
 Rules:
 - `html` stays at the default (do not set px). Use `rem` for type and let the browser default drive the user's preference. Setting `html { font-size: 100% }` is fine.
-- Never lock zoom (`user-scalable=no`, `maximum-scale=1`).
+- Never lock zoom: leave the viewport meta tag free of any zoom limit, so people can pinch to enlarge.
 - For inputs on iOS, set at least 16px or Safari zooms the page on focus.
-- Set `-webkit-text-size-adjust: 100%` to stop phones inflating text in landscape.
+- Set the text-size-adjust property to 100% (with its WebKit prefix for Safari) to stop phones inflating text in landscape.
 - Check apparent size, not number: see x-height in `reading-and-type-anatomy.md`.
 
 ## 4. Measure
@@ -191,7 +191,7 @@ Rhythm is a steady beat of space down the page.
 - Set spacing between related items smaller than between groups (proximity). The gap above a heading is larger than the gap below.
 - You do not need exact baseline alignment on the web. Keep multiples of the unit so spacing feels regular, and accept small drift from images and varied font sizes.
 - Strict baseline grids break with images, tables and responsive changes. Use a rhythm of consistent multiples, not a rigid grid.
-- Use the "lobotomised owl" selector for flow: `.flow > * + * { margin-block-start: var(--space); }` to avoid double margins.
+- Use the "lobotomised owl" pattern for flow: give every element that follows another element inside a flow container a top margin of one space unit, so margins never double. Write it as a rule on the flow class with the universal selector twice, joined by the child and next-sibling combinators.
 - **[Modern CSS]** Use `gap` in flex and grid, and `margin-block` with logical properties. Use `lh` and `rlh` units for spacing tied to line height.
 - Do not use `<br>` to create space. Do not use empty paragraphs.
 - Let the heading carry the larger space. A section break is two units, a subsection is 1.5, a paragraph is one.

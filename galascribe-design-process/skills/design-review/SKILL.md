@@ -105,9 +105,9 @@ Each rule has the rule, the reason, and how to apply it. Detail lives in the ref
 - Apply: Score the ten checks in references/feel-and-taste.md, then the eight dimensions in references/scoring-and-verdict.md. Write one observation for each score.
 
 ### 13. The experience is end to end
-- Rule: Review the whole life of the product: discovery, install or sign-up, first run, first value, daily use, failure, upgrade, support, leaving.
+- Rule: Review the whole life of the product: discovery, set-up or sign-up, first run, first value, daily use, failure, upgrade, support, leaving.
 - Reason: Users judge the whole, and the seams between parts are where products break.
-- Apply: Walk every stage in references/end-to-end.md. Include the packaging equivalents: the install, the sign-up screen, the first email, the receipt, the cancel path.
+- Apply: Walk every stage in references/end-to-end.md. Include the packaging equivalents: the set-up step, the sign-up screen, the first email, the receipt, the cancel path.
 
 ### 14. Care about the unseen parts
 - Rule: Error text, empty states, the 404, emails, the print view, the loading skeleton and the settings page get the same standard as the front.

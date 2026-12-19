@@ -108,7 +108,7 @@ Task: When I see a code snippet, I want to put it on my clipboard, so that I can
 
 ```html
 <div class="snippet">
-  <pre><code id="code">npm install example-package</code></pre>
+  <pre><code id="code">build-tool add example-package</code></pre>
   <button type="button" id="copy">Copy</button>
   <span id="cstatus" role="status" class="sr-only"></span>
 </div>

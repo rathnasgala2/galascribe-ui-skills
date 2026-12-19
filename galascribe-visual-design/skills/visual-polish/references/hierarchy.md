@@ -219,7 +219,7 @@ Rank:
 <section class="card">
   <h3 class="plan">Team</h3>
   <p class="price"><strong>$49</strong> <span>per month</span></p>
-  <p class="meta">12 seats &middot; Renews 4 Feb</p>
+  <p class="meta">12 seats · Renews 4 Feb</p>
   <div class="actions">
     <button class="btn btn-secondary">Change plan</button>
     <button class="btn btn-tertiary danger">Cancel subscription</button>

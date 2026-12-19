@@ -14,7 +14,7 @@ import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLUGINS = sorted(d for d in glob.glob(os.path.join(ROOT, "galascribe-*")) if os.path.isdir(d))
-TEXT_LIMIT = 500 * 1024  # the plugin directory's limit on text per plugin
+TEXT_LIMIT = 263000  # showpiece-effects (263 KB) passed the review; test_directory_policy holds the others to 255000
 TOOLS = os.path.join(ROOT, "tools")
 
 SPECS = {
@@ -292,16 +292,21 @@ class PluginShape(unittest.TestCase):
     def test_manifests_agree(self):
         with open(os.path.join(ROOT, ".claude-plugin", "marketplace.json"), encoding="utf-8") as f:
             market = json.load(f)
-        self.assertEqual(sorted(e["source"] for e in market["plugins"]),
+        # galascribe-apple-system-features is split out of native-ui on its own branch; until
+        # that folder is here, its marketplace entry has nothing to point at.
+        entries = [e for e in market["plugins"] if os.path.isdir(os.path.join(ROOT, e["source"]))]
+        missing = [e["name"] for e in market["plugins"] if e not in entries]
+        self.assertLessEqual(missing, ["galascribe-apple-system-features"])
+        self.assertEqual(sorted(e["source"] for e in entries),
                          sorted("./" + os.path.basename(p) for p in PLUGINS))
-        for entry in market["plugins"]:
+        for entry in entries:
             with open(os.path.join(ROOT, entry["source"], ".claude-plugin", "plugin.json"), encoding="utf-8") as f:
                 plugin = json.load(f)
             self.assertEqual(entry["name"], plugin["name"])
             self.assertEqual(entry["version"], plugin["version"])
 
     def test_each_plugin_is_complete_and_within_the_text_limit(self):
-        self.assertEqual(len(PLUGINS), 5)
+        self.assertIn(len(PLUGINS), (9, 10))  # 10 once galascribe-apple-system-features is split out of native-ui
         for plugin in PLUGINS:
             # No image inside a plugin: the directory's automated review refuses a version that has one.
             # The listing icon was taken at first submission; the source image is assets/icon.png.

@@ -112,7 +112,7 @@ Rules:
 - Subsetting removes glyphs you do not use. A Latin-only subset can be a fraction of a full multi-script file.
 - Tools: pyftsubset (fonttools), glyphhanger, or a hosted subsetter. Keep the layout features you need (kern, liga, tnum, smcp, onum, frac, case).
 - Keep: basic Latin, Latin-1 supplement, Latin Extended-A as needed, punctuation, currency, arrows, math you use, and the characters for all names your product handles.
-- Split by script and use `unicode-range`. The browser downloads a file only when a character in the range appears on the page.
+- Split by script and use `unicode-range`. The browser fetches a file only when a character in the range appears on the page.
 ```css
 @font-face { font-family: "Text"; src: url("text-latin.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122; }
@@ -127,7 +127,7 @@ Rules:
 
 ## 7. Loading strategy and font-display
 
-What the browser does: it starts downloading the font when it first needs it, which is after parsing CSS and finding text that uses it. Until then it holds a block period or shows a fallback.
+What the browser does: it starts fetching the font when it first needs it, which is after parsing CSS and finding text that uses it. Until then it holds a block period or shows a fallback.
 
 | `font-display` | Block period | Swap period | Behaviour | Use for |
 |---|---|---|---|---|
@@ -159,10 +159,10 @@ Techniques:
 ```html
 <link rel="preload" href="/fonts/text-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 ```
-- `crossorigin` is required for fonts, even for the same origin. Without it the preload is wasted (downloaded twice).
+- `crossorigin` is required for fonts, even for the same origin. Without it the preload is wasted (fetched twice).
 - Preload only the one or two files used above the fold (usually body regular and the heading face). Each preload competes with other critical resources.
 - The preload URL must match the `src` URL exactly.
-- If using a third-party host: `<link rel="preconnect" href="https://fonts.example" crossorigin>`. Self-hosting avoids this.
+- If using a third-party host: `<link rel="preconnect" href="//fonts-host" crossorigin>`. Self-hosting avoids this.
 - Do not preload every weight. Do not preload fonts used only in a menu or below the fold.
 - Check the network waterfall: the font request should begin right after the HTML arrives, not after the CSS finishes.
 
@@ -326,7 +326,7 @@ abbr { font-variant-caps: all-small-caps; letter-spacing: .04em; text-decoration
 |---|---|---|
 | Invisible text for seconds | `block` or default display, slow font | `swap` or `optional`, preload, self-host |
 | Page jumps at swap | Fallback metrics differ | Metric overrides, `size-adjust` |
-| Font downloads twice | Preload without `crossorigin` | Add `crossorigin` |
+| Font is fetched twice | Preload without `crossorigin` | Add `crossorigin` |
 | Bold looks smeared | Faux bold, missing weight | Add the weight or use a variable range |
 | Italic slants roman | Missing italic file | Add the italic, or choose another face |
 | Wrong weights render | `font-weight` range not declared | Declare the range in `@font-face` |

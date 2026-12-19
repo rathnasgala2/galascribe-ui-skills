@@ -124,7 +124,7 @@ Test (cover test): hide all text labels. Can a person still guess which control 
 ## 7. Labels as signifiers
 
 - Action buttons: verb plus object, in sentence case: "Add member", "Send invoice", "Save draft".
-- Name the result, not the mechanism: "Download report", not "Export".
+- Name the result, not the mechanism: "Save report", not "Export".
 - Match the label to the confirmation title and the success message: same verb throughout. A button "Remove", a dialog "Delete project?" and a toast "Archived" describe three different actions to the reader.
 - Pairs must be exact opposites: "Turn on" and "Turn off", "Show" and "Hide", not "Enable" and "Stop".
 - A toggle label states the setting; the state is shown separately ("Email alerts" with "On"). A button whose label is the state ("On") is ambiguous: is it on, or does it turn on?

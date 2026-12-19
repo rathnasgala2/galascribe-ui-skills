@@ -190,7 +190,7 @@ If you are the only reviewer and you have seen the product before: say so, and s
 | Library | Read only the first example, then use it | A small real program that works |
 | Email or message flow | Receive the first message cold | The reader knows what to do and does it |
 | Voice or chat product | First turn | A useful answer with no setup |
-| Installer or package | Run the install line | The tool runs and says what to do next |
+| Setup file or package | Run the setup step | The tool runs and says what to do next |
 
 Same four questions. Replace "screen" with "output", "message" or "page of docs".
 
@@ -201,7 +201,7 @@ For error output: read the first error as a stranger. Does it say what happened,
 You are no longer a stranger, so change something:
 - Use a new account and new content.
 - Use a different device.
-- Have a fresh reviewer or fresh agent do the pass, or do the proxy test above.
+- Have a fresh reviewer do the pass, or do the proxy test above.
 - Time yourself again. Compare the time to first result with the last round.
 - Check that the fixes from the last round improved the answers, not only the screens they touched.
 - Look for regressions: things that passed before and fail now.

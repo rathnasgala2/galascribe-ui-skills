@@ -328,7 +328,7 @@ if (confirm('Are you sure?')) await api.delete(id);
 
 // After
 await api.softDelete(id);            // sets deleted_at, hides the row
-toast(`Deleted "${name}".`, { action: 'Undo', timeout: 10000, onAction: () => api.restore(id) });
+toast('Deleted "' + name + '".', { action: 'Undo', timeout: 10000, onAction: () => api.restore(id) });
 ```
 
 Generic confirm to specific confirm.
@@ -337,12 +337,12 @@ After: title "Delete 12 pages from 'Acme site'?", body "They move to Trash for 3
 
 Error message.
 Before: banner "Error: validation failed", form cleared.
-After: summary "2 problems to fix" with links, inline "Enter an email address like `ana@acme.com`" under the email field, values kept, focus on the first field.
+After: summary "2 problems to fix" with links, inline "Enter an email address with an @ and a domain" under the email field, values kept, focus on the first field.
 
 Sensibility check.
 ```js
 if (qty > 10 * median(lastQuantities)) {
-  askInline(`Quantity ${qty} is far above your usual ${median(lastQuantities)}. Is that right?`,
+  askInline('Quantity ' + qty + ' is far above your usual ' + median(lastQuantities) + '. Is that right?',
             ['Yes, order ' + qty, 'Change quantity']);
 }
 ```

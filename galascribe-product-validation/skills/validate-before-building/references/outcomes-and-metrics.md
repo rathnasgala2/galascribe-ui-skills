@@ -96,7 +96,7 @@ Rules:
 - Count unique people, not events, unless the outcome is about frequency.
 - Segment by the group named in the outcome. A total can hide a gain in one group and a loss in another.
 
-Vanity metrics to avoid as outcomes: page views, total sign-ups with no activation, downloads, time on page (ambiguous), total registered users, social likes.
+Vanity metrics to avoid as outcomes: page views, total sign-ups with no activation, file fetch counts, time on page (ambiguous), total registered users, social likes.
 
 ## 6. Outcome-to-impact mapping
 

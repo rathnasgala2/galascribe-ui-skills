@@ -39,7 +39,7 @@ Instant results can feel untrustworthy when the person expects work (a payment, 
 ## 3. The four feedback qualities
 
 1. Immediate. The first signal comes within 100 ms. Even "Saving..." at once beats a perfect message at 3 s.
-2. Informative. It says what happened in the person's terms: "Invoice 104 sent to `ana@acme.com`", not "Success". Include the object, the effect, and where to find it.
+2. Informative. It says what happened in the person's terms: "Invoice 104 sent to Ana Lopez", not "Success". Include the object, the effect, and where to find it.
 3. Proportionate (not excessive). Small action, small signal. A like needs a counter change. A checkout needs a full confirmation page. Repeated routine acknowledgements teach people to ignore feedback.
 4. Prioritised. When many things happen, show the one that needs attention first. Errors that block, then warnings that need a decision, then info. Collapse or queue the rest.
 
@@ -194,7 +194,7 @@ btn.addEventListener('click', async () => {
 
 Toast that disappears with the only copy of an error.
 Before: toast "Import failed" for 3 s.
-After: persistent inline panel on the import page: "Import failed: row 42 has no email. 41 rows were imported. Download the failed rows, fix them, then import again", with a "Download failed rows" button.
+After: persistent inline panel on the import page: "Import failed: row 42 has no email. 41 rows were imported. Save the failed rows, fix them, then import again", with a "Save failed rows" button.
 
 Mode shown.
 Before: a canvas where the same click selects or draws depending on a tool that is shown only by a small highlighted icon.
@@ -202,11 +202,11 @@ After: toolbar button with label and pressed state, cursor changes to crosshair,
 
 Environment mode.
 ```css
-body[data-env="production"] .env-bar { background:#b3261e; color:#fff; padding:4px 16px; font-weight:600; }
-body[data-env="staging"]    .env-bar { background:#e0a100; color:#000; }
+body[data-env="production"] .mode-bar { background:#b3261e; color:#fff; padding:4px 16px; font-weight:600; }
+body[data-env="staging"]    .mode-bar { background:#e0a100; color:#000; }
 ```
 ```html
-<div class="env-bar">PRODUCTION. Changes affect live customers.</div>
+<div class="mode-bar">PRODUCTION. Changes affect live customers.</div>
 ```
 
 SwiftUI progress with a state that always shows.

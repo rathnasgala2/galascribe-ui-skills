@@ -1,0 +1,20 @@
+{
+  "name": "galascribe-web-typography",
+  "version": "0.7.0",
+  "description": "One skill that makes a coding agent choose and pair typefaces, set scale, measure and rhythm, and load web fonts well, above all for pages meant for reading.",
+  "author": {
+    "name": "Galascribe"
+  },
+  "license": "MIT",
+  "keywords": [
+    "typography",
+    "fonts",
+    "css",
+    "readability",
+    "design"
+  ],
+  "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "privacyPolicyUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/blob/main/galascribe-web-typography/README.md#privacy",
+  "supportUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/issues"
+}

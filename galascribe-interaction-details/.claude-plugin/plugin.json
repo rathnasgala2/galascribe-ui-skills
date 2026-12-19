@@ -1,0 +1,20 @@
+{
+  "name": "galascribe-interaction-details",
+  "version": "0.7.0",
+  "description": "One skill that makes a coding agent specify one small interaction fully before coding it: trigger, rules, feedback, loops and modes.",
+  "author": {
+    "name": "Galascribe"
+  },
+  "license": "MIT",
+  "keywords": [
+    "interaction",
+    "microinteraction",
+    "ux",
+    "spec",
+    "feedback"
+  ],
+  "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "privacyPolicyUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/blob/main/galascribe-interaction-details/README.md#privacy",
+  "supportUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/issues"
+}

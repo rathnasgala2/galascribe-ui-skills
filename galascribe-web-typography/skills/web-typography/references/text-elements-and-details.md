@@ -28,7 +28,7 @@ Contents
   - No repeated pattern that makes a shape (a bay or a bulge).
   - The last line should be at least a third of the measure.
 - **[Modern CSS]** `text-wrap: pretty` asks the browser to avoid short last lines and bad rag in paragraphs. `text-wrap: balance` evens line lengths in short blocks (headings, captions, quotes, up to about six lines). Neither replaces judgement. Check results visually.
-- For control: `<wbr>` for allowed break points in long strings; `&nbsp;` or `white-space: nowrap` to keep pairs together; `overflow-wrap: anywhere` for URLs; `word-break: break-word` as a last resort.
+- For control: `<wbr>` for allowed break points in long strings; a non-breaking space (U+00A0) or `white-space: nowrap` to keep pairs together; `overflow-wrap: anywhere` for URLs; `word-break: break-word` as a last resort.
 - Do not hand-insert `<br>` into paragraphs to fix rag. It breaks at other widths.
 - Rag changes with the measure. Check at three widths.
 - Match alignment to the grid. A left edge shared by headings, paragraphs and lists reads as order.
@@ -42,7 +42,7 @@ Rules:
 - Hyphenation helps only in narrow columns, justified text, and German or other long-word languages.
 - To use hyphenation: set `lang` on `<html>` (and on any element in another language), then `hyphens: auto;`. Without `lang` it does nothing.
 - Fine-tune: `hyphenate-limit-chars: 6 3 3` (word at least 6 characters, at least 3 before and after the break) is a workable default. **[Modern CSS]** Support varies. `hyphenate-limit-lines` and `hyphenate-limit-last` are not widely supported, so do not rely on them.
-- Add soft hyphens (`&shy;`) in known long words in narrow contexts such as headings, table cells, and buttons.
+- Add soft hyphens (U+00AD) in known long words in narrow contexts such as headings, table cells, and buttons.
 - Never hyphenate headings, links to be copied, product names, code or numbers.
 - Justification: use `text-align: justify` only with all of: hyphens on, a measure of 55 characters or more, a body size 16px or more, and a visual check at each breakpoint. Turn off justification on narrow screens: `@media (max-width: 40rem) { p { text-align: start; hyphens: auto; } }`.
 - **[Modern CSS]** `text-justify: inter-word` is a hint, not a fix.
@@ -68,7 +68,7 @@ Before and after:
 - A first-line style (small caps on the first words) can mark a section start. `p::first-line { font-variant-caps: small-caps; }` is optional and needs real small caps.
 - Do not centre or justify a paragraph just because the layout is centred.
 - Space between paragraphs equal to the line height (1 unit) is stable. Half unit is tight but fine for dense docs.
-- A line of non-breaking space before a unit keeps number and unit together: `10&nbsp;km`.
+- A line of non-breaking space before a unit keeps number and unit together: 10, a non-breaking space (U+00A0), then km.
 
 ## 4. Lists
 
@@ -177,25 +177,25 @@ code, .id { font-variant-numeric: slashed-zero; }
 
 ## 10. Punctuation and special characters
 
-| Character | Use | Wrong form | Entity or code point |
+| Character | Use | Wrong form | Code point |
 |---|---|---|---|
-| Opening and closing double quotes | Quotations | " " | `&ldquo;` `&rdquo;` U+201C U+201D |
-| Single quotes and apostrophe | Inner quotes, possessives, contractions | ' | `&lsquo;` `&rsquo;` U+2018 U+2019 |
+| Opening and closing double quotes | Quotations | " " | U+201C U+201D |
+| Single quotes and apostrophe | Inner quotes, possessives, contractions | ' | U+2018 U+2019 |
 | Hyphen | Compound words, line breaks | - used for ranges | U+2010 or `-` |
-| En dash | Ranges (pages 10–20), connections (Paris–London), score | hyphen | `&ndash;` U+2013 |
-| Em dash | A break in a sentence (use sparingly) | -- | `&mdash;` U+2014 |
-| Minus sign | Negative numbers, subtraction | hyphen | `&minus;` U+2212 |
-| Ellipsis | Omission or trailing off | three dots | `&hellip;` U+2026 |
-| Multiplication sign | 3 × 4, 1280×720 | letter x | `&times;` U+00D7 |
-| Prime and double prime | Feet, inches, minutes | straight quotes | `&prime;` `&Prime;` |
-| Non-breaking space | Keep a number and unit, or title and name, together | normal space | `&nbsp;` U+00A0 |
+| En dash | Ranges (pages 10–20), connections (Paris–London), score | hyphen | U+2013 |
+| Em dash | A break in a sentence (use sparingly) | -- | U+2014 |
+| Minus sign | Negative numbers, subtraction | hyphen | U+2212 |
+| Ellipsis | Omission or trailing off | three dots | U+2026 |
+| Multiplication sign | 3 × 4, 1280×720 | letter x | U+00D7 |
+| Prime and double prime | Feet, inches, minutes | straight quotes | U+2032 U+2033 |
+| Non-breaking space | Keep a number and unit, or title and name, together | normal space | U+00A0 |
 | Narrow no-break space | Thousands separators, French punctuation | | U+202F |
-| Bullet and middle dot | Separators in meta text | asterisk | `&bull;` `&middot;` |
-| Ampersand | Names (Smith & Jones) | | `&amp;` |
-| Copyright and trademark | Legal marks, set small | (c) (tm) | `&copy;` `&trade;` |
-| Section, pilcrow | References | | `&sect;` `&para;` |
-| Arrow | Direction cues | -> | `&rarr;` |
-| Degree | Temperatures | o | `&deg;` |
+| Bullet and middle dot | Separators in meta text | asterisk | U+2022 U+00B7 |
+| Ampersand | Names (Smith & Jones) | | U+0026 |
+| Copyright and trademark | Legal marks, set small | (c) (tm) | U+00A9 U+2122 |
+| Section, pilcrow | References | | U+00A7 U+00B6 |
+| Arrow | Direction cues | -> | U+2192 |
+| Degree | Temperatures | o | U+00B0 |
 
 Rules:
 - Spaces around en dash in ranges: none. Spaces around em dash: none in American style, or thin or normal spaces in other styles. Choose one style and keep it.
@@ -223,7 +223,7 @@ Rules:
 ## 12. Widows, orphans and breaks
 
 - A widow is a short last line (one or two words) of a paragraph, or a stray last line on a new page or column. An orphan is a first line stranded at the bottom. On screens the main concern is the one-word last line and a heading at the bottom of a column.
-- Fixes: `text-wrap: pretty` **[Modern CSS]**, a non-breaking space between the last two words (`word&nbsp;word`), adjusting the measure by a few characters, or editing copy.
+- Fixes: `text-wrap: pretty` **[Modern CSS]**, a non-breaking space between the last two words (U+00A0), adjusting the measure by a few characters, or editing copy.
 - Headings: `text-wrap: balance` and `max-width: 28ch` for headlines.
 - Keep: a heading with the next paragraph, a number with its unit, a name with its title, a short phrase that should not split (a date, "Figure 3"), `white-space: nowrap` on a short fragment.
 - Print: `break-inside: avoid` on figures and quotes, `break-after: avoid` on headings, `widows: 2; orphans: 2`.

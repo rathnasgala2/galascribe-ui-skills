@@ -64,7 +64,7 @@ Each pattern gives the rule set, then a working example. Rules refer to the reas
 </form>
 <script>
 const msgs = {
-  email: v => !v ? 'Enter your work email.' : !/^\S+@\S+\.\S+$/.test(v) ? 'Email needs an @ and a domain. Example: ana@acme.com.' : '',
+  email: v => !v ? 'Enter your work email.' : !/^\S+@\S+\.\S+$/.test(v) ? 'Email needs an @ and a domain after it.' : '',
   pw:    v => v.length < 12 ? 'Use 12 or more characters. You have ' + v.length + '.' : ''
 };
 function check(id){ const f = document.getElementById(id), e = document.getElementById(id+'-e');
@@ -133,7 +133,7 @@ async function removeInvoice(row) {
   row.hidden = true;                                   // optimistic
   const { ok } = await api.softDelete(row.dataset.id);
   if (!ok) { row.hidden = false; return toastError('Could not delete invoice ' + row.dataset.num + '. It is still in your list.'); }
-  toast(`Invoice ${row.dataset.num} deleted.`, { action: 'Undo', timeout: 10000,
+  toast('Invoice ' + row.dataset.num + ' deleted.', { action: 'Undo', timeout: 10000,
     onAction: async () => { await api.restore(row.dataset.id); row.hidden = false; announce('Invoice restored'); } });
 }
 ```
@@ -223,9 +223,9 @@ For a filtered empty list: "No invoices match 'overdue' and 'Acme'. Clear filter
 Model every async action with explicit states: idle, pending, success, error, and where useful: partial, cancelled, timed-out. Each state has a visible form and defined transitions. Illegal transitions (pending to pending) are blocked.
 
 ```
-idle --press--> pending --ok--> success --(timeout or next action)--> idle
-                   |--fail--> error --retry--> pending
-                   |--cancel--> cancelled --> idle
+idle -press-> pending -ok-> success -(timeout or next action)-> idle
+                   |-fail-> error -retry-> pending
+                   |-cancel-> cancelled -> idle
 ```
 
 ### Rules
@@ -252,7 +252,7 @@ function set(s){ state = s; btn.textContent = states[s]; btn.setAttribute('aria-
 btn.addEventListener('click', async () => {
   if (state === 'pending') return;
   set('pending');
-  try { await api.send(invoiceId, { idempotencyKey }); set('success'); status.textContent = 'Invoice sent to ana@acme.com'; }
+  try { await api.send(invoiceId, { idempotencyKey }); set('success'); status.textContent = 'Invoice sent to Ana Lopez'; }
   catch { set('error'); status.textContent = 'Could not send. Your invoice is saved as a draft. Retry.'; }
 });
 ```

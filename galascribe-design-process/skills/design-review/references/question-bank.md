@@ -30,7 +30,7 @@ Contents
 Question types:
 - P: ask the presenter.
 - R: ask yourself as reviewer while using the product.
-- S: ask of a stranger, a fresh agent or a test participant.
+- S: ask of a stranger, a fresh reviewer or a test participant.
 
 ## 2. Pass 0: Preparation
 
@@ -169,7 +169,7 @@ Use the ten checks in feel-and-taste.md. Questions:
 ## 10. Pass 8: Lifecycle and end to end
 
 1. R: Where does a user arrive from? Does the promise match?
-2. R: How many steps to get the product (install, sign-up)? Which could go?
+2. R: How many steps to get the product (set-up, sign-up)? Which could go?
 3. R: Is any account, payment or permission asked before value?
 4. R: When are permissions asked? Is there a reason shown?
 5. R: What is on screen at first run? Is there sample content?

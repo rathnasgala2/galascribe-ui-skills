@@ -31,7 +31,7 @@ Walk each stage in order. Mark pass, partial, fail or not checked. Report the fi
 | # | Stage | What to do in the review |
 |---|---|---|
 | 1 | Discovery | Arrive from the real route: a link, listing, search result or invite. Does the promise match the product? |
-| 2 | Getting it | Install, download or sign up. Count steps. Check permissions asked and when |
+| 2 | Getting it | Add it to the device, fetch it or sign up. Count steps. Check permissions asked and when |
 | 3 | First run | The first screens. The thirty-second test (see cold-pass.md) |
 | 4 | Setup | What the user must supply. What could be defaulted, looked up or deferred |
 | 5 | First value | The first useful result. Time and steps |
@@ -57,7 +57,7 @@ Physical products have a box, and the first minute with it decides the first imp
 
 | Equivalent | Review focus |
 |---|---|
-| Install or download | Size, time, steps, permission prompts, how it looks while installing |
+| Setup or fetch | Size, time, steps, permission prompts, how it looks while it sets up |
 | Store or listing page | Plain description, real screenshots, honest claims |
 | Sign-up | Fewest fields, no gate before value where avoidable, clear privacy reasons |
 | Welcome screen | One sentence, one action |
@@ -67,7 +67,7 @@ Physical products have a box, and the first minute with it decides the first imp
 | Empty state | Tells what goes here and how to add the first one |
 | Sample content | Real enough to show the point, deletable in one action |
 | Release notes | Short, in user terms, only what changes the user's experience |
-| Uninstall or delete | Clean, honest, with data export offered |
+| Removal or delete | Clean, honest, with data export offered |
 
 Rules:
 - The first minute after getting the product is the packaging moment. It must be deliberate and polished.

@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "UI design skills that make a coding agent design, build and review interfaces to a professional standard.",
-    "version": "0.6.2"
+    "version": "0.7.0"
   },
   "plugins": [
     {
       "name": "galascribe-visual-design",
       "source": "./galascribe-visual-design",
-      "description": "Two skills that make a coding agent set hierarchy, spacing, colour and type so a screen looks designed. Includes a library of 40 original, contrast-checked colour palettes.",
-      "version": "0.6.2",
+      "description": "One skill that makes a coding agent set hierarchy, spacing, colour, depth and finishing touches so a screen looks designed. Includes a library of 40 original, contrast-checked colour palettes.",
+      "version": "0.7.0",
       "author": {
         "name": "Galascribe"
       },
@@ -22,15 +22,31 @@
         "design",
         "colour",
         "palette",
-        "typography",
         "css"
+      ]
+    },
+    {
+      "name": "galascribe-web-typography",
+      "source": "./galascribe-web-typography",
+      "description": "One skill that makes a coding agent choose and pair typefaces, set scale, measure and rhythm, and load web fonts well, above all for pages meant for reading.",
+      "version": "0.7.0",
+      "author": {
+        "name": "Galascribe"
+      },
+      "category": "design",
+      "keywords": [
+        "typography",
+        "fonts",
+        "css",
+        "readability",
+        "design"
       ]
     },
     {
       "name": "galascribe-usability",
       "source": "./galascribe-usability",
-      "description": "Three skills that make a coding agent build pages people can use at a glance, controls that explain themselves, and small interactions that are specified before they are coded.",
-      "version": "0.6.2",
+      "description": "One skill that makes a coding agent build pages people can use at a glance, check navigation, and plan and run cheap usability tests.",
+      "version": "0.7.0",
       "author": {
         "name": "Galascribe"
       },
@@ -38,16 +54,50 @@
       "keywords": [
         "ux",
         "usability",
-        "forms",
+        "navigation",
         "accessibility",
-        "interaction"
+        "testing"
+      ]
+    },
+    {
+      "name": "galascribe-intuitive-controls",
+      "source": "./galascribe-intuitive-controls",
+      "description": "One skill that makes a coding agent build forms, settings, confirmations and error messages so people can tell what to do, see what happened, and recover from mistakes.",
+      "version": "0.7.0",
+      "author": {
+        "name": "Galascribe"
+      },
+      "category": "design",
+      "keywords": [
+        "ux",
+        "forms",
+        "errors",
+        "usability",
+        "controls"
+      ]
+    },
+    {
+      "name": "galascribe-interaction-details",
+      "source": "./galascribe-interaction-details",
+      "description": "One skill that makes a coding agent specify one small interaction fully before coding it: trigger, rules, feedback, loops and modes.",
+      "version": "0.7.0",
+      "author": {
+        "name": "Galascribe"
+      },
+      "category": "design",
+      "keywords": [
+        "interaction",
+        "microinteraction",
+        "ux",
+        "spec",
+        "feedback"
       ]
     },
     {
       "name": "galascribe-native-ui",
       "source": "./galascribe-native-ui",
       "description": "One skill that makes a coding agent build apps and web apps that follow the conventions of iOS, iPadOS and macOS, in SwiftUI or HTML and CSS.",
-      "version": "0.6.2",
+      "version": "0.7.0",
       "author": {
         "name": "Galascribe"
       },
@@ -61,27 +111,61 @@
       ]
     },
     {
+      "name": "galascribe-apple-system-features",
+      "source": "./galascribe-apple-system-features",
+      "description": "System features on Apple platforms: widgets, Live Activities, notifications, App Clips, Apple Pay, Sign in with Apple, HealthKit, CarPlay, visionOS, watchOS and tvOS.",
+      "version": "0.7.0",
+      "author": {
+        "name": "Galascribe"
+      },
+      "category": "design",
+      "keywords": [
+        "apple",
+        "widgets",
+        "watchos",
+        "visionos",
+        "healthkit"
+      ]
+    },
+    {
       "name": "galascribe-design-process",
       "source": "./galascribe-design-process",
-      "description": "Two skills for before and after the build: turn a feature request into a testable bet before any UI is made, and review a working demo bluntly with a clear verdict.",
-      "version": "0.6.2",
+      "description": "One skill that reviews a working product, screen or flow bluntly and ends in one verdict: ship, fix named things, or start over.",
+      "version": "0.7.0",
       "author": {
         "name": "Galascribe"
       },
       "category": "design",
       "keywords": [
         "ux",
-        "product",
         "design-review",
+        "critique",
+        "product",
+        "demo"
+      ]
+    },
+    {
+      "name": "galascribe-product-validation",
+      "source": "./galascribe-product-validation",
+      "description": "One skill that turns a feature request into a testable bet, with the cheapest experiment that could disprove it, before any UI is made.",
+      "version": "0.7.0",
+      "author": {
+        "name": "Galascribe"
+      },
+      "category": "design",
+      "keywords": [
+        "product",
         "hypothesis",
-        "mvp"
+        "mvp",
+        "experiments",
+        "lean"
       ]
     },
     {
       "name": "galascribe-showpiece-effects",
       "source": "./galascribe-showpiece-effects",
       "description": "One skill that picks and builds a fitting scroll, cursor, type or 3D effect for a marketing page, from a catalogue of 154 effects with browser-tested recipes, and refuses on product screens.",
-      "version": "0.6.2",
+      "version": "0.7.0",
       "author": {
         "name": "Galascribe"
       },

@@ -43,7 +43,7 @@ Decision table:
 
 The presenter owns readiness. Before the review the presenter provides:
 
-1. A build that runs on the target device or in the target browser, installed or loaded the way a user gets it.
+1. A build that runs on the target device or in the target browser, set up or loaded the way a user gets it.
 2. A one-sentence purpose: who it is for and what job it does.
 3. One recommendation: the version they would ship, and the single reason it beats the alternatives.
 4. Real content in the state a user would have: a realistic account, realistic volume, realistic text length.
@@ -221,7 +221,7 @@ Fill this in and attach it to the demo. Keep it to one page.
 ```
 Product / flow: [name]
 Build: [version or commit, date]
-Run it: [URL or install command, device, browser]
+Run it: [link or setup step, device, browser]
 Reset to first run: [one command or one click]
 Purpose: [for whom, doing what, in one sentence]
 Recommendation: [the version I would ship]
