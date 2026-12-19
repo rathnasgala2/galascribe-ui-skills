@@ -89,7 +89,7 @@ Editorial
 Content should feel the same everywhere with no manual sync.
 1. Work with iCloud automatically. If you offer a choice, one first-launch option: iCloud for all data or none.
 2. Do not ask which documents go to iCloud.
-3. Keep content current within device storage and bandwidth limits. For very large documents let people choose when to download, show when a newer version exists, and show subtle progress if a download lasts more than a few seconds.
+3. Keep content current within device storage and bandwidth limits. For very large documents let people choose when to fetch, show when a newer version exists, and show subtle progress if a fetch lasts more than a few seconds.
 4. Store what people create. Not regenerable or app resources. Backups include every Documents folder, so be selective there.
 5. If iCloud is off or in Airplane Mode, no alert is needed. Optionally, quietly say changes will not reach other devices until iCloud returns.
 6. Store app state (last page read) and only settings people want on all devices.
@@ -116,7 +116,7 @@ Content should feel the same everywhere with no manual sync.
 1. Apply any edit or effect to all frames, or offer conversion to a still.
 2. Keep a Live Photo whole. Do not show frames or audio separately.
 3. In sharing, let people preview the full Live Photo and always offer to share as a still.
-4. Show download progress and when it becomes playable.
+4. Show fetch progress and when it becomes playable.
 5. Where unsupported, show a normal still. Do not imitate the effect.
 6. Make Live Photos recognizable by a hint of motion (custom effect, no built-in one). If motion is impossible use the system badge, with or without text, in the same spot on every photo (a corner). Never use a play button that looks like video.
 7. visionOS can view but not capture. Not on watchOS.
@@ -135,7 +135,7 @@ Real-time shared activities, synced by the system, alongside FaceTime or Message
 2. Choose shared view (watching) or per-role view (a game).
 3. Work across Apple platforms and devices.
 4. Start button includes the SharePlay symbol. visionOS: Share button beside the window bar.
-5. Joining: reach the content fast, no unrelated screens. Sign-in, download and subscribe steps happen in a view that closes when done. Lower paywall friction with provisional access or Family Sharing. Defer non-essentials (profiles).
+5. Joining: reach the content fast, no unrelated screens. Sign-in, fetch and subscribe steps happen in a view that closes when done. Lower paywall friction with provisional access or Family Sharing. Defer non-essentials (profiles).
 6. Short invitation descriptions (title, summary, poster).
 7. Explain changes: pausing for one pauses for all (system for media). Use cues like initials beside contributions.
 8. Terminology: "SharePlay" as noun or as a verb-ish label ("SharePlay Movie"). No adjectives (not "virtual SharePlay", "spatial SharePlay"), no variants (SharePlayed, SharePlays).

@@ -1,0 +1,20 @@
+{
+  "name": "galascribe-apple-system-features",
+  "version": "0.7.0",
+  "description": "One skill that makes a coding agent build the system-level parts of Apple apps: widgets, notifications, Live Activities, App Clips, Apple Pay, Sign in with Apple, health, home, car, and watchOS, tvOS and visionOS.",
+  "author": {
+    "name": "Galascribe"
+  },
+  "license": "MIT",
+  "keywords": [
+    "widgets",
+    "notifications",
+    "apple-pay",
+    "watchos",
+    "visionos"
+  ],
+  "homepage": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "repository": "https://github.com/rathnasgala2/galascribe-ui-skills",
+  "privacyPolicyUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/blob/main/galascribe-apple-system-features/README.md#privacy",
+  "supportUrl": "https://github.com/rathnasgala2/galascribe-ui-skills/issues"
+}

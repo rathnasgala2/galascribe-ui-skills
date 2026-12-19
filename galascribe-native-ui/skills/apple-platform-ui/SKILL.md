@@ -1,46 +1,37 @@
 ---
 name: apple-platform-ui
-description: "Designs, builds and reviews interfaces that follow Apple's Human Interface Guidelines for iOS, iPadOS and macOS (with short notes for watchOS, visionOS and tvOS), in SwiftUI or as web HTML and CSS that should feel at home on Apple devices. Covers layout, safe areas, size classes, Dynamic Type tables, system colour, dark mode, Liquid Glass, SF Symbols, app icons, accessibility, tab bars, sidebars, sheets, popovers, alerts, buttons, menus, pickers, lists, gestures, keyboard shortcuts, haptics, UI writing, widgets, notifications, Live Activities, windows, drag and drop, privacy prompts, Apple Pay and Sign in with Apple. Use for requests like make it feel native on iPhone, size touch targets, sheet or popover, support large text and dark mode, add a sidebar, write an alert, or audit a screen against Apple conventions."
+description: "Designs, builds and reviews interfaces that follow Apple's Human Interface Guidelines for iOS, iPadOS and macOS, in SwiftUI or as web HTML and CSS that should feel at home on Apple devices. Covers principles, layout, safe areas, size classes, Dynamic Type tables, system colour, dark mode, Liquid Glass, SF Symbols, app icons, motion, accessibility, tab bars, sidebars, sheets, popovers, alerts, buttons, menus, pickers, lists, gestures, keyboard shortcuts, haptics, UI writing, privacy prompts, windows, pointer, drag and drop, and common screen patterns. Use for requests like make it feel native on iPhone, size touch targets, sheet or popover, support large text and dark mode, add a sidebar, write an alert, or audit a screen against Apple conventions. Widgets, notifications, Live Activities, Apple Pay, Sign in with Apple, watchOS, tvOS and visionOS are in the apple-system-features skill."
 ---
 
 # Apple platform UI
 
-This skill holds the working rules of Apple's Human Interface Guidelines (HIG) for iOS, iPadOS and macOS: values, component choices, SwiftUI code and web equivalents. Use it to build a screen that follows platform conventions, or to review one against them.
+This skill holds the working rules of Apple's Human Interface Guidelines (HIG) for iOS, iPadOS and macOS: values, component choices, SwiftUI code and web equivalents. Use it to build a screen that follows platform conventions, or to review one against them. System-level features (widgets, notifications, Live Activities, App Clips, payments, sign-in, health, maps, CarPlay, watchOS, tvOS, visionOS) are in the `apple-system-features` skill: use that skill for them.
 
-The HIG is the standard this skill implements. The skill is an independent summary, not affiliated with or endorsed by Apple. The pages were read in December 2026. Apple changes values between OS releases: where a value matters to a decision, re-check the live page (links under "Values that move").
+The HIG is the standard this skill implements. The skill is an independent summary, not affiliated with or endorsed by Apple. The pages were read in December 2026. Apple changes values between OS releases: where a value matters to a decision, re-check the live page (see "Values that move").
+
 
 ## First step: read the matching reference file
 
-This file holds the defaults and the values for common tasks. The reference files hold the full tables, the less common cases and the worked examples. Read the matching one when the task goes beyond what is here (other platforms, widgets, payments, full Dynamic Type tables, app icons, drag and drop). They are in the `references` folder inside this skill's base directory, which is shown on the "Base directory for this skill" line when the skill loads. Open each one by its full path: that base directory, then `/`, then the path below. A bare `references/...` path is looked up in the user's project and will not be found. In your report, name the files you read.
+This file holds the defaults and the values for common tasks. The reference files hold the full tables, the less common cases and the worked examples. Read the matching one when the task goes beyond what is here (full Dynamic Type tables, app icons, components). They are in the `references` folder inside this skill's base directory, which is shown on the "Base directory for this skill" line when the skill loads. Open each one by its full path: that base directory, then `/`, then the path below. A bare `references/...` path is looked up in the user's project and will not be found. In your report, name the files you read.
 
-- references/principles-platforms-layout.md: read first for a new screen or platform. The eight design principles as tests, character of iOS, iPadOS, macOS, short notes for watchOS, visionOS, tvOS, hierarchy rules, size classes, safe areas, target size table, web layout code.
-- references/typography-and-dynamic-type.md: read when choosing sizes or fixing text scaling. Full Dynamic Type tables for iOS, iPadOS, macOS, tvOS, watchOS, accessibility sizes, tracking, SwiftUI scaling code, web mapping.
-- references/color-materials-icons-motion.md: read for colour, dark mode, Liquid Glass and materials, SF Symbols (modes, weights, variants, animation), interface icons, app icon specs, image formats, motion and Reduce Motion, CSS tokens.
-- references/accessibility-inclusion-language.md: read for any accessibility work, VoiceOver, right-to-left, inclusive content, privacy prompts, UI writing with before and after copy, branding rules, ARIA and media-query code.
-- references/patterns.md: read for launching, onboarding, loading, data entry, feedback, modality, search, settings, accounts, notifications, drag and drop, undo, files, full screen, sharing, charts, with a pattern chooser.
-- references/components-navigation-presentation.md: read for tab bars, sidebars, split views, toolbars and navigation bars, search fields, sheets, popovers, alerts, action sheets, panels, windows, each with SwiftUI and web code.
-- references/components-controls.md: read for buttons, toggles, pickers, sliders, steppers, segmented controls, text fields, menus, context menus, pull-down and pop-up buttons, with a selection chooser.
-- references/content-status-inputs-haptics.md: read for lists and tables, collections, scroll views, labels, progress, gauges, touch gestures, pointer, keyboard shortcuts, focus, Apple Pencil, haptics, and the boundary with motion craft.
+Each file below starts with a contents list. Open only the one that matches the task.
 
-Extended references (the complete page index of the guidelines, read in December 2026). Each starts with a contents list. Open only the one that matches the task:
-- references/windows-pointer-drag-files.md: windows (iPadOS, macOS states, visionOS windows and volumes), macOS panels and HUDs, pointer and trackpad (iPad content effects, macOS gesture and pointer tables, touch for hover-only controls), drag and drop, file management, saving, document launcher.
-- references/system-experiences-notifications-widgets.md: notifications and badges, managing notifications, widgets (families, rendering modes, margins, text limits, updates, interactivity, visionOS and watchOS notes, size samples).
-- references/system-experiences-activities-controls-clips.md: Live Activities, Control Center controls, App Shortcuts, snippets, Home Screen quick actions, Action button, Camera Control, App Clips.
-- references/system-experiences-watch-tv-ambient.md: complications, watch faces, Top Shelf, Always On, status bars.
-- references/technologies-payments-identity.md: Apple Pay, in-app purchase, Sign in with Apple, Wallet. Read before any checkout, subscription or sign-in screen.
-- references/technologies-maps-voiceover.md: Maps and VoiceOver, with SwiftUI and ARIA mapping.
-- references/technologies-system-services.md: Tap to Pay, ID Verifier, NFC, Siri, iCloud, iMessage apps and stickers, Live Photos, photo editing, SharePlay, ShazamKit, AirPlay.
-- references/technologies-b-ai-catalyst.md: machine learning, generative AI and Mac Catalyst. Read before adding any predictive or generated content feature.
-- references/technologies-b-health-home-car.md: CarPlay, HealthKit, CareKit, ResearchKit, HomeKit, Game Center, augmented reality, nearby interactions, motion sensors.
-- references/patterns-more-help-multitasking-live.md: offering help, multitasking, live viewing apps, and extra detail for sharing, full screen, accounts, charts.
-- references/patterns-b-privacy-inclusion-rtl.md: privacy and permission requests, inclusion, right to left.
-- references/patterns-b-media-settings-misc.md: audio, video, haptics patterns, printing, ratings and reviews, settings, workouts.
-- references/platforms-visionos-spatial.md: visionOS design, eyes, spatial layout, immersion.
-- references/platforms-tv-watch-duo-games.md: tvOS focus and remotes, watchOS Digital Crown, games and game controls, iPhone Duo.
-- references/platforms-menus-pencil.md: the macOS menu bar, edit menus, Dock menus, Apple Pencil, Scribble.
-- references/components-nav-more.md: extra detail for tab bars, sidebars, split views, toolbars, sheets, popovers, alerts, scroll views, page controls, share sheets, Mac data views, menus.
-- references/components-ctl-more.md: extra detail for buttons, toggles, pickers, sliders, color wells, combo boxes, virtual keyboards, text, image and web views, lockups.
-- references/components-status-charts-rings-keys.md: chart components, activity rings, gauges, extra gesture and keyboard detail.
+| Task | File |
+|---|---|
+| New screen or platform; the eight design principles as tests; character of iOS, iPadOS, macOS; hierarchy, size classes, safe areas, target sizes, web layout code | references/principles-platforms-layout.md |
+| Sizes and text scaling: full Dynamic Type tables for iOS, iPadOS, macOS, accessibility sizes, tracking, SwiftUI scaling code, web mapping | references/typography-and-dynamic-type.md |
+| Colour, dark mode, Liquid Glass and materials, SF Symbols, interface icons, app icon specs, image formats, motion and Reduce Motion, CSS tokens | references/color-materials-icons-motion.md |
+| Accessibility, VoiceOver, right-to-left, inclusive content, UI writing with before and after copy, branding rules, ARIA and media-query code | references/accessibility-inclusion-language.md |
+| Launching, onboarding, loading, data entry, feedback, modality, search, settings, accounts, undo, files, full screen, sharing, charts; a pattern chooser | references/patterns.md |
+| Tab bars, sidebars, split views, toolbars, navigation bars, search fields, sheets, popovers, alerts, action sheets, panels, windows, with SwiftUI and web code | references/components-navigation-presentation.md |
+| Extra detail for tab bars, sidebars, split views, toolbars, sheets, popovers, alerts, scroll views, page controls, share sheets, Mac data views, menus | references/components-nav-more.md |
+| Buttons, toggles, pickers, sliders, steppers, segmented controls, text fields, menus, context menus, pull-down and pop-up buttons, with a selection chooser | references/components-controls.md |
+| Extra detail for buttons, toggles, pickers, sliders, color wells, combo boxes, virtual keyboards, text, image and web views, lockups | references/components-ctl-more.md |
+| Lists and tables, collections, scroll views, labels, progress, gauges, touch gestures, pointer, keyboard shortcuts, focus, haptics | references/content-status-inputs-haptics.md |
+| Privacy and permission requests, inclusion, right to left | references/patterns-b-privacy-inclusion-rtl.md |
+
+Other topics are in the `apple-system-features` skill: windows, pointer and trackpad, drag and drop, file management, widgets, notifications, Live Activities, Control Center controls, App Clips, complications, Apple Pay, in-app purchase, Sign in with Apple, Wallet, Maps, Siri, iCloud, SharePlay, machine learning, Mac Catalyst, CarPlay, HealthKit, HomeKit, games, augmented reality, tvOS, watchOS, visionOS, the macOS menu bar, Apple Pencil, media players, ratings, settings and workouts, multitasking, charts, activity rings and extra gesture detail. Use that skill when the task is one of them.
+
 
 ## When to use / when not
 
@@ -377,14 +368,6 @@ NavigationStack {
 
 ## Values that move
 
-Re-check these live pages before relying on a number that matters, because OS releases change them:
-- Typography and Dynamic Type sizes: https://developer.apple.com/design/human-interface-guidelines/typography
-- Layout and safe areas: https://developer.apple.com/design/human-interface-guidelines/layout
-- Colour and system colours: https://developer.apple.com/design/human-interface-guidelines/color
-- Materials and Liquid Glass: https://developer.apple.com/design/human-interface-guidelines/materials
-- App icons and specs: https://developer.apple.com/design/human-interface-guidelines/app-icons
-- SF Symbols: https://developer.apple.com/design/human-interface-guidelines/sf-symbols
-- Accessibility sizes and contrast: https://developer.apple.com/design/human-interface-guidelines/accessibility
-- Standard gestures and shortcuts: https://developer.apple.com/design/human-interface-guidelines/gestures and .../keyboards
+Re-check these pages of Apple's Human Interface Guidelines (on Apple's developer site, section "Design") before relying on a number that matters, because OS releases change them: Typography (Dynamic Type sizes), Layout (safe areas), Color (system colours), Materials (Liquid Glass), App icons (specs), SF Symbols, Accessibility (sizes and contrast), Gestures and Keyboards (standard gestures and shortcuts).
 
-The site is rendered by JavaScript. Each page also has a JSON form at `https://developer.apple.com/tutorials/data/design/human-interface-guidelines/PAGE.json` (for example `layout.json`), which a script can read when a fetch of the normal page returns nothing.
+The site is rendered by JavaScript. Each page also has a JSON form under the site's data path for the guidelines (for example the page named "layout" in JSON form), which a script can read when a fetch of the normal page returns nothing.

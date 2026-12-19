@@ -206,7 +206,7 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 
 ### Custom buttons (App Review checks them)
 1. People must recognize it instantly as Sign in with Apple.
-2. Use the downloaded logo artwork only (PNG, SVG, PDF; black and white; logo-only and logo-with-text). Never redraw the logo. Never use the logo alone as the button (position it inside the button).
+2. Use the supplied logo artwork only (PNG, SVG, PDF; black and white; logo-only and logo-with-text). Never redraw the logo. Never use the logo alone as the button (position it inside the button).
 3. Match logo file height to button height. Do not crop. Do not add vertical padding.
 4. Fixed: titles (only the three above), shape (logo with text is rectangular; logo-only may be circle or rectangle), logo and title color (both black or both white).
 5. Allowed: title font, weight and size; all caps; subtle texture or gradient (overall black or white); corner radius; bezel stroke and shadow.
@@ -221,7 +221,7 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 ### Adding passes
 1. When an action creates a pass (ticket, loyalty sign-up) offer one-tap add with system UI. For frequent predictable actions (flight check-in), add in the background after one-time permission. Wallet notifies on every addition.
 2. If a pass was made on your site or another device, suggest adding it the next time the app opens. If declined, never ask again.
-3. Add related passes together (multi-leg flights). Bundle website downloads of ticket sets.
+3. Add related passes together (multi-leg flights). Bundle ticket sets offered on a website.
 4. Show an "Add to Apple Wallet" button wherever pass info appears, for people who declined or removed it. A badge exists for email and web.
 5. Link to the pass: "View in Wallet".
 6. Set expiration date, relevant date and voided correctly so Wallet hides expired passes (people can reveal them).
@@ -257,8 +257,8 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 4. Logo: 300x300 px PNG or JPEG, not transparent. Product images: 300x300 px, PNG or JPEG, simple subject, solid background, distinct per product.
 5. Keep text short, clear, localized. The shown price must equal the confirmed price.
 6. Provide a universal link to order management, line items per item (a fulfillment lists only its items), optional PDF receipts.
-7. Give a prioritized list of your apps. Wallet links the highest installed one, else the first.
-8. Avoid duplicate notifications when an associated app is installed.
+7. Give a prioritized list of your apps. Wallet links the highest one on the device, else the first.
+8. Avoid duplicate notifications when an associated app is on the device.
 9. Contact methods: at least a website or landing page. Add Messages for Business, phone, email, support link. The Contact button shows a menu.
 10. Each fulfillment is shipping or pickup (an order can have both). Give an ETA, a direct carrier tracking link plus number, a scannable pickup barcode when needed, and pickup instructions.
 11. Keep the fulfillment screen about tracking, not promotion.
@@ -280,5 +280,5 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 
 ## 7. Web equivalents and checklist
 - Apple Pay on the web: the Apple Pay JS button element with type and style attributes and CSS corner radius, never a hand-made image. Add the mark (not as a button) in payment lists.
-- Sign in with Apple on the web: the official JS button or the downloaded logo in a custom button, same size and title rules.
+- Sign in with Apple on the web: the official JS button or the supplied logo in a custom button, same size and title rules.
 - Checklist before shipping a checkout: button not smaller than rivals and above the fold; type word matches flow; no new windows; coupon on sheet; errors name the field; confirmation page; no account wall; privacy link; cancel path cancels the payment.

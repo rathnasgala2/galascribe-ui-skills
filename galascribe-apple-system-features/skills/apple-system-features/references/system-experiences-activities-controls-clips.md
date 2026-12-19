@@ -97,7 +97,7 @@ Rules
 ## 3. App Shortcuts and snippets
 
 ### App Shortcuts
-Expose key functions through Siri, Spotlight, the Shortcuts app, the Action button and Apple Pencil squeeze. Available as soon as install ends, and can reflect what the person does. Built on App Intents. Maximum 10 App Shortcuts per app. Each holds one or more actions. People can also build their own from your actions in Shortcuts. Not supported on tvOS or macOS (App Intents actions still work in Shortcuts on Mac).
+Expose key functions through Siri, Spotlight, the Shortcuts app, the Action button and Apple Pencil squeeze. Available as soon as setup ends, and can reflect what the person does. Built on App Intents. Maximum 10 App Shortcuts per app. Each holds one or more actions. People can also build their own from your actions in Shortcuts. Not supported on tvOS or macOS (App Intents actions still work in Shortcuts on Mac).
 
 1. For common domains, adopt app schemas so Apple Intelligence surfaces actions. Use App Shortcuts for unique features outside the schemas.
 2. Offer the most common, important tasks. Prefer ones finished without leaving context. Open the app when multistep work is easier there.
@@ -157,13 +157,13 @@ Control types: slider (range, such as contrast) and picker (discrete, such as gr
 A small, instantly available piece of an app or game for a task or a demo. Launch: App Clip Code, NFC tag, QR code, Siri Suggestions, Maps, Smart App Banner, App Clip card in Safari, links in Messages. iOS and iPadOS only.
 
 ### Design
-1. Let people finish the task or the whole demo without installing the app.
+1. Let people finish the task or the whole demo without adding the app.
 2. Only essential features. Advanced features stay in the app.
 3. Real value, not marketing. No ads.
 4. No web views. Use native components. If you only have web, link to the site.
 5. Linear and focused: no tab bar, complex navigation or settings. Few screens and fields.
 6. Open on the most relevant part. No splash screen. No waiting. Bundle needed assets.
-7. Keep it small. Remove unused code and assets. Avoid extra downloads.
+7. Keep it small. Remove unused code and assets. Avoid extra fetches.
 8. Shareable: links to specific points, usable from Messages.
 9. Payments: express checkout, shipping without typing.
 10. No account up front. Ask after the task, or reduce input (Sign in with Apple).
@@ -173,7 +173,7 @@ A small, instantly available piece of an app or game for a task or a demo. Launc
 No background operations. Store little data, store logins securely off the device. The system may delete a clip and its data between launches. Offer Sign in with Apple and private payment.
 
 ### Showcasing the app
-Clips are not on the Home Screen and are removed after inactivity. The card and a first-launch banner link to the App Store page, and you can show an in-clip overlay. Do not nag. A demo should be fully experienced before an install ask. Ask at a natural pause or completion, politely, once. No push notification to ask.
+Clips are not on the Home Screen and are removed after inactivity. The card and a first-launch banner link to the App Store page, and you can show an in-clip overlay. Do not nag. A demo should be fully experienced before an ask to add the app. Ask at a natural pause or completion, politely, once. No push notification to ask.
 
 ### Notifications
 Schedule and receive up to 8 hours after launch. Ask for longer permission only if needed (car return reminder). Only in response to explicit action, task related, never purely promotional.

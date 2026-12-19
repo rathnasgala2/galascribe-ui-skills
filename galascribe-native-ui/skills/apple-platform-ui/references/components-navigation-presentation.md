@@ -241,7 +241,7 @@ Web: the `popover` attribute and anchor positioning:
 <div id="f" popover role="dialog" aria-label="Filter">...</div>
 ```
 ```css
-#f { position-anchor: --btn; position-area: bottom span-right; margin: 8px; border-radius: 12px; }
+#f { position-area: bottom span-right; margin: 8px; border-radius: 12px; }
 ```
 Anchor positioning is not in every browser: fall back to JavaScript placement. On narrow screens switch to a sheet.
 

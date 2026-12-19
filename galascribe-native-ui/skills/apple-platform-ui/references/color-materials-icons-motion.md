@@ -13,7 +13,7 @@ Contents
 10. Web translation
 11. Decision tables and edge cases
 
-Read from Apple's Human Interface Guidelines in December 2026. System colour values (hex) were not readable from the pages, so none are given: the pages say they change between releases, so never hard-code them. Re-check https://developer.apple.com/design/human-interface-guidelines/color if you need current swatches.
+Read from Apple's Human Interface Guidelines in December 2026. System colour values (hex) were not readable from the pages, so none are given: the pages say they change between releases, so never hard-code them. Re-check the live Apple HIG page "color" if you need current swatches.
 
 ## 1. Colour rules
 
@@ -132,7 +132,7 @@ ScrollView { /* content */ }
 - Simple, recognisable, a familiar metaphor tied to the action.
 - Consistent size, detail level, stroke weight and perspective across the app.
 - Match icon weight to adjacent text weight unless you want to emphasise one.
-- Optical, not geometric, centring. Add padding to the asset so asymmetric glyphs (a download arrow) look centred.
+- Optical, not geometric, centring. Add padding to the asset so asymmetric glyphs (an arrow that points down into a tray) look centred.
 - Do not ship a selected-state icon for standard bars: the system handles it.
 - Gender-neutral figures, no culture-specific imagery. Text in an icon only if essential, and then localise it.
 - Vector formats (PDF, SVG). Give custom icons an alternative text label for VoiceOver.
@@ -243,7 +243,7 @@ Design at the lowest resolution and scale up. Align control points to whole valu
 More image rules:
 - A point is an abstract unit. On 2D screens it maps to 1, 2 or 3 pixels (the scale factor). In visionOS a point is an angular value, so content scales with viewing distance. Name files with `@1x`, `@2x`, `@3x` in the asset catalog.
 - Keep vector control points on whole values at 1x so they stay on the pixel grid at 2x and 3x.
-- tvOS layered images: two to five layers. The tvOS app icon must be layered. Other focusable images should be layered where possible. Foreground holds prominent items and text, middle holds secondary content and shadows, background is opaque (an error if it is not). Keep depth simple and subtle. Leave a safe zone around foreground content because focus scaling crops it. Use standard views and focus APIs for the automatic parallax. Runtime-downloaded layered images must be `.lcr` files made with `layerutil` from LSR or Photoshop files, and are not embedded. Preview in Xcode, Parallax Previewer or Parallax Exporter, then on a real TV.
+- tvOS layered images: two to five layers. The tvOS app icon must be layered. Other focusable images should be layered where possible. Foreground holds prominent items and text, middle holds secondary content and shadows, background is opaque (an error if it is not). Keep depth simple and subtle. Leave a safe zone around foreground content because focus scaling crops it. Use standard views and focus APIs for the automatic parallax. Layered images fetched at run time must be `.lcr` files made with `layerutil` from LSR or Photoshop files, and are not embedded. Preview in Xcode, Parallax Previewer or Parallax Exporter, then on a real TV.
 - visionOS: images appear at many sizes, so prefer vectors for 2D art. If you need bitmaps, a higher resolution than `@2x` looks sharper up close, at a cost in file size and speed. Spatial photos are stereo HEIC with spatial metadata (from iPhone 15 Pro or later, Apple Vision Pro or compatible cameras). A spatial scene is a 3D image made from a 2D one (it can take seconds to generate). Show them in separate views (sheet, window), not inline, or leave generous space around inline stereo images. Use the feathered glass background effect behind text over spatial photos. Mind comfort when changing disparity. Make spatial scenes large and centred, and keep immersive UI minimal. Do not show many scenes at once.
 - watchOS: avoid transparency to keep files small (unless the image is a template, as in complications and menu icons). Include a constant background in the image.
 

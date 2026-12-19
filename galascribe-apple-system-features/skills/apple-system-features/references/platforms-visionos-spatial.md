@@ -12,7 +12,7 @@ Contents:
 9. Digital Crown on Vision Pro
 10. Ornaments
 
-The short platform summary is in principles-platforms-layout.md. This file holds the detail.
+The short platform summary is in principles-platforms-layout.md (in the apple-platform-ui skill). This file holds the detail.
 
 ## 1. Platform traits and comfort
 

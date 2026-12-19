@@ -7,7 +7,7 @@ Inputs: 7 Touch gestures and their standard meanings, 8 Custom gestures, 9 Point
 13 Haptics
 14 Gesture and spring animation (boundary)
 
-Read from Apple's Human Interface Guidelines in December 2026. Activity rings, chart component rules, extra gesture, level indicator and keyboard shortcut detail are in components-status-charts-rings-keys.md. When to chart at all is in patterns.md.
+Read from Apple's Human Interface Guidelines in December 2026. Activity rings, chart component rules, extra gesture, level indicator and keyboard shortcut detail are in components-status-charts-rings-keys.md (in the apple-system-features skill). When to chart at all is in patterns.md.
 
 ## 1. Lists and tables
 
@@ -43,7 +43,7 @@ List(selection: $selection) {
 ```
 Web:
 ```html
-<ul class="list" role="list"><li><a href="/o/1"><span class="title">Order 1042</span><span class="sub">Shipped</span><span class="chev" aria-hidden="true">&rsaquo;</span></a></li></ul>
+<ul class="list" role="list"><li><a href="/o/1"><span class="title">Order 1042</span><span class="sub">Shipped</span><span class="chev" aria-hidden="true">›</span></a></li></ul>
 <table> <caption>Orders</caption><thead><tr><th scope="col" aria-sort="ascending"><button>Name</button></th>...</tr></thead>...</table>
 ```
 ```css

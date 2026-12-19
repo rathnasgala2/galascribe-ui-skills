@@ -3,7 +3,7 @@
 Contents:
 1. Maps: best practices, annotations and overlays, logo and legal link, place cards, indoor maps, watchOS
 2. VoiceOver: descriptions, navigation, rotor, visionOS, apply on the web and in SwiftUI
-(The short VoiceOver rule list in accessibility-inclusion-language.md stays valid. This file adds detail and the code-level mapping.)
+(The short VoiceOver rule list in accessibility-inclusion-language.md (in the apple-platform-ui skill) stays valid. This file adds detail and the code-level mapping.)
 
 ## 1. Maps
 

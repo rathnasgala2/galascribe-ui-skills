@@ -2,7 +2,7 @@
 
 Contents: 1 Chart component rules. 2 Chart accessibility labels. 3 Activity rings. 4 Gauge and level indicator detail. 5 Gesture additions (visionOS, iOS, macOS touch). 6 Keyboard additions (system shortcut groups, game bindings, visionOS overlay).
 
-This file extends content-status-inputs-haptics.md (progress, gauges, gestures, keyboard shortcuts) and patterns.md section 16 (when to chart at all). Read those first.
+This file extends content-status-inputs-haptics.md (in the apple-platform-ui skill) (progress, gauges, gestures, keyboard shortcuts) and patterns.md (in the apple-platform-ui skill) section 16 (when to chart at all). Read those first.
 
 ## 1. Chart component rules
 
@@ -89,7 +89,7 @@ Rules:
 - Gauge anatomy: a circular or linear path maps the value to a point. Standard style puts an indicator at the value. Capacity style fills up to it. The accessory variant echoes watch complications and suits Lock Screen widgets.
 - Labels: succinct text for the current value and both ends of the range. VoiceOver reads the visible ones.
 - A gradient along the path can reinforce meaning (red to blue for hot to cold).
-- macOS level indicator styles. Capacity continuous: translucent track with a solid bar. Capacity discrete: a row of equal separate segments, count equals total capacity, each segment fills fully or not at all (never half). Use continuous for large ranges because many discrete segments get too small. Default fill is green. Change colour at meaningful levels (very low, very high, past halfway), either for the whole indicator or with the tiered state showing several colours in one. Rating style is for ranking (see rating indicators in components-ctl-more.md). Relevance style is a rarely used shaded bar, for example search result relevance in a list.
+- macOS level indicator styles. Capacity continuous: translucent track with a solid bar. Capacity discrete: a row of equal separate segments, count equals total capacity, each segment fills fully or not at all (never half). Use continuous for large ranges because many discrete segments get too small. Default fill is green. Change colour at meaningful levels (very low, very high, past halfway), either for the whole indicator or with the tiered state showing several colours in one. Rating style is for ranking (see rating indicators in components-ctl-more.md (in the apple-platform-ui skill)). Relevance style is a rarely used shaded bar, for example search result relevance in a list.
 
 ## 5. Gesture additions
 
@@ -113,7 +113,7 @@ Terms: a keyboard shortcut is a primary key plus modifiers (Control, Option, Shi
 
 Full Keyboard Access is on in Accessibility settings (test there). Control-F1 toggles it on a Mac.
 
-System shortcut groups to leave alone (selected, beyond the table in content-status-inputs-haptics.md):
+System shortcut groups to leave alone (selected, beyond the table in content-status-inputs-haptics.md (in the apple-platform-ui skill)):
 - Focus movement: Control-F2 menu bar, Control-F3 Dock, Control-F4 active window (Control-Shift-F4 previous), Control-F5 toolbar, Control-F6 next panel (with Shift previous), Control-F7 temporarily change keyboard access mode. Control-Tab and Control-Shift-Tab move between groups of controls or tables. Control with an arrow moves focus between cells.
 - Text selection: Shift-Arrow extends one character or line. Option-Shift-Arrow extends by word or paragraph. Shift-Command-Arrow extends to the line or document edge.
 - Windows: Command-Grave and Shift-Command-Grave cycle windows of the front app. Option-Command-W closes all windows of the app. Option-Command-M minimises all. Command-H hides the app, Option-Command-H hides others.

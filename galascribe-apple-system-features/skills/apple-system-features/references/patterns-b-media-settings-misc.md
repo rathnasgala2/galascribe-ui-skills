@@ -7,7 +7,7 @@ Contents:
 4. Printing
 5. Ratings and reviews
 6. Settings
-7. Searching and undo (pointers to patterns.md)
+7. Searching and undo (pointers to patterns.md (in the apple-platform-ui skill))
 8. Workouts
 
 ## 1. Playing audio
@@ -49,18 +49,18 @@ Platform notes
 
 ## 2. Playing video
 
-The system players handle playback modes and Picture in Picture (PiP). Default mode by aspect ratio:
+The system players handle playback modes and Picture in Picture. Default mode by aspect ratio:
 - Full-screen (aspect fill, some edge cropping): wide video, 2:1 through 2.40:1.
 - Fit (aspect, letterbox or pillarbox): standard (4:3, 16:9, up to 2:1) and ultrawide (above 2.40:1).
 - tvOS and visionOS players add transport controls (subtitles, audio language, library and favorite actions) and content tabs (Info, Episodes, Chapters). In visionOS controls sit in an ornament.
 
 Rules
 1. Use the system player. If custom, copy the system behavior so habits still work.
-2. Show video at its original aspect ratio. Bars baked into the frame shrink it in both modes and break edge-to-edge PiP on iPad.
+2. Show video at its original aspect ratio. Bars baked into the frame shrink it in both modes and break edge-to-edge picture-in-picture on iPad.
 3. Add extra info (image, title, description) only where it does not cover playback.
 4. Support expected inputs: Space plays or pauses on any keyboard (Vision Pro, Mac, iPhone, iPad, Apple TV). Siri Remote gestures on Apple TV.
 5. tvOS: put playback-related actions (favorite) in a transport control and supplementary info in a custom content tab. Keep each to a step or two and short.
-6. Prevent mixed audio when people switch modes (a PiP video unmuted while a game plays music). Handle secondary audio correctly.
+6. Prevent mixed audio when people switch modes (a picture-in-picture video unmuted while a game plays music). Handle secondary audio correctly.
 
 TV app integration
 1. The TV app fades to black and skips your launch screen, so show your own black screen immediately.
@@ -82,7 +82,7 @@ Platform notes
 
 Hardware: standard controls play haptics on supported iPhones. Apple Watch uses the Taptic Engine (with a tone). Macs with Force Touch trackpads give drag and force-click haptics. Game controllers give haptics on iPadOS, macOS, tvOS and visionOS. Some Apple Pencils and trackpads on iPad.
 
-Rules (extend the haptics section in content-status-inputs-haptics.md)
+Rules (extend the haptics section in content-status-inputs-haptics.md (in the apple-platform-ui skill))
 1. Use system patterns for their documented meanings only. Otherwise use a generic or custom pattern.
 2. Be consistent: each haptic ties to one cause, so people learn it. A failure pattern in a game then means failure everywhere.
 3. Match haptics to visuals and sound. Match intensity and sharpness to the animation. Sound can sync with haptics.
@@ -121,7 +121,7 @@ Web: provide a `@media print` stylesheet, hide navigation, call `window.print()`
 2. Never interrupt a task or game. Use natural breaks.
 3. Do not pester: allow at least a week or two between asks, and ask again only after more engagement.
 4. Use the system prompt (iOS, iPadOS, macOS). It checks earlier feedback, then shows an in-app rating plus optional review that dismisses in one tap or click. People can opt out of such prompts. The system also limits the prompt to three showings per app in any 365-day period, so a request can silently do nothing: never tie a flow to its outcome.
-5. Resetting your summary rating for a new version makes ratings current but usually reduces the total count, which can discourage downloads. Weigh it.
+5. Resetting your summary rating for a new version makes ratings current but usually reduces the total count, which can discourage new users. Weigh it.
 Web equivalent: show a one-line "How is it going?" prompt after a success moment, once per few weeks, with a single-click dismiss that is remembered.
 
 ## 6. Settings
@@ -145,7 +145,7 @@ Web: keep one Settings page (also a menu item and a keyboard shortcut if you hav
 
 ## 7. Searching and undo
 
-- Both are already covered in depth in patterns.md (Searching, Undo and redo). Key page rules not to lose: search starts as people type, shows scope, offers recents and predictions, hides history from onlookers. Undo labels name the action, multiple levels, routine deletes prefer undo to confirm, standard shortcuts and symbols stay untouched.
+- Both are already covered in depth in patterns.md (in the apple-platform-ui skill) (Searching, Undo and redo). Key page rules not to lose: search starts as people type, shows scope, offers recents and predictions, hides history from onlookers. Undo labels name the action, multiple levels, routine deletes prefer undo to confirm, standard shortcuts and symbols stay untouched.
 
 ## 8. Workouts (watchOS fitness; also iPhone and iPad)
 

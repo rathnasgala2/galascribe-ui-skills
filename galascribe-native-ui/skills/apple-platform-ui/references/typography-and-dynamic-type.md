@@ -12,7 +12,7 @@ Contents
 9. Web translation
 10. Edge cases
 
-Every number in the tables was read from Apple's Typography page in December 2026. Format is size/leading in points. The emphasised column is the weight the system uses when you ask for the bold trait. Sizes can change between OS releases: when you ship, re-check https://developer.apple.com/design/human-interface-guidelines/typography.
+Every number in the tables was read from Apple's Typography page in December 2026. Format is size/leading in points. The emphasised column is the weight the system uses when you ask for the bold trait. Sizes can change between OS releases: when you ship, re-check the live Apple HIG page "typography".
 
 ## 1. Rules
 

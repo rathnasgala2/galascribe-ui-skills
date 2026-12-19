@@ -10,7 +10,7 @@ Contents:
 7. Apple Watch Digital Crown
 8. iPhone Duo
 
-Short per-platform summaries live in principles-platforms-layout.md. This file adds what they lack.
+Short per-platform summaries live in principles-platforms-layout.md (in the apple-platform-ui skill). This file adds what they lack.
 
 ## 1. Gaps in the platform overviews
 
@@ -23,7 +23,7 @@ Short per-platform summaries live in principles-platforms-layout.md. This file a
 ## 2. Games: first run, display, interaction, inclusion
 
 Jump into play:
-1. Playable after install. Keep the initial download to 30 minutes or less and fetch other content in the background.
+1. Playable after setup. Keep the first fetch to 30 minutes or less and fetch other content in the background.
 2. Good defaults from the device: resolution, paired accessories and controllers, accessibility settings. Support the platform's common interaction methods.
 3. Teach through play. A playable tutorial first, and a written tutorial only as optional reference.
 4. Defer requests. Ask for sensors or hand-tracking permission in the scene that needs them (between a cutscene and first hand use). Ask for a rating only after quality time in the game.

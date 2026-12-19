@@ -2,7 +2,7 @@
 
 Contents: 1 Offering help (tips and tooltips). 2 Multitasking. 3 Live-viewing apps. 4 Collaboration and sharing detail. 5 Full screen detail. 6 Account detail. 7 Chart detail. 8 Web forms.
 
-The short versions of launching, onboarding, loading, entering data, feedback, modality, accounts, full screen, sharing and charts are in patterns.md. This file adds the parts that file leaves out.
+The short versions of launching, onboarding, loading, entering data, feedback, modality, accounts, full screen, sharing and charts are in patterns.md (in the apple-platform-ui skill). This file adds the parts that file leaves out.
 
 ## 1. Offering help
 
@@ -13,7 +13,7 @@ Help is for the cases where an intuitive interface is not enough. Match the help
 
 Content rules:
 1. Use words and images that fit the input in use. Do not show a game controller to someone using a remote. Do not say "click" on a phone or "tap" on a Mac.
-2. Make help inclusive (see the inclusion rules in patterns-b-privacy-inclusion-rtl.md).
+2. Make help inclusive (see the inclusion rules in patterns-b-privacy-inclusion-rtl.md (in the apple-platform-ui skill)).
 3. Do not explain how standard components work. Describe what your app does with them. If a control or input is unusual (a remote held rotated 90 degrees), show an animation or graphic, not a paragraph.
 
 ### Tips
@@ -25,7 +25,7 @@ A tip is a small, transient view that teaches one new or less obvious feature or
 - Add eligibility rules: by parameter (a setting) or by event (the person has not used the feature yet). Never show a tip about a feature the person already used. With several tips, set a display frequency, for example once every 24 hours (a workable default).
 - Include the image or symbol people associate with the feature, in the filled variant. Do not repeat the same image in the tip when the tip points straight at that image in the UI.
 - A tip may carry a button that opens the relevant settings, a setup flow or further reading.
-- SwiftUI: TipKit. Web: an `aside role="note"` near the control (example in patterns.md section 2), shown once, with stored dismissal.
+- SwiftUI: TipKit. Web: an `aside role="note"` near the control (example in patterns.md (in the apple-platform-ui skill) section 2), shown once, with stored dismissal.
 
 ### Tooltips (macOS, visionOS, and iPhone and iPad apps on a Mac)
 
@@ -45,7 +45,7 @@ Every app needs to work with it. The exceptions are rare: some games, and vision
 Rules for all platforms:
 1. Pause anything that needs attention when the person switches away (games, video, slideshows). On return they continue as if they never left.
 2. Audio interruptions: for a primary interruption (music, podcast, audiobook) pause indefinitely. For a short one (a navigation prompt) lower the volume or pause, then resume the original volume or playback when it ends.
-3. Finish user-started tasks (a download, a video export) in the background before suspending, if no further input is needed.
+3. Finish user-started tasks (a file fetch, a video export) in the background before suspending, if no further input is needed.
 4. Notify on completion only for important or time-sensitive tasks. For routine or secondary ones let people check when they return.
 
 Platform notes:
@@ -62,7 +62,7 @@ Priorities: make live content the hero, distinguishable from video on demand (VO
 
 1. Put live content in the first tab. Aim for one tap or none to start. A "Watch Now" button on featured or last-watched live content disappears on tap and playback goes full screen.
 2. Make live look live: a "Live" row, with a badge, symbol or sash on each live item. Show progress of the running programme (a bar) so people know where they land.
-3. Playback is always the primary action. Other actions (Start Over, Record, Favorite, download) appear in the same order everywhere, for example Watch, Start Over, Record, Favorite. Show other air times so people can schedule.
+3. Playback is always the primary action. Other actions (Start Over, Record, Favorite, save to the device) appear in the same order everywhere, for example Watch, Start Over, Record, Favorite. Show other air times so people can schedule.
 4. Content footer for browsing channels during playback: subtle darkening for legibility, a badge or tinted progress bar on the thumbnail of the current programme, categories matching the programme guide, symmetric gestures (swipe up opens, swipe down closes).
 5. Change of channel needs instant visual feedback (confirms arrival, buys loading time).
 6. Audio follows context: audio plays while browsing in the live context. Leaving the live tab stops it.

@@ -1,6 +1,8 @@
 # Galascribe Native UI for Apple platforms
 
-One skill that makes a coding agent build apps and web apps that follow the conventions of iOS, iPadOS and macOS, in SwiftUI or HTML and CSS. Each skill has a short core the agent loads every time, and reference files it opens when the work calls for depth.
+One skill that makes a coding agent build the screens of apps and web apps that follow the conventions of iOS, iPadOS and macOS, in SwiftUI or HTML and CSS: principles, layout, type, colour, components, patterns, accessibility, windows and inputs. The skill has a short core the agent loads every time, and reference files it opens when the work calls for depth.
+
+System-level features (widgets, notifications, Live Activities, App Clips, Apple Pay, Sign in with Apple, health, home, car, watchOS, tvOS, visionOS) are in the companion plugin [Galascribe Apple System Features](../galascribe-apple-system-features/README.md).
 
 ## The skills
 
@@ -8,20 +10,11 @@ One skill that makes a coding agent build apps and web apps that follow the conv
 | --- | --- |
 | `apple-platform-ui` | Builds apps and web apps that follow Apple platform conventions |
 
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add rathnasgala2/galascribe-ui-skills
-/plugin install galascribe-native-ui@galascribe-ui-skills
-```
-
 ## Use
 
 The agent picks a skill up when your request matches it. You can also call one by name: `/galascribe-native-ui:apple-platform-ui`.
 
-This plugin is one of five in the Galascribe UI Skills set. The others cover visual design, usability, native UI for Apple platforms, design process and showpiece effects; see the [repository](https://github.com/rathnasgala2/galascribe-ui-skills).
+This plugin is one of six in the Galascribe UI Skills set. The others cover visual design, usability, system features for Apple platforms, design process and showpiece effects; see the [repository](https://github.com/rathnasgala2/galascribe-ui-skills).
 
 ## Where the ideas come from
 
@@ -31,9 +24,9 @@ The skills are written in our own words. They implement ideas and methods from t
 | --- | --- |
 | `apple-platform-ui` | Apple's Human Interface Guidelines |
 
-The sources go far deeper than a skill can; if a skill helps you, buy the book.
+The sources go far deeper than a skill can; if a skill helps you, read the guidelines themselves.
 
-This project is not affiliated with or endorsed by the authors, their publishers, Apple, or the estate of Steve Jobs.
+This project is not affiliated with or endorsed by Apple.
 
 ## Privacy
 

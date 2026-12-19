@@ -13,7 +13,7 @@ Contents
 10. Web translation (ARIA, media queries)
 11. Audit checklist
 
-Read from Apple's Human Interface Guidelines in December 2026. WCAG and APCA are the contrast measures Apple names. Re-check https://developer.apple.com/design/human-interface-guidelines/accessibility for new system features.
+Read from Apple's Human Interface Guidelines in December 2026. WCAG and APCA are the contrast measures Apple names. Re-check the live Apple HIG page "accessibility" for new system features.
 
 An accessible interface is intuitive (familiar interactions), perceivable (no single channel carries information), and adaptable (follows system accessibility settings and lets people personalise). Audit with Accessibility Inspector, and describe support honestly in App Store accessibility labels.
 

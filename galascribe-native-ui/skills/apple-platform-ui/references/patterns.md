@@ -20,7 +20,7 @@ Contents
 17. Pattern chooser
 
 Read from Apple's Human Interface Guidelines in December 2026. Each section: rules, then a web or SwiftUI form. Component details (sheet, alert, menu) are in the two components files.
-Not covered here, in patterns-more-help-multitasking-live.md: offering help (tips, tooltips), multitasking, live-viewing apps, and extra detail for sharing, full screen, accounts and charts.
+Not covered here, in patterns-more-help-multitasking-live.md (in the apple-system-features skill): offering help (tips, tooltips), multitasking, live-viewing apps, and extra detail for sharing, full screen, accounts and charts.
 
 ## 1. Launching
 
@@ -41,7 +41,7 @@ Web: render the shell and cached content first. Use a skeleton that matches the 
 4. A prerequisite flow must be short and not require memorising.
 5. A separate tutorial is skippable. If skipped, do not show it again, but keep it findable (help, account or settings).
 6. Teach your app, not the device.
-7. Do not make people wait for downloads to start. Ship enough content in the package.
+7. Do not make people wait for content to fetch before they start. Ship enough content in the package.
 8. No licence text in onboarding. The store shows agreements.
 9. Postpone nonessential setup. Give working defaults.
 10. Permission requests: in onboarding only if the app cannot work without the data, and show why and the benefit. Otherwise ask at first use of the feature.
@@ -60,7 +60,7 @@ Show the tip once, near the control, on first need. Store dismissal.
 2. Let people do other things while content loads.
 3. Long unavoidable waits: give something useful (tips, hints), and time it so it does not run out or repeat.
 4. Use progress indicators from the controls file: determinate when duration is known, indeterminate when not.
-5. Games can use a custom loading view. Download big assets in the background (Background Assets).
+5. Games can use a custom loading view. Fetch big assets in the background (Background Assets).
 6. watchOS: avoid indeterminate indicators. Show content immediately. For one or two seconds a spinner beats a blank screen. For longer work, say a notification will arrive.
 
 ```css
@@ -88,7 +88,7 @@ Form {
     TextField("Email", text: $email, prompt: Text("name@example.com"))
         .keyboardType(.emailAddress).textContentType(.emailAddress)
         .textInputAutocapitalization(.never).autocorrectionDisabled()
-    SecureField("Password", text: $password).textContentType(.newPassword)
+    SecureField("Password", text: $fieldValue).textContentType(.newPassword)
     if let error { Text(error).font(.footnote).foregroundStyle(.red) }
 }
 Button("Continue") { submit() }.disabled(!isValid)
@@ -258,7 +258,7 @@ SwiftUI: `ShareLink(item: url)`. Web: `navigator.share({ title, url })` with a c
 5. Size to function: large enough to read and to interact, small for glanceable previews.
 6. Be consistent across charts with the same purpose. For the same data viewed at several scales keep type, colour, annotations and text the same.
 7. Make every chart accessible: labels on values and components, and elements for interaction. Do not rely on colour alone.
-8. Chart colour, scales and labels in depth belong to the dataviz skill if installed, otherwise to visual-polish.
+8. Chart colour, scales and labels in depth belong to the dataviz skill if available, otherwise to visual-polish.
 
 ## 17. Pattern chooser
 

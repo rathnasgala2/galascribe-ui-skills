@@ -2,7 +2,7 @@
 
 Contents: 1. Notifications (anatomy, content, actions, badges, watchOS looks, double tap) 2. Managing notifications (Focus, interruption levels, marketing) 3. Widgets (families, contexts, rendering modes, best practices, updates, interactivity, margins, text, color, previews, per-platform notes) 4. Widget size tables (sampled by device class) 5. Web equivalents
 
-The interruption-level table also lives in patterns.md section 10. This file adds everything around it.
+The interruption-level table also lives in patterns.md (in the apple-platform-ui skill) section 10. This file adds everything around it.
 
 ## 1. Notifications
 
@@ -56,7 +56,7 @@ Permission first, changeable in Settings, where people can silence everything (e
 
 Focus: a mode people set for sleeping, working, reading, driving. Delivery scheduling lets people choose immediate alerts or a summary at times they pick. They allow specific contacts and apps to break through. A delayed alert is still available in Notification Center the moment it arrives.
 
-Two kinds: communication notifications (calls, messages, adopt SiriKit intents, delivery decided by the sender) and noncommunication notifications (you set an interruption level; the table is in patterns.md section 10).
+Two kinds: communication notifications (calls, messages, adopt SiriKit intents, delivery decided by the sender) and noncommunication notifications (you set an interruption level; the table is in patterns.md (in the apple-platform-ui skill) section 10).
 
 Rules
 1. Match the level to the real urgency. Overstating it trains people to switch you off.

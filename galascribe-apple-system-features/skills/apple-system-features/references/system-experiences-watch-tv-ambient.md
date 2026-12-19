@@ -47,7 +47,7 @@ Utilitarian small flat images run 9 to 21 pt wide by 9 pt high at 38mm up to 12 
 ## 2. Watch faces
 
 The face is the heart of watchOS. People pick faces per context and fill them with complications, and can share configured faces (watchOS 7 and later) through apps, websites, Messages, Mail and social media. watchOS only.
-1. Share faces that feature your complications. This introduces the app. If the app is missing, the system prompts to install it. Several complications make a curated face. Some faces take an accent color, images, styles.
+1. Share faces that feature your complications. This introduces the app. If the app is missing, the system prompts to add it. Several complications make a curated face. Some faces take an accent color, images, styles.
 2. Show a preview of each face. Email the face to yourself from the iOS Watch app to get one with an illustrated bezel, or composite a hardware bezel.
 3. Aim for all models. Many faces need Series 4 or later (California, Chronograph Pro, Gradient, Infograph, Infograph Modular, Meridian, Modular Compact, Solar Dial). Explorer needs Series 3 with cellular or later. Offer a similar configuration on a face that older watches have, and label the supported devices.
 4. If an incompatible face is chosen, the system returns an error. Respond by offering an alternative configuration right away, not an error screen, and say beforehand that people may get an alternative.
@@ -94,4 +94,4 @@ Shows time, carrier, battery along the top. Transparent by default, so content s
 1. Keep it readable. Do not let controls behind it look tappable. Prefer a scroll edge effect with a blurred view behind it.
 2. Hide it temporarily for full-screen media (Photos hides it with other chrome).
 3. Never hide it permanently. People should not have to leave to check time or Wi-Fi. Give a simple, discoverable gesture to bring it back (a tap).
-Web: a mobile page can set theme-color and keep content out of the safe area. See the mobile layout rules in principles-platforms-layout.md.
+Web: a mobile page can set theme-color and keep content out of the safe area. See the mobile layout rules in principles-platforms-layout.md (in the apple-platform-ui skill).

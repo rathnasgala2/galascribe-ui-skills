@@ -11,7 +11,7 @@ Contents
 8. Web translation of layout rules
 9. Trade-offs and edge cases
 
-Values here were read from Apple's Human Interface Guidelines pages in December 2026. Where a value is a workable default of this skill and not an Apple number, it is labelled so. Re-check live values at https://developer.apple.com/design/human-interface-guidelines/layout and the platform pages if a new OS release has shipped.
+Values here were read from Apple's Human Interface Guidelines pages in December 2026. Where a value is a workable default of this skill and not an Apple number, it is labelled so. Re-check live values at the live Apple HIG page "layout" and the platform pages if a new OS release has shipped.
 
 ## 1. Design principles, as working tests
 
