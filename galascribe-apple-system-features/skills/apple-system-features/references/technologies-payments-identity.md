@@ -25,7 +25,7 @@ Contents:
 4. A custom button that starts Apple Pay must not show the words "Apple Pay" or the logo. Then say you accept Apple Pay with the mark graphic or text on the same page as the button.
 5. The mark only says "we accept Apple Pay". It never pays. Never style or place it like a button.
 6. Never hide an Apple Pay button or make it look disabled. If something is missing (size, color not chosen), let the press happen, then point out the problem gracefully.
-7. Tell search engines Apple Pay is accepted: list it as a payment method in product structured data (schema.org style markup).
+7. Tell search engines Apple Pay is accepted: list it as a payment method in product structured data (standard product markup).
 8. A site offering Apple Pay needs a privacy statement.
 
 ### Streamlining checkout
