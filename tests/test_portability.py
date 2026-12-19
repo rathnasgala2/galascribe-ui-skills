@@ -292,11 +292,7 @@ class PluginShape(unittest.TestCase):
     def test_manifests_agree(self):
         with open(os.path.join(ROOT, ".claude-plugin", "marketplace.json"), encoding="utf-8") as f:
             market = json.load(f)
-        # galascribe-apple-system-features is split out of native-ui on its own branch; until
-        # that folder is here, its marketplace entry has nothing to point at.
-        entries = [e for e in market["plugins"] if os.path.isdir(os.path.join(ROOT, e["source"]))]
-        missing = [e["name"] for e in market["plugins"] if e not in entries]
-        self.assertLessEqual(missing, ["galascribe-apple-system-features"])
+        entries = market["plugins"]
         self.assertEqual(sorted(e["source"] for e in entries),
                          sorted("./" + os.path.basename(p) for p in PLUGINS))
         for entry in entries:
@@ -306,7 +302,7 @@ class PluginShape(unittest.TestCase):
             self.assertEqual(entry["version"], plugin["version"])
 
     def test_each_plugin_is_complete_and_within_the_text_limit(self):
-        self.assertIn(len(PLUGINS), (9, 10))  # 10 once galascribe-apple-system-features is split out of native-ui
+        self.assertEqual(len(PLUGINS), 10)
         for plugin in PLUGINS:
             # No image inside a plugin: the directory's automated review refuses a version that has one.
             # The listing icon was taken at first submission; the source image is assets/icon.png.
