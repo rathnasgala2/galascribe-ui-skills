@@ -15,5 +15,4 @@ The sections are in these files:
 - technologies-payments-identity-part-03.md: 3. Apple Pay buttons
 - technologies-payments-identity-part-04.md: 4. In-app purchase
 - technologies-payments-identity-part-05.md: 5. Sign in with Apple
-- technologies-payments-identity-part-06.md: 6. Wallet
 - technologies-payments-identity-part-07.md: 7. Web equivalents and checklist

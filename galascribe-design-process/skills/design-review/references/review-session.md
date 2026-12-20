@@ -21,7 +21,6 @@ This file is about a review meeting between people on a product team. Use it whe
 The sections are in these files:
 - review-session-part-01.md: 1. Roles and the order of the session
 - review-session-part-02.md: 2. Every visible detail is a proposal
-- review-session-part-03.md: 3. Hands on the build
 - review-session-part-04.md: 4. Ending the session: the next-demo instruction
 - review-session-part-05.md: 5. The idea does not matter, the demo does
 - review-session-part-06.md: 6. Early work is rough and disposable

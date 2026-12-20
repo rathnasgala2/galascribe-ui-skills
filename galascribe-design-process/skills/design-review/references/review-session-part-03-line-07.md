@@ -1,0 +1,1 @@
+- After the first use, do it again. A second pass shows what was a surprise the first time and what is still awkward when you know the way.

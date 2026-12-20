@@ -1,0 +1,1 @@
+- Use it on the real device at real size. A phone product is reviewed on a phone in the hand, not in a window on a large monitor.
