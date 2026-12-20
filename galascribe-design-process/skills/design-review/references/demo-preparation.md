@@ -115,7 +115,7 @@ A review works with few people and one decision maker.
 - One person decides the verdict. Others add observations before the verdict, not votes after it.
 - No consensus rounds. A consensus verdict averages the feedback into mush.
 - The decider can be the agent running this skill. Then the agent states the verdict and owns it.
-- The audience watches the reviewer use the product. They do not narrate. The session order, the review ladder from self-review up to the final reviewer, and the rule that every visible detail counts as the final proposal are in review-session.md.
+- The audience watches the reviewer use the product. They do not narrate. The session order, the earlier reviews from the self check up to the final review, and the rule that every visible detail counts as the final proposal are in review-session.md.
 - A review is short. Thirty to sixty minutes covers a full pass on one flow. Beyond that, split it by flow.
 
 When the user asks for a review with several stakeholders:

@@ -131,7 +131,7 @@
       "name": "galascribe-design-process",
       "source": "./galascribe-design-process",
       "description": "One skill that reviews a working product, screen or flow bluntly and ends in one verdict: ship, fix named things, or start over.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "author": {
         "name": "Galascribe"
       },

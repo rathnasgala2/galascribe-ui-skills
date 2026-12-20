@@ -7,8 +7,8 @@ Contents
 4. Ending the session: the next-demo instruction
 5. The idea does not matter, the demo does
 6. Early work is rough and disposable
-7. Competing builds for a hard problem
-8. The review ladder
+7. Comparing prototypes for a hard problem
+8. Earlier reviews before the final one
 9. Decide in the room
 10. Deadlines, freezes and show-stoppers
 11. Keeping the reviewer's own judgement honest
@@ -16,7 +16,7 @@ Contents
 13. A demo can change the plan
 14. Before and after
 
-Use this file when you run a review, when you are the presenter preparing for one, or when a team asks how to organise its review rounds. The cold pass itself is in cold-pass.md. What the presenter brings is in demo-preparation.md.
+This file is about a review meeting between people on a product team. Use it when you run such a meeting, when you are the presenter preparing for one, or when a team asks how to organise its review rounds. The cold pass itself is in cold-pass.md. What the presenter brings is in demo-preparation.md.
 
 ## 1. Roles and the order of the session
 
@@ -119,45 +119,44 @@ Expect the first versions to be weak. That is the process working.
 
 Convergence works like selection. Each round produces variations. The review keeps the strongest parts and drops the rest. Over several rounds the work improves because weak ideas die early and cheaply.
 
-## 7. Competing builds for a hard problem
+## 7. Comparing prototypes for a hard problem
 
-When a problem is hard and nobody knows the answer, ask two or three designers on the team to each make a prototype, then compare the prototypes in one review.
+When a problem is hard and nobody knows the answer, compare more than one prototype in the same meeting instead of debating in the abstract.
 
 Procedure:
-1. State the problem and the criteria in advance, in writing, in three lines. Example criterion: fewest wrong taps on a real phone after five minutes of use.
-2. Give a short, equal time box (days, not weeks).
-3. Each designer explores a different approach.
-4. Demo all candidates back to back, on the same device, the same task, with the same real content.
-5. Score each on the named criteria. Pick one. State why it beat the others.
-6. Ask the winner to take the best ideas of the losers, with credit.
-7. Name one owner for the winning approach (section 12).
+1. Write the problem and the criteria in three lines before anyone starts. Example criterion: fewest wrong taps on a real phone after five minutes of use.
+2. Set a short, equal time box (days, not weeks) for each prototype.
+3. Show the prototypes back to back, on the same device, the same task, with the same real content.
+4. Score each on the written criteria. Pick one. Say why it beat the others.
+5. Carry the best ideas of the other prototypes into the chosen one, with credit.
+6. Name one owner for the chosen approach (section 12).
 
 Rules:
-- Run this for the hardest problem only, not for every choice.
-- Do not run it for taste questions alone. Pick criteria that can be observed.
-- The winner is chosen by the reviewer. No vote.
-- A winning prototype is far from finished. Expect several more rounds. Early praise from one person is not enough: show it to others, expect cooler reactions from some, and rework what they find.
+- Do this for the hardest problem only, not for every choice.
+- Do not do it for taste questions alone. Pick criteria that can be observed.
+- The reviewer chooses. No vote.
+- A chosen prototype is far from finished. Expect several more rounds. Early praise from one person is not enough: show it to others, expect cooler reactions from some, and rework what they find.
 
-## 8. The review ladder
+## 8. Earlier reviews before the final one
 
-Work is reviewed at several levels, each narrower and stricter than the last. The final reviewer sees only what earlier levels passed.
+Work is usually seen in several meetings before the final review, each stricter than the last. The final reviewer sees only what the earlier meetings passed.
 
-| Level | Who | What it filters |
+| Meeting | Who | What it catches |
 |---|---|---|
 | 1. Self | The builder, cold pass (scoring-and-verdict.md section 7) | Blockers and plain defects |
 | 2. Peer | A colleague who builds similar things | Craft, consistency, missed states |
 | 3. Owner | The person who decides for the area | Direction, scope, the recommendation |
-| 4. Final reviewer | The person with the last word | The verdict that matters |
+| 4. Final review | The person with the last word | The verdict that matters |
 
 Rules:
-- Each level can fix, send back or stop. Do not forward unready work to the next level.
-- Work reaches a higher level because it earned it. Seniority is not the route.
-- The person who endorses work for the next level stakes their name on it. Check the work before endorsing. A bad demo at the next level costs both the builder and the endorser.
-- A team that shows poorly at a level starts again at the level below. Tell the team plainly that this is how it works.
-- Bring the people who can improve the work to the review, not the people who are senior. Who is in the room should follow ability to improve the product.
-- Feedback travels down: each level adds its notes to the same list, so the builder sees one list and not four.
+- Each meeting can fix, send back or stop. Do not move unready work forward.
+- Work moves forward on its quality, not on the builder's rank.
+- Whoever passes work forward has checked it. A bad demo later costs both the builder and the person who passed it.
+- A demo that goes badly goes back one meeting. Tell the team plainly that this is how it works.
+- Invite the people who can improve the work, not the people who are senior.
+- Notes go into one shared list, so the builder sees one list and not four.
 
-When you run a review as the final reviewer and the presenter skipped lower levels, ask what the earlier reviews found. If none happened, say so in the report and treat self-review as not done.
+When you are the final reviewer and the earlier meetings did not happen, ask what they would have found. Say so in the report and treat the self check as not done.
 
 ## 9. Decide in the room
 
@@ -209,7 +208,7 @@ Every item on the fix list has one named owner who can decide for that part.
 - The log records the owner, the date and the done condition.
 - If an item stays unfixed in two rounds, ask the owner what blocks it. Do not reassign silently.
 
-Keep the owner close to the reviewer. The fewer layers between the people who build and the person who decides, the faster the loop and the smaller the team needs to be. If a review needs several layers of relay to reach the builder, the team is too large for one review. Split the product into areas with their own owners.
+Keep the owner close to the reviewer. The fewer layers between the people who build and the person who decides, the faster the loop and the smaller the team needs to be. If notes pass through several people before they reach the builder, the team is too large for one review. Split the product into areas with their own owners.
 
 ## 13. A demo can change the plan
 
