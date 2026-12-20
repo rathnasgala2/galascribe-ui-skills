@@ -1,5 +1,0 @@
-### Anatomy and design
-- Pass fields give content and layout. Semantic tags tell the system what the content means (surfacing, featured actions like venue directions). Poster event tickets and semantic boarding passes require semantic tags, and should also include fields for older iOS.
-- Field areas: logo and logo text and header (visible when collapsed), primary (most important), secondary and auxiliary, footer (category such as "Family"), back (rare details, legal text).
-- Design: do not copy the physical card. Keep the front uncluttered. Put essentials (event date, balance) in the header so they show collapsed. Less-needed detail goes on the additional-info sheet. Use brand colors and images. Keep contrast for text over solid and image backgrounds. Do not put essential data in elements missing on some devices (Apple Watch shows fewer images and crops white space). Text must work on any device ("Slide to view" does not on Watch).
-- Pass Designer previews and builds passes from templates.

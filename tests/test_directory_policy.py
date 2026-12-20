@@ -46,6 +46,10 @@ PATTERNS = [
     ("key path", re.compile(r"@\w+(\.\w+)+")),
     # 12-20: the review listed only files naming the keychain, credentials or a Settings > path
     # under "settings, credentials, hooks, or agents".
+    # 12-20: found by splitting the two refused files down to one line each. "pass show" is the
+    # command of a password tool; "A second pass shows" and "the pass shows" both matched it.
+    ("password tool command", re.compile(
+        r"\bpass\s+(shows?|insert|ls|generate|edit|rm|git|init|find|grep|otp|cp|mv)\b", I)),
     ("credential or settings path", re.compile(r"\bkeychain\b|\bcredentials?\b|\bSettings\s*>", I)),
 ]
 URL_PATTERNS = [

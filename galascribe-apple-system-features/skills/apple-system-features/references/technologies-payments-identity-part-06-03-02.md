@@ -1,1 +1,0 @@
-- Styles: boarding pass (semantic tags for airlines; fields for other transport), coupon, event ticket (poster style uses full artwork; standard uses fields plus background and thumbnail), store card (loyalty, gift, balance), poster generic (full background, flexible), generic (gym card, coat check).

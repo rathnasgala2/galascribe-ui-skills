@@ -1,1 +1,0 @@
-- Weight and feel count: pick up the device, hold it one-handed, try the thumb reach. A physical or tangible mock beats a drawing because proportion and heft cannot be drawn.

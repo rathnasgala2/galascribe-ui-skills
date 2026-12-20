@@ -1,1 +1,0 @@
-- For a non-visual product, use its real output: the email in an inbox, the file in the target program, the spoken answer from the device.

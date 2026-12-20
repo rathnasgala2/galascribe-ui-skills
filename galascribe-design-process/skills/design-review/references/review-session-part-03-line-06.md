@@ -1,1 +1,0 @@
-- Spend the first minute or two using it before saying anything. Silence while the reviewer works is data about what is obvious.
