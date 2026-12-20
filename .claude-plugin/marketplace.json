@@ -97,7 +97,7 @@
       "name": "galascribe-native-ui",
       "source": "./galascribe-native-ui",
       "description": "One skill that makes a coding agent build apps and web apps that follow the conventions of iOS, iPadOS and macOS, in SwiftUI or HTML and CSS.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "author": {
         "name": "Galascribe"
       },
@@ -114,7 +114,7 @@
       "name": "galascribe-apple-system-features",
       "source": "./galascribe-apple-system-features",
       "description": "System features on Apple platforms: widgets, Live Activities, notifications, App Clips, Apple Pay, Sign in with Apple, HealthKit, CarPlay, visionOS, watchOS and tvOS.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "author": {
         "name": "Galascribe"
       },
@@ -131,7 +131,7 @@
       "name": "galascribe-design-process",
       "source": "./galascribe-design-process",
       "description": "One skill that reviews a working product, screen or flow bluntly and ends in one verdict: ship, fix named things, or start over.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "author": {
         "name": "Galascribe"
       },

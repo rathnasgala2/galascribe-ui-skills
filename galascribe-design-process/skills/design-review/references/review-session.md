@@ -121,12 +121,12 @@ Convergence works like selection. Each round produces variations. The review kee
 
 ## 7. Competing builds for a hard problem
 
-When a problem is hard and nobody knows the answer, let several people build their own answer and demo them against each other.
+When a problem is hard and nobody knows the answer, ask two or three designers on the team to each make a prototype, then compare the prototypes in one review.
 
 Procedure:
 1. State the problem and the criteria in advance, in writing, in three lines. Example criterion: fewest wrong taps on a real phone after five minutes of use.
 2. Give a short, equal time box (days, not weeks).
-3. Each builder works alone on their own approach.
+3. Each designer explores a different approach.
 4. Demo all candidates back to back, on the same device, the same task, with the same real content.
 5. Score each on the named criteria. Pick one. State why it beat the others.
 6. Ask the winner to take the best ideas of the losers, with credit.
@@ -153,7 +153,7 @@ Rules:
 - Each level can fix, send back or stop. Do not forward unready work to the next level.
 - Work reaches a higher level because it earned it. Seniority is not the route.
 - The person who endorses work for the next level stakes their name on it. Check the work before endorsing. A bad demo at the next level costs both the builder and the endorser.
-- Access to a higher level can be withdrawn after a poor showing. Tell the team plainly that this is how it works.
+- A team that shows poorly at a level starts again at the level below. Tell the team plainly that this is how it works.
 - Bring the people who can improve the work to the review, not the people who are senior. Who is in the room should follow ability to improve the product.
 - Feedback travels down: each level adds its notes to the same list, so the builder sees one list and not four.
 

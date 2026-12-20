@@ -33,7 +33,7 @@ Privacy:
 - Give a privacy policy URL at submission.
 - Ask when needed, in context (weight when logging weight, not at launch). People can change permissions, so ask each time you need access.
 - Add a few short sentences to the system permission screen explaining why and the benefit. Do not build custom screens that mimic it.
-- Manage health sharing only through system Settings > Privacy. Do not build extra screens that change data flow.
+- Leave health sharing choices to the system's own privacy screens. Do not build extra screens that change data flow.
 
 Activity rings (Move, Exercise, Stand only):
 - Use them only for those three. Never for other data, and never a look-alike ring for them.

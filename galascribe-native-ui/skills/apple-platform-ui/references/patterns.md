@@ -74,7 +74,7 @@ Show the tip once, near the control, on first need. Store dismissal.
 1. Gather first. Do not ask for what you can read from settings or from permissioned sources (location, calendar).
 2. Support every input method: keyboard, dictation, paste, drag and drop, pickers, scanning, autofill.
 3. State what you need: a label ("Email") and a hint (`your email address`). Prefill sensible defaults.
-4. Secure fields for secrets. Never prepopulate a password field. Use biometrics or keychain instead.
+4. Use secure fields for private entries. Never prepopulate a password field. Offer Face ID, Touch ID or saved sign-in instead.
 5. Offer choices instead of typing: picker, menu, segmented control.
 6. Validate as people enter. Show the error the moment you detect it and next to the field. Email: validate on leaving the field. New username or password: validate before they move on.
 7. Disable Next and Continue until required data is present.
@@ -170,8 +170,8 @@ Chooser:
 3. Explain benefits in the sign-in view.
 4. Prefer Sign in with Apple, or passkeys. If passwords stay, add two-factor.
 5. Name the real method on the button ("Sign In with Face ID"). Mention only methods available on this device.
-6. No in-app biometric opt-in switch: the system owns that.
-7. Do not call an account credential a passcode.
+6. No in-app Face ID or Touch ID opt-in switch: the system owns that.
+7. Do not call an account password a passcode.
 8. If people can create an account in the app, they can delete it in the app (or via a prominent direct link, not buried in policies). Same experience on web and in app. Optionally schedule deletion, also offer immediate deletion. State when it completes and notify at the end. Explain what happens to subscriptions: Apple billing continues until cancelled. Revoke Sign in with Apple tokens on deletion.
 9. tvOS: minimal typing, sign in via another device, shared accounts should not ask for a profile choice every time. TV provider sign-in is system-level: no sign-out inside the app unless it points to system settings.
 

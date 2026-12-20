@@ -174,7 +174,7 @@ Use `<bdi>` for user-generated names. Do not flip `<img>` photos.
 4. A pre-alert screen is allowed for explanation, but with a single button that opens the system alert. No extra actions unless legally needed. For tracking permission, never put a custom screen in front that could mislead.
 5. Items that need permission: location, health, finance, contacts, messages, calendars, photos, camera, microphone, Bluetooth, local network, home, ARKit data in a Full Space, advertising identifier.
 6. Location button: gives one-time permission at the moment a task needs it. You can pick system titles, glyph fill, colours and corner radius, nothing else.
-7. Store secrets in the keychain. Never in plain text. Do not rely on passwords alone and do not invent authentication schemes.
+7. Keep private data in the system's secure storage, never in plain text. Do not rely on passwords alone and do not invent authentication schemes.
 8. macOS: sandbox, sign with Developer ID if distributing yourself. Do not assume who is signed in.
 9. Accounts (patterns file): delay sign-in, offer passkeys, allow deletion.
 

@@ -216,7 +216,7 @@ Web: `<dialog>` with `showModal()`, Escape closes, focus returns to the opener, 
 | Value in a range | `Slider(value:in:step:)` | Min leading, max trailing. Add a field for exact values. |
 | Small increments | `Stepper("Quantity: \(qty)", value: $qty, in: 1...20)` | Beside the value it changes. |
 | Date, time | `DatePicker` `.compact` when tight | Minute interval divides 60. |
-| Short text | `TextField("Name", text: $name)` | Visible label, not placeholder only. Right `keyboardType`, `textContentType`, `submitLabel`. `SecureField` for secrets. |
+| Short text | `TextField("Name", text: $name)` | Visible label, not placeholder only. Right `keyboardType`, `textContentType`, `submitLabel`. `SecureField` for private entries. |
 | Long text | `TextEditor` | |
 
 - Custom buttons need a visible press state. Disabled continue until required data exists.

@@ -183,7 +183,7 @@ Small text is tracked open (below 12 pt positive), mid sizes tracked tight (13 t
 
 ## 8. Designing for Dynamic Type
 
-1. Test at the largest standard size (xxxLarge) and at AX5. Settings > Accessibility > Display & Text Size > Larger Text on a device.
+1. Test at the largest standard size (xxxLarge) and at AX5. the Larger Text control in the device's accessibility options.
 2. Stack inline items. A glyph or timestamp beside text should move above or below it when the line is crowded.
 3. Reduce columns as size grows. Multicolumn text gets unreadable at large sizes.
 4. Let rows grow. Single-line rows must become multiline. Do not fix heights.
@@ -220,7 +220,7 @@ More type rules:
 - Text styles can be modified with symbolic traits: bold adds a hierarchy level, and a leading trait loosens or tightens line spacing (loosen for wide columns or long passages, tighten in height-limited spaces).
 - Emphasised variants use medium, semibold, bold or heavy depending on the style (see the tables).
 - A custom face for headlines with system type for body and captions works well, since system fonts are tuned for small sizes.
-- Dynamic Type exists on iOS, iPadOS, tvOS, visionOS and watchOS. To check, turn on Larger Accessibility Sizes in Settings > Accessibility > Display & Text Size > Larger Text. Unity games need Apple's accessibility plug-in or an in-game size setting.
+- Dynamic Type exists on iOS, iPadOS, tvOS, visionOS and watchOS. To check, turn on Larger Accessibility Sizes in the device's Larger Text control. Unity games need Apple's accessibility plug-in or an in-game size setting.
 - Prefer labels that wrap to as many lines as needed over truncation.
 - macOS: SF Pro is the system font. NY works in Mac Catalyst apps. No Dynamic Type. Use the dynamic font variants to match standard controls.
 - visionOS text: prefer flat 2D text, because depth makes it harder to read. Test legibility at every window scale. White text on the default glass gives strong contrast. Use a different colour only after testing in several contexts. For text with no backing surface, make it bold and do not add shadows (the room offers no surface, and the right shadow size is unpredictable). Billboard text that labels a point in space so it keeps facing the wearer. If you use NY, specify the type styles. Bolder body and title styles and the two Extra Large Title styles exist.

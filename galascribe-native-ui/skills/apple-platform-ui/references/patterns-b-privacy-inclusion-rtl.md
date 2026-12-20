@@ -22,7 +22,7 @@ Contents:
 - Device capabilities: camera, microphone.
 - visionOS Full Space: ARKit data such as hand tracking, plane estimation, image anchoring, world tracking.
 - The advertising identifier (tracking).
-The system alert shows your copy. People can read it and change the choice later in Settings > Privacy.
+The system alert shows your copy. People can read it and change the choice later in the system's privacy screen.
 
 ### When to ask
 1. Ask only when the app clearly needs the data. Best: when the person uses the feature that needs it (they tap "share my location").
@@ -61,9 +61,9 @@ The system alert shows your copy. People can read it and change the choice later
 
 ### Protecting data
 1. Do not rely only on passwords. Prefer passkeys. If passwords stay, require two-factor authentication. Gate persistent logins with Face ID, Optic ID or Touch ID.
-2. Store sensitive data in the keychain. Never plain-text files, even with file permissions set.
+2. Keep sensitive data in the system's secure storage. Never in plain-text files.
 3. Do not invent your own authentication scheme. Use system features (passkeys, Sign in with Apple, platform authentication).
-4. Web: HTTPS only, secure and HttpOnly cookies, WebAuthn for passkeys, never keep secrets in local storage.
+4. Web: HTTPS only, secure and HttpOnly cookies, WebAuthn for passkeys, never keep private data in local storage.
 
 ### macOS
 - Sign with a Developer ID when you distribute outside the store.

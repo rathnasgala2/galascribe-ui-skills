@@ -95,9 +95,9 @@ Priorities: make live content the hero, distinguishable from video on demand (VO
 
 - Passkeys are the fallback when Sign in with Apple is not used on iOS, iPadOS, macOS and visionOS. People give only a user name. If passwords stay, require two-factor authentication.
 - Deletion: deactivation is not deletion. Follow regional law (right to be forgotten). When law forces you to keep data (health records) or follow a process, say so plainly. The deletion link must be discoverable, not hidden in policy pages. Deletion must also be supported for subscriptions bought elsewhere.
-- tvOS: ask for the minimum, prefer another device for sign-up or authentication (associated domains let Apple TV suggest credentials). For shared accounts, tvOS 16 and later can share credentials while keeping each person's profile and data, so do not ask for a profile every time. For more than a little data, send people to a website on another device. The email keyboard screen lists recent addresses.
+- tvOS: ask for the minimum, prefer another device for sign-up or authentication (associated domains let Apple TV suggest the saved sign-in). For shared accounts, tvOS 16 and later can share one sign-in while keeping each person's profile and data, so do not ask for a profile every time. For more than a little data, send people to a website on another device. The email keyboard screen lists recent addresses.
 - TV provider sign-in is system level. Never tell people to sign out through privacy controls.
-- watchOS: use iCloud Keychain sync for autofill and settings.
+- watchOS: use the system's iCloud sync for autofill and preferences.
 
 ## 7. Chart detail
 

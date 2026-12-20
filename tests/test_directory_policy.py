@@ -44,6 +44,9 @@ PATTERNS = [
     ("code that looks like an address", re.compile(r"\bwindow\.(top|location)\b|\$\{user_config", I)),
     ("link target with a space", re.compile(r"\]\([^)\s]*\s[^)]*\)")),
     ("key path", re.compile(r"@\w+(\.\w+)+")),
+    # 12-20: the review listed only files naming the keychain, credentials or a Settings > path
+    # under "settings, credentials, hooks, or agents".
+    ("credential or settings path", re.compile(r"\bkeychain\b|\bcredentials?\b|\bSettings\s*>", I)),
 ]
 URL_PATTERNS = [
     ("web address", re.compile(r"https?://|\bwww\.", I)),

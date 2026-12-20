@@ -1,6 +1,6 @@
 {
   "name": "galascribe-native-ui",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "One skill that makes a coding agent build the screens of apps and web apps that follow Apple conventions for layout, type, colour, components and accessibility, in SwiftUI or HTML and CSS.",
   "author": {
     "name": "Galascribe"

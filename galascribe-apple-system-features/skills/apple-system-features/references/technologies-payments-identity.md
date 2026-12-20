@@ -186,13 +186,13 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 5. In commerce, wait until after purchase. With Apple Pay, offer account creation on the confirmation page and skip fields already given.
 6. Welcome the person right away and skip non-essential questions.
 7. Show the sign-in method in settings or account ("Using Sign in with Apple").
-8. Available in every version of an app or site, including non-Apple platforms. It includes biometric authentication and two-factor security.
+8. Available in every version of an app or site, including non-Apple platforms. It includes Face ID or Touch ID and two-step verification.
 
 ### Collecting data
 1. Minimize requests. Explain why each extra item is needed and show what you received.
 2. Mark clearly what is required (legal terms, country, birth date) versus optional with its benefit. Do not block optional data refusals.
 3. Never ask for a password (unless the person stopped using Sign in with Apple for your app).
-4. If a person shares a private relay address, do not ask for a personal one. Let them view the relay address in your app, point to Settings > Apple Account > Password & Security > Apps using Apple Account, or identify by order or phone number.
+4. If a person shares a private relay address, do not ask for a personal one. Let them view the relay address in your app, point to the Apple Account page of the system app where people manage sign-in with Apple, or identify by order or phone number.
 5. Wait to ask for optional data (phone for text updates, social info for games) until it helps them.
 6. Be transparent: greet with the name or email they shared, which shows how you use it and where a relay address lives.
 
