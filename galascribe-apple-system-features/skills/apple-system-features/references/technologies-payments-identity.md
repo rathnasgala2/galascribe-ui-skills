@@ -91,7 +91,7 @@ Always create buttons with the system API (iOS/macOS PassKit button, watchOS equ
 - Rent: cars, scooters.
 - Support, Contribute: giving to projects and causes.
 - Tip: tipping.
-- Set Up Apple Pay: for devices that support Apple Pay but have no card set up. Use in Settings, a profile, or an interstitial. It is the only type that is not auto-replaced when the title does not fit.
+- Set Up Apple Pay: for devices that support Apple Pay but have no card set up. Use on a preferences screen, a profile, or an interstitial. It is the only type that is not auto-replaced when the title does not fit.
 Web API values (a workable mapping, check the live page): plain, buy, set-up, donate, check-out, book, subscribe, reload, add-money, top-up, order, rent, support, contribute, tip.
 
 ### Styles
@@ -157,12 +157,12 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 7. The in-app sign-up screen must contain: subscription name, duration and what is provided each period; the localized billing amount; a way for existing subscribers to sign in or restore purchases; links to Terms of Service and Privacy Policy (also in store metadata).
 8. Show the main price (monthly, biannual, annual) most prominently, with per-period breakdowns lower to compare value.
 9. Free trial: state its length and the amount billed automatically when it ends.
-10. Add a sign-up route in settings.
+10. Add a sign-up route on a preferences screen.
 
 ### Offer codes (iOS, iPadOS)
 - One-time use code: unique, made in App Store Connect. Redeem by link, in app, or in the App Store. Good for small distribution or restricted access.
-- Custom code (such as NEWYEAR): redeem by link or in app only, not in App Store account settings. Good for mass campaigns. ASCII letters and digits only: no special characters, no Chinese or Arabic characters. Tell people where to redeem.
-- Explain the offer plainly in marketing. If you support in-app redemption, the only UI you build is a button (for example "Redeem Code" on the paywall, onboarding or settings) that starts the system flow.
+- Custom code (such as NEWYEAR): redeem by link or in app only, not on the App Store's own redeem screen. Good for mass campaigns. ASCII letters and digits only: no special characters, no Chinese or Arabic characters. Tell people where to redeem.
+- Explain the offer plainly in marketing. If you support in-app redemption, the only UI you build is a button (for example "Redeem Code" on the paywall, onboarding or a preferences screen) that starts the system flow.
 - Optional promotional image. Default is the app icon.
 - After redemption, match the app to the new status: welcome new subscribers, tour new features. Be ready for people who subscribe before first launch (smooth account creation).
 
@@ -182,16 +182,16 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 1. Ask for sign-in only in exchange for value, and say what the value is (personalization, features, sync).
 2. Delay sign-in as long as possible. Let people explore first (a streaming app can browse before streaming).
 3. If an account is required, explain why first, then after setup offer Sign in with Apple beside other methods.
-4. Let people link an existing account. If the shared email matches an account, suggest linking. Otherwise suggest it in account settings.
+4. Let people link an existing account. If the shared email matches an account, suggest linking. Otherwise suggest it on the account screen.
 5. In commerce, wait until after purchase. With Apple Pay, offer account creation on the confirmation page and skip fields already given.
 6. Welcome the person right away and skip non-essential questions.
-7. Show the sign-in method in settings or account ("Using Sign in with Apple").
+7. Show the sign-in method on the account screen ("Using Sign in with Apple").
 8. Available in every version of an app or site, including non-Apple platforms. It includes Face ID or Touch ID and two-step verification.
 
 ### Collecting data
 1. Minimize requests. Explain why each extra item is needed and show what you received.
 2. Mark clearly what is required (legal terms, country, birth date) versus optional with its benefit. Do not block optional data refusals.
-3. Never ask for a password (unless the person stopped using Sign in with Apple for your app).
+3. Do not ask them to set up a second way to sign in (unless the person stopped using Sign in with Apple for your app).
 4. If a person shares a private relay address, do not ask for a personal one. Let them view the relay address in your app, point to the Apple Account page of the system app where people manage sign-in with Apple, or identify by order or phone number.
 5. Wait to ask for optional data (phone for text updates, social info for games) until it helps them.
 6. Be transparent: greet with the name or email they shared, which shows how you use it and where a relay address lives.
@@ -225,7 +225,7 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 4. Show an "Add to Apple Wallet" button wherever pass info appears, for people who declined or removed it. A badge exists for email and web.
 5. Link to the pass: "View in Wallet".
 6. Set expiration date, relevant date and voided correctly so Wallet hides expired passes (people can reveal them).
-7. Never delete passes without permission (an in-app setting or an alert).
+7. Never delete passes without permission (an in-app switch or an alert).
 8. Give time and place relevance so the pass shows on the Lock Screen when needed (gym card at the gym). Some passes, such as event tickets, can start a Live Activity.
 9. Keep passes current (gate changes). Use change messages only for time-critical updates, per field. Never for marketing.
 
@@ -272,7 +272,7 @@ Four content types: consumable (depletes, rebuy), non-consumable (permanent), au
 4. Write a purpose string: one direct sentence in sentence case, active voice, ends with a period. Example shape: "Federal law requires this information to verify your identity and also to help [App Name] prevent fraud." or "Applicable state law requires [App Name] to verify your driving privileges."
 5. Ask only for needed data. For an age check, request an age threshold, not a birth date.
 6. State retention (period, indefinite, or only during verification) using the API so the sheet explains it.
-7. Button types: Verify Age (age check completes the transaction), Verify Identity (identity completes it), Continue (part of a larger flow that also needs other info like SSN), and a general verify-with-Wallet label for other flows. A multiline variant is automatic when narrow.
+7. Button types: Verify Age (age check completes the transaction), Verify Identity (identity completes it), Continue (part of a larger flow that also needs other personal details), and a general verify-with-Wallet label for other flows. A multiline variant is automatic when narrow.
 8. Always white text on black. A light-outline style is available for dark backgrounds. Corner radius adjustable.
 
 ### watchOS
